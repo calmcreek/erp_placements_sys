@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "29 Nov 2026, 04:02:18 AM",
-  "next_check": "29 Nov 2026, 04:32:18 AM",
-  "notice_count": 1803,
+  "last_check": "29 Nov 2026, 04:32:45 AM",
+  "next_check": "29 Nov 2026, 05:02:45 AM",
+  "notice_count": 1804,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "1991",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Deloitte Touche Tohmatsu",
+      "notice": "The Assessment of Deloitte Touche Tohmatsu for the EDUT role is scheduled from 11:00 AM onwards on 29th November, 2026.Venue: NR 211, Nalanda Classroom ComplexStudents are required to carry their original Institute ID card/Medical Book, failing which students will not be permitted to sit for the test.Please carry your laptops, pens, and papers.Students are requested to report 15 minutes prior to the reporting time.POC: Srijan (+91 7991596448), Sumit (+91 9423252269)CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "29-11-2026 04:30"
+    },
     {
       "id": "1989",
       "type": "PLACEMENT",
