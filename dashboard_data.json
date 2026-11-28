@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "28 Nov 2026, 11:02:14 PM",
-  "next_check": "28 Nov 2026, 11:32:14 PM",
-  "notice_count": 1800,
+  "last_check": "28 Nov 2026, 11:32:25 PM",
+  "next_check": "29 Nov 2026, 12:02:25 AM",
+  "notice_count": 1801,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "1987",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Multiple Companies",
+      "notice": "PFA shortlist for multiple companies as follows:Note: Students who are out of the process are strictly being instructed not to appear for any other interview processes even if your roll number is listed in the sheet.1. EDELWEISS [Profile: C++ Developer]2. QUANTBOX RESEARCH [Profiles:Core Engineering Analyst - Bangalore, Quant Research and Trading Analyst - India]3. QI-CAP INVESTMENTS PRIVATE LIMITED [Profiles: Quantitative Researcher, Hardware Engineer, C++ Developer]4. SQUAREPOINT CAPITAL [Profile: Desk Quant Analyst]5. D. E. SHAW INDIA [Profile: Technology Developer]6. NAVI LIMITED [Profile: Applied Computer Scientist]CDC, IIT Kharagpur",
+      "notice_by": "23EE38007",
+      "notice_time": "28-11-2026 23:08"
+    },
     {
       "id": "1986",
       "type": "PLACEMENT",
