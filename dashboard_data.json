@@ -1,10 +1,19 @@
 {
-  "erp_status": "Error",
-  "last_check": "29 Nov 2026, 12:41:03 AM",
-  "next_check": null,
-  "notice_count": 1801,
+  "erp_status": "Connected",
+  "last_check": "29 Nov 2026, 01:02:14 AM",
+  "next_check": "29 Nov 2026, 01:32:14 AM",
+  "notice_count": 1802,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "1988",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "CDC Placement Process 2026-27",
+      "notice": "Student who got shortlisted in multiple companies are advised to fill out their preferences today (29th November 2026) by 10 AM through the form link provided below.Link: https://forms.gle/7j1TXJTMVDLZeKYn8Students are requested to fill out the form within the given deadline. No further extensions will be provided.CDC, IIT Kharagpur",
+      "notice_by": "23MF3FP60",
+      "notice_time": "29-11-2026 00:54"
+    },
     {
       "id": "1987",
       "type": "PLACEMENT",
@@ -21721,5 +21730,5 @@
       "contract": ""
     }
   ],
-  "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "last_error": null
 }
