@@ -1,10 +1,37 @@
 {
-  "erp_status": "Error",
-  "last_check": "29 Nov 2026, 06:33:41 PM",
-  "next_check": null,
-  "notice_count": 1815,
+  "erp_status": "Connected",
+  "last_check": "29 Nov 2026, 07:37:27 PM",
+  "next_check": "29 Nov 2026, 08:07:27 PM",
+  "notice_count": 1818,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2008",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "MULTIPLE COMPANIES",
+      "notice": "PFA revised shortlist for multiple companies as follows:Note: Students who are out of the process are strictly instructed not to appear for any other interview processes, even if their roll number is listed in the sheet.1. NVIDIA [Profile: Hardware Engineer]2. ACCENTURE AEH [Profile: Elite Technology Engineer]CDC, IIT Kharagpur",
+      "notice_by": "23AG36009",
+      "notice_time": "29-11-2026 18:55"
+    },
+    {
+      "id": "2007",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "INTRADAY",
+      "notice": "All students eligible for placement are advised to take note of Intraday in the attached document.CDC, IIT Kharagpur",
+      "notice_by": "23CH30043",
+      "notice_time": "29-11-2026 18:53"
+    },
+    {
+      "id": "2006",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Prodigal Technologies Inc",
+      "notice": "PFA the room allocation for Assessment-2 of Prodigal Technologies Inc. for the Associate Consultant role, scheduled from 6:45 PM onwards on 29th November, 2026.Please note that it will be Pen/Paper test. Please bring your own pens for the test. Attendance is compulsory.Venue: Nalanda Classroom ComplexStudents are requested to report 15 minutes prior to the reporting time.POC: Khush (+91 99221 68000), Srijan (+91 7991596448)CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "29-11-2026 18:35"
+    },
     {
       "id": "2004",
       "type": "PLACEMENT",
@@ -21847,5 +21874,5 @@
       "contract": ""
     }
   ],
-  "last_error": "HTTPSConnectionPool(host='erp.iitkgp.ac.in', port=443): Max retries exceeded with url: /IIT_ERP3/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='erp.iitkgp.ac.in', port=443) at 0x752e14174200>, 'Connection to erp.iitkgp.ac.in timed out. (connect timeout=30)'))"
+  "last_error": null
 }
