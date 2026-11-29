@@ -1,10 +1,46 @@
 {
   "erp_status": "Connected",
-  "last_check": "30 Nov 2026, 01:32:26 AM",
-  "next_check": "30 Nov 2026, 02:02:26 AM",
-  "notice_count": 1823,
+  "last_check": "30 Nov 2026, 02:02:16 AM",
+  "next_check": "30 Nov 2026, 02:32:16 AM",
+  "notice_count": 1827,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2019",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "BLUESTONE",
+      "notice": "PFB the shortlist for Bluestone (APM role).23HS1000323IM1002923IM1004923AG1004922AR1000323MF1001123IM1003723HS1005722MT3002822BT3FP5623CH1000523MI1003722ME3103722AG32004By order,Dean, Career Development",
+      "notice_by": "23039",
+      "notice_time": "30-11-2026 01:59"
+    },
+    {
+      "id": "2018",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "BLUESTONE",
+      "notice": "PFB the shortlist for Bluestone (Frontend role).23CH1005122CH3001223CH1008023MA1005923MA1000123CH1007423CH1003522CH3001523PH1001123CH1007822PH2300422PH2301123PH10032By order,Dean, Career Development",
+      "notice_by": "23039",
+      "notice_time": "30-11-2026 01:56"
+    },
+    {
+      "id": "2017",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "BLUESTONE",
+      "notice": "PFB the shortlist for Bluestone (SDE role).22CS3000222CS3001122CS3001322CS3002122CS3005022CS3006122CS3006523CS1001723CS1004023CS1005123CS1005423CS1005923CS1006823CS1007823CS1007923CS1008823EE1000923EE1002323EE1002523EE1004023EE1004423EE1008323EE1009023IE1000923IE1002923IE1004722EC3900822EC3903223EC1002223EC1007223EC1009623EC1009822MA2500622MA2500823MA1001523MA1003923MA1006623MA10076By order,Dean, Career Development",
+      "notice_by": "23039",
+      "notice_time": "30-11-2026 01:54"
+    },
+    {
+      "id": "2016",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Landeed",
+      "notice": "PFB the extended shortlist for Landeed for AI/ML and Full Stack:22CS3002823CS1004925AI60R2922CS30053CDC, IIT Kharagpur",
+      "notice_by": "23BT30016",
+      "notice_time": "30-11-2026 01:42"
+    },
     {
       "id": "2014",
       "type": "PLACEMENT",
