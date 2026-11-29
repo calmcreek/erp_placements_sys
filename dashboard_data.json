@@ -1,10 +1,28 @@
 {
-  "erp_status": "Error",
-  "last_check": "29 Nov 2026, 03:32:33 PM",
-  "next_check": null,
-  "notice_count": 1811,
+  "erp_status": "Connected",
+  "last_check": "29 Nov 2026, 04:32:33 PM",
+  "next_check": "29 Nov 2026, 05:02:33 PM",
+  "notice_count": 1813,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2002",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "PRODIGAL TECHNOLOGIES INC.",
+      "notice": "PFA the test shortlist for the Assessment-2 of Prodigal Technologies Inc for the Associate Consultant role, scheduled from 6:45 PM onwards on 29th November, 2026.Please note that it will be Pen/Paper test. Please bring your own pens for the test. Attendance is compulsory.Venue: Nalanda Classroom ComplexThe Room Allocation will be released shortly.Students are requested to report 15 minutes prior to the reporting time.POC: Khush (+91 99221 68000), Srijan (+91 7991596448)CDC, IIT Kharagpur",
+      "notice_by": "23MF3FP60",
+      "notice_time": "29-11-2026 15:45"
+    },
+    {
+      "id": "2001",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "CDC Placement Process 2026-27",
+      "notice": "Student who got shortlisted in multiple companies are advised to fill out their preferences today (29th November 2026) by 8 PM through the form link provided below.Link: https://forms.gle/qw5XzikUWt1q74J17Students are requested to fill out the form within the given deadline; no further extensions will be provided.CDC, IIT Kharagpur",
+      "notice_by": "23MF3FP60",
+      "notice_time": "29-11-2026 15:43"
+    },
     {
       "id": "1999",
       "type": "PLACEMENT",
@@ -21811,5 +21829,5 @@
       "contract": ""
     }
   ],
-  "last_error": "Could not find the new ERP OTP email."
+  "last_error": null
 }
