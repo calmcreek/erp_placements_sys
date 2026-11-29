@@ -1,10 +1,37 @@
 {
   "erp_status": "Connected",
-  "last_check": "30 Nov 2026, 04:02:25 AM",
-  "next_check": "30 Nov 2026, 04:32:25 AM",
-  "notice_count": 1829,
+  "last_check": "30 Nov 2026, 04:32:39 AM",
+  "next_check": "30 Nov 2026, 05:02:39 AM",
+  "notice_count": 1832,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2024",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Eternal",
+      "notice": "PFB the shortlist for Eternal (DS role)22AG3602722AG3603322AG3EP1523AG1004622CH3FP2523HS1003722MI3104522NA3AI39By order,Dean, Career Development",
+      "notice_by": "17164",
+      "notice_time": "30-11-2026 04:18"
+    },
+    {
+      "id": "2023",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Eternal",
+      "notice": "PFB the shortlist for Eternal (PA role)22AG3601123BT1001522CE3601523CE1004022EE3802423EX1002923HS1000223HS1001123HS1002023HS1003123HS1005723HS1006022ME3100622ME3FP4122MT3003722NA3001022NA30045By order,Dean, Career Development",
+      "notice_by": "17164",
+      "notice_time": "30-11-2026 04:14"
+    },
+    {
+      "id": "2022",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Eternal",
+      "notice": "PFB the shortlist for Eternal (SDE role)23CS1008923CS1001723CS1006823MA1001623MA1003923CS1000323EC1003523EE1004423CH1003022IM30021By order,Dean, Career Development",
+      "notice_by": "17164",
+      "notice_time": "30-11-2026 04:11"
+    },
     {
       "id": "2021",
       "type": "PLACEMENT",
