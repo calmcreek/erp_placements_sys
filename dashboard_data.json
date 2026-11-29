@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "29 Nov 2026, 10:02:14 PM",
-  "next_check": "29 Nov 2026, 10:32:14 PM",
-  "notice_count": 1819,
+  "last_check": "29 Nov 2026, 10:32:29 PM",
+  "next_check": "29 Nov 2026, 11:02:29 PM",
+  "notice_count": 1820,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2010",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "D.E. Shaw",
+      "notice": "PFB the extended shortlist for D. E. Shaw for Analyst:22ME3FP4923MA10029CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "29-11-2026 22:02"
+    },
     {
       "id": "2009",
       "type": "PLACEMENT",
