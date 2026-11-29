@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "29 Nov 2026, 11:32:26 PM",
-  "next_check": "30 Nov 2026, 12:02:26 AM",
-  "notice_count": 1821,
+  "last_check": "30 Nov 2026, 12:02:19 AM",
+  "next_check": "30 Nov 2026, 12:32:19 AM",
+  "notice_count": 1822,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2012",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "ITC",
+      "notice": "PFB the interview shortlist for ITC for Assistant, Technical (Under Training):23EC1008223IE1004523IE1004423IE1003122ME3601722ME3105023ME1002522ME3105122ME3103723CH1008823CH1008023CH1001623CH1005123CH1008323IM1002922IM3001523IM10032CDC, IIT Kharagpur",
+      "notice_by": "23AG36009",
+      "notice_time": "29-11-2026 23:52"
+    },
     {
       "id": "2011",
       "type": "PLACEMENT",
