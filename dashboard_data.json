@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "29 Nov 2026, 10:33:26 AM",
-  "next_check": "29 Nov 2026, 11:03:26 AM",
+  "last_check": "29 Nov 2026, 11:02:24 AM",
+  "next_check": "29 Nov 2026, 11:32:24 AM",
   "notice_count": 1805,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "1993",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Deloitte Touche Tohmatsu",
+      "notice": "The Assessment of Deloitte Touche Tohmatsu for the EDUT role is scheduled from 11:00 AM onwards on 29th November, 2026.Venue: Respective LocationsPOC: Srijan (+91 7991596448), Sumit (+91 9423252269)CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "29-11-2026 10:43"
+    },
     {
       "id": "1992",
       "type": "PLACEMENT",
@@ -13,15 +22,6 @@
       "notice": "All students eligible for placement are advised to take note of Intraday in the attached document.CDC,IITKharagpur",
       "notice_by": "23AG36009",
       "notice_time": "29-11-2026 09:13"
-    },
-    {
-      "id": "1991",
-      "type": "PLACEMENT",
-      "subject": "Urgent",
-      "company": "Deloitte Touche Tohmatsu",
-      "notice": "The Assessment of Deloitte Touche Tohmatsu for the EDUT role is scheduled from 11:00 AM onwards on 29th November, 2026.Venue: NR 211, Nalanda Classroom ComplexStudents are required to carry their original Institute ID card/Medical Book, failing which students will not be permitted to sit for the test.Please carry your laptops, pens, and papers.Students are requested to report 15 minutes prior to the reporting time.POC: Srijan (+91 7991596448), Sumit (+91 9423252269)CDC, IIT Kharagpur",
-      "notice_by": "23CE36001",
-      "notice_time": "29-11-2026 04:30"
     },
     {
       "id": "1989",
