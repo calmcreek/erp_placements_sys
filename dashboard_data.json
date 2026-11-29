@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "29 Nov 2026, 11:02:24 AM",
-  "next_check": "29 Nov 2026, 11:32:24 AM",
-  "notice_count": 1805,
+  "last_check": "29 Nov 2026, 11:32:46 AM",
+  "next_check": "29 Nov 2026, 12:02:46 PM",
+  "notice_count": 1806,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "1994",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "NALANDA FLOOR MAP",
+      "notice": "All students eligible for placement are advised to take note of Nalanda Floor plan in the attached document.CDC, IIT Kharagpur",
+      "notice_by": "23NA3AI44",
+      "notice_time": "29-11-2026 11:04"
+    },
     {
       "id": "1993",
       "type": "PLACEMENT",
