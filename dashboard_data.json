@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "29 Nov 2026, 10:32:29 PM",
-  "next_check": "29 Nov 2026, 11:02:29 PM",
-  "notice_count": 1820,
+  "last_check": "29 Nov 2026, 11:02:20 PM",
+  "next_check": "29 Nov 2026, 11:32:20 PM",
+  "notice_count": 1821,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2011",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Goldman Sachs",
+      "notice": "PFB the extended shortlist for Goldman Sachs for Quantitative Strategist:22CS3001423CS10063CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "29-11-2026 22:52"
+    },
     {
       "id": "2010",
       "type": "PLACEMENT",
