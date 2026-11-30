@@ -1,10 +1,37 @@
 {
-  "erp_status": "Error",
-  "last_check": "01 Dec 2026, 01:32:29 AM",
-  "next_check": null,
-  "notice_count": 1861,
+  "erp_status": "Connected",
+  "last_check": "01 Dec 2026, 02:32:29 AM",
+  "next_check": "01 Dec 2026, 03:02:29 AM",
+  "notice_count": 1864,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2070",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "INMOBI",
+      "notice": "PFB the extended interview shortlist for INMOBI for SDEI role:23MF1003423GG1004823EC1003323EE1000823CH1003722CH3EP1823CE1006423GG10001CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "01-12-2026 02:27"
+    },
+    {
+      "id": "2069",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "SLICE",
+      "notice": "PFB the extended interview shortlist for SLICE for Associate Product Manager:23EE1008323CS1003923EE1007223CS1006623EE1003223CS1001523EE10090CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "01-12-2026 01:58"
+    },
+    {
+      "id": "2068",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "SLICE",
+      "notice": "PFB the interview shortlist for SLICE for Analyst:23CH1008022NA3FP0523CH1002723EE1004423CS1002022CH3004123AE1004523MA10079CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "01-12-2026 01:42"
+    },
     {
       "id": "2067",
       "type": "PLACEMENT",
@@ -22261,5 +22288,5 @@
       "contract": ""
     }
   ],
-  "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "last_error": null
 }
