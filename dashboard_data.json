@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "30 Nov 2026, 02:02:23 PM",
-  "next_check": "30 Nov 2026, 02:32:23 PM",
-  "notice_count": 1839,
+  "last_check": "30 Nov 2026, 02:32:41 PM",
+  "next_check": "30 Nov 2026, 03:02:41 PM",
+  "notice_count": 1840,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2041",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "POCKET FM",
+      "notice": "PFB the extended interview shortlist for POCKET FM for Member of Technical Staff:22EC3902623MA1000323CS1003623MA10005CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "30-11-2026 14:20"
+    },
     {
       "id": "2040",
       "type": "PLACEMENT",
