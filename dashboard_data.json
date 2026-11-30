@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "01 Dec 2026, 03:32:40 AM",
-  "next_check": "01 Dec 2026, 04:02:40 AM",
-  "notice_count": 1867,
+  "last_check": "01 Dec 2026, 04:02:27 AM",
+  "next_check": "01 Dec 2026, 04:32:27 AM",
+  "notice_count": 1869,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2075",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "NAVI LIMITED",
+      "notice": "PFB the extended interview shortlist for NAVI LIMITED for Associate Product Manager I role:23EX1001222AR1002223BT1001122CE3100322MI3EP2622NA3001022ME31055CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "01-12-2026 03:40"
+    },
+    {
+      "id": "2074",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "NAVI LIMITED",
+      "notice": "PFB the extended interview shortlist for NAVI LIMITED for Associate Product Manager I role:23CE1008522MT3EP0922ME3FP01CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "01-12-2026 03:33"
+    },
     {
       "id": "2073",
       "type": "PLACEMENT",
