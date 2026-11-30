@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "30 Nov 2026, 05:02:22 PM",
-  "next_check": "30 Nov 2026, 05:32:22 PM",
-  "notice_count": 1843,
+  "last_check": "30 Nov 2026, 05:32:41 PM",
+  "next_check": "30 Nov 2026, 06:02:41 PM",
+  "notice_count": 1845,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2048",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Ixana",
+      "notice": "PFB interview shortlist-20CS91R1223CS1001723CS1005925CS60R3522CS3001123EC1009522EC3903423EC1001023EE1008323EE1000623EC1006422CS3004125CS60R2823CS1003623CS10055By order ,Dean, CD",
+      "notice_by": "17164",
+      "notice_time": "30-11-2026 17:29"
+    },
+    {
+      "id": "2047",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "CBA",
+      "notice": "PFB shortlist for CBA22NA3AI3923CS1007423EE1002322ME3FP4922CH3FP1522MI3301922IM3002122ME3EP2822MI3101922MF3IM0323IM1003223IE1004723EE1002523ME1005922EC3903223IE1003123ME1010223ME1009623CH1009925CS60R3123AG1000523CS1006023IE1004422EE3802322MT3004225CS60R3823BT1001022CS3003123EC1009822AE3003122ME3301123CE1000123AG1004523EE1004025AI60R2422EE3700725CS60R5123CS1006323MT1005323ME10050By order Dean, CD",
+      "notice_by": "17164",
+      "notice_time": "30-11-2026 17:27"
+    },
     {
       "id": "2046",
       "type": "PLACEMENT",
