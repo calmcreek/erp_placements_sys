@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "01 Dec 2026, 04:02:27 AM",
-  "next_check": "01 Dec 2026, 04:32:27 AM",
-  "notice_count": 1869,
+  "last_check": "01 Dec 2026, 04:32:37 AM",
+  "next_check": "01 Dec 2026, 05:02:37 AM",
+  "notice_count": 1870,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2077",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "NOVARTIS",
+      "notice": "PFB the extended interview shortlist for NOVARTIS for AI Specialist/Expert role:23CE10019CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "01-12-2026 04:10"
+    },
+    {
+      "id": "2076",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "AIRBUS",
+      "notice": "PFB the shortlist for Airbus:Associate Engineer - Advanced Engineering &System Studies25AE60R1222ME3300422ME3300925ME63R4022AE3003322ME31054Associate Engineer - Cabin25ME63R0923AE10043Associate Engineer - Flight Physics22AE3AI0422ME3601425ME62R12Associate Engineer - Industrialisation22IM3003323MF1000222MF3IM2623IE10005Associate Engineer - Industrialisation_Roboticsand Data Analytics25EE65R1923ME1002623AE1001525ME61R1625EC65R1725EE65R2023AE10045Associate Engineer - Physical Design andIntegration22ME3102122ME3301225ME63R47Associate Engineer - Propulsion SystemEngineer25AE60R1725AE60R0625AE60R1422AE30027Associate Engineer - Systems23ME1004622ME3301522ME3601722ME3601325EE62R1323AE10038Associate Engineer-Structures (Material andProcess Specialist)22AE3001022AE3001723ME1001825MT61R0422ME3104922ME31056By order,Dean, Career Development",
+      "notice_by": "17009",
+      "notice_time": "01-12-2026 04:05"
+    },
     {
       "id": "2075",
       "type": "PLACEMENT",
@@ -13,15 +31,6 @@
       "notice": "PFB the extended interview shortlist for NAVI LIMITED for Associate Product Manager I role:23EX1001222AR1002223BT1001122CE3100322MI3EP2622NA3001022ME31055CDC, IIT Kharagpur",
       "notice_by": "23CE36001",
       "notice_time": "01-12-2026 03:40"
-    },
-    {
-      "id": "2074",
-      "type": "PLACEMENT",
-      "subject": "Urgent",
-      "company": "NAVI LIMITED",
-      "notice": "PFB the extended interview shortlist for NAVI LIMITED for Associate Product Manager I role:23CE1008522MT3EP0922ME3FP01CDC, IIT Kharagpur",
-      "notice_by": "23CE36001",
-      "notice_time": "01-12-2026 03:33"
     },
     {
       "id": "2073",
