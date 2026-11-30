@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "30 Nov 2026, 05:32:32 AM",
-  "next_check": "30 Nov 2026, 06:02:32 AM",
-  "notice_count": 1824,
+  "last_check": "30 Nov 2026, 06:02:13 AM",
+  "next_check": "30 Nov 2026, 06:32:13 AM",
+  "notice_count": 1826,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2026",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Multiple Companies",
+      "notice": "PFA the shorlist for multiple companies:1. Nutanix2. Javis3. NVIDIA4. YCP Auctus5. ProdigalBy order,Dean, Career Development",
+      "notice_by": "17009",
+      "notice_time": "30-11-2026 06:01"
+    },
+    {
+      "id": "2025",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Multiple Companies",
+      "notice": "PFA the shorlist for multiple companies:1. Eternal2. Urban Company3. Harness4. BluestoneBy order,Dean, Career Development",
+      "notice_by": "17009",
+      "notice_time": "30-11-2026 05:38"
+    },
     {
       "id": "2016",
       "type": "PLACEMENT",
