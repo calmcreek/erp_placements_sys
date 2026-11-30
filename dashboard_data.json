@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "30 Nov 2026, 01:02:21 PM",
-  "next_check": "30 Nov 2026, 01:32:21 PM",
-  "notice_count": 1837,
+  "last_check": "30 Nov 2026, 01:32:34 PM",
+  "next_check": "30 Nov 2026, 02:02:34 PM",
+  "notice_count": 1838,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2039",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "ETERNAL",
+      "notice": "PFB the extended interview shortlist for ETERNAL for Machine Learning Scientist:22HS23022CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "30-11-2026 13:04"
+    },
     {
       "id": "2038",
       "type": "PLACEMENT",
