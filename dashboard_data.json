@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "01 Dec 2026, 02:32:29 AM",
-  "next_check": "01 Dec 2026, 03:02:29 AM",
-  "notice_count": 1864,
+  "last_check": "01 Dec 2026, 03:02:32 AM",
+  "next_check": "01 Dec 2026, 03:32:32 AM",
+  "notice_count": 1865,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2071",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "HOULIHAN LOKEY",
+      "notice": "PFB the extended interview shortlist for HOULIHAN LOKEY for Analyst role:23CH10078CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "01-12-2026 02:42"
+    },
     {
       "id": "2070",
       "type": "PLACEMENT",
