@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "30 Nov 2026, 08:02:17 PM",
-  "next_check": "30 Nov 2026, 08:32:17 PM",
-  "notice_count": 1845,
+  "last_check": "30 Nov 2026, 08:32:37 PM",
+  "next_check": "30 Nov 2026, 09:02:37 PM",
+  "notice_count": 1847,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2050",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Natwest Group",
+      "notice": "PFB the shortlist for Natwest.22AE3AI0322CH3000522CH3FP1622CS3004922EC3900922EC3904122EE3800822EE3802222EE3AI2222ME3104622MT3EP0922NA3EP2523AE1004523AG1004623CE1001623CH1004823IM1001023IM1002423IM1002723IM1004123MI1000523MI1003523MI1005623MT10020By order,Dean, Career Development",
+      "notice_by": "17164",
+      "notice_time": "30-11-2026 20:30"
+    },
+    {
+      "id": "2049",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "BLUESTONE",
+      "notice": "PFB the extended interview shortlist for BLUESTONE for Associate Product Manager:22IM3004022CE3601522HS23018CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "30-11-2026 20:06"
+    },
     {
       "id": "2048",
       "type": "PLACEMENT",
