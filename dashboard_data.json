@@ -1,10 +1,28 @@
 {
-  "erp_status": "Error",
-  "last_check": "30 Nov 2026, 11:32:56 AM",
-  "next_check": null,
-  "notice_count": 1833,
+  "erp_status": "Connected",
+  "last_check": "30 Nov 2026, 12:33:10 PM",
+  "next_check": "30 Nov 2026, 01:03:10 PM",
+  "notice_count": 1835,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2036",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "BLACKROCK",
+      "notice": "PFB the extended interview shortlist for Blackrock (AI & ML Engineer Analyst role) -22CH30041By order,Dean, CD",
+      "notice_by": "17164",
+      "notice_time": "30-11-2026 11:51"
+    },
+    {
+      "id": "2035",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "NUTANIX",
+      "notice": "PFB the extended interview shortlist for NUTANIX for Member of Technical Staff:22EE3700522EE3800423EC1000323EE10008CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "30-11-2026 11:49"
+    },
     {
       "id": "2034",
       "type": "PLACEMENT",
@@ -22009,5 +22027,5 @@
       "contract": ""
     }
   ],
-  "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "last_error": null
 }
