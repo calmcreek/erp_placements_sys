@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "30 Nov 2026, 12:33:10 PM",
-  "next_check": "30 Nov 2026, 01:03:10 PM",
-  "notice_count": 1835,
+  "last_check": "30 Nov 2026, 01:02:21 PM",
+  "next_check": "30 Nov 2026, 01:32:21 PM",
+  "notice_count": 1837,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2038",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "AMERICAN EXPRESS",
+      "notice": "PFB the extended interview shortlist for AMERICAN EXPRESS for Management Trainee - AI Research:23CS1002223CS1000723MA1003923MA1004423MA1000323CS1005923MA1006623CS1004023CS1005423CS1000322CS3001122CS3006522MA2500623CS1004923CS1006023MA10029CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "30-11-2026 12:52"
+    },
+    {
+      "id": "2037",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "NVIDIA Graphics Pvt Ltd",
+      "notice": "PFB the extended interview shortlist for NVIDIA Graphics Pvt Ltd for Hardware Engineer:23EC1001223EC1009523EC10101CDC, IIT Kharagpur.",
+      "notice_by": "23MI33009",
+      "notice_time": "30-11-2026 12:39"
+    },
     {
       "id": "2036",
       "type": "PLACEMENT",
