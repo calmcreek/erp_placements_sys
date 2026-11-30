@@ -1,10 +1,19 @@
 {
-  "erp_status": "Error",
-  "last_check": "30 Nov 2026, 04:02:18 PM",
-  "next_check": null,
-  "notice_count": 1842,
+  "erp_status": "Connected",
+  "last_check": "30 Nov 2026, 05:02:22 PM",
+  "next_check": "30 Nov 2026, 05:32:22 PM",
+  "notice_count": 1843,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2046",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "AMERICAN EXPRESS",
+      "notice": "PFB the extended interview shortlist for AMERICAN EXPRESS for Management Trainee - Data Science & Analytics:22CH3FP1122ME3AI3323MI1003722EC3702122CS3002822CE3AI1422MA2500223EC1008522NA3FP0523IE1001323IM1004923AG1004123HS1006823ME1010623MI1004322EE3700723EE1002323IM1003223CS1001523HS1000322NA3AI3923EC1001023EE1002523IE1004523CS10013CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "30-11-2026 16:50"
+    },
     {
       "id": "2044",
       "type": "PLACEMENT",
@@ -22090,5 +22099,5 @@
       "contract": ""
     }
   ],
-  "last_error": "Could not find the new ERP OTP email."
+  "last_error": null
 }
