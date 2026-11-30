@@ -1,10 +1,46 @@
 {
-  "erp_status": "Error",
-  "last_check": "30 Nov 2026, 10:02:22 PM",
-  "next_check": null,
-  "notice_count": 1850,
+  "erp_status": "Connected",
+  "last_check": "30 Nov 2026, 11:02:22 PM",
+  "next_check": "30 Nov 2026, 11:32:22 PM",
+  "notice_count": 1854,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2059",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "POCKET FM",
+      "notice": "PFB the extended interview shortlist for POCKET FM for Management Trainee:22ME3300923MF1003523NA1001023NA1002722ME3FP27CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "30-11-2026 23:00"
+    },
+    {
+      "id": "2058",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Multiple Companies",
+      "notice": "PFA the shortlist for multiple companies.1. Ixana2. Novartis3. SLB4. Sarvam5. Warner Music Group6. Paytm7. RISACDC, IIT Kharagpur",
+      "notice_by": "17164",
+      "notice_time": "30-11-2026 22:52"
+    },
+    {
+      "id": "2057",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Multiple Companies",
+      "notice": "PFA the shortlist for multiple companies.1. Pocket FM2. Slice3. Meesho4. Natwest5. InMobi6. CBA7. Texas Instruments8. Ixana9. RV Capital10. LAT AerospaceCDC, IIT Kharagpur",
+      "notice_by": "17164",
+      "notice_time": "30-11-2026 22:22"
+    },
+    {
+      "id": "2056",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "SLB",
+      "notice": "PFA the shortlist for SLB.By order,Dean, Career Development",
+      "notice_by": "23AG36009",
+      "notice_time": "30-11-2026 22:20"
+    },
     {
       "id": "2055",
       "type": "PLACEMENT",
@@ -22162,5 +22198,5 @@
       "contract": ""
     }
   ],
-  "last_error": "ERP authentication failed."
+  "last_error": null
 }
