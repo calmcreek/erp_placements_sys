@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "30 Nov 2026, 01:32:34 PM",
-  "next_check": "30 Nov 2026, 02:02:34 PM",
-  "notice_count": 1838,
+  "last_check": "30 Nov 2026, 02:02:23 PM",
+  "next_check": "30 Nov 2026, 02:32:23 PM",
+  "notice_count": 1839,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2040",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "URBAN COMPANY",
+      "notice": "PFB the extended interview shortlist for URBAN COMPANY for Senior Category Manager:22MI3102623HS1004522NA3EP1922ME3105023HS1000322BT3000722ME3100123HS1006822AR1002222AG3200322CE3601023IM1004923AE10041CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "30-11-2026 13:37"
+    },
     {
       "id": "2039",
       "type": "PLACEMENT",
