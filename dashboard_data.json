@@ -1,10 +1,19 @@
 {
-  "erp_status": "Error",
-  "last_check": "01 Dec 2026, 10:02:30 PM",
-  "next_check": null,
-  "notice_count": 1904,
+  "erp_status": "Connected",
+  "last_check": "01 Dec 2026, 11:02:26 PM",
+  "next_check": "01 Dec 2026, 11:32:26 PM",
+  "notice_count": 1905,
   "placement_count": 345,
   "notices": [
+    {
+      "id": "2117",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "INTRADAY",
+      "notice": "PFA the Intraday for 1st December.CDC, IIT Kharagpur.",
+      "notice_by": "23EE38007",
+      "notice_time": "01-12-2026 23:02"
+    },
     {
       "id": "2116",
       "type": "PLACEMENT",
@@ -22664,5 +22673,5 @@
       "contract": ""
     }
   ],
-  "last_error": "HTTPSConnectionPool(host='erp.iitkgp.ac.in', port=443): Max retries exceeded with url: /IIT_ERP3/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='erp.iitkgp.ac.in', port=443) at 0x7f63066324b0>, 'Connection to erp.iitkgp.ac.in timed out. (connect timeout=30)'))"
+  "last_error": null
 }
