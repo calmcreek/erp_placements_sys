@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "01 Dec 2026, 01:02:19 PM",
-  "next_check": "01 Dec 2026, 01:32:19 PM",
-  "notice_count": 1880,
+  "last_check": "01 Dec 2026, 01:32:33 PM",
+  "next_check": "01 Dec 2026, 02:02:33 PM",
+  "notice_count": 1882,
   "placement_count": 344,
   "notices": [
+    {
+      "id": "2091",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Multiple Companies",
+      "notice": "PFA the shortlist for multiple companies.1. Accenture Japan2. GE Vernova3. EXL Analytics4. Accenture5. Optimist6. Takshashila Consulting7. OLACDC, IIT Kharagpur",
+      "notice_by": "23039",
+      "notice_time": "01-12-2026 13:23"
+    },
+    {
+      "id": "2090",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "TRANSUNION",
+      "notice": "PFB the extended interview shortlist for TRANSUNION for Graduate Software Engineer:21CS3001822CS3004722EE3800222EE3802822IE3500322EC3901622EC3904723EE1005223EC10033CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "01-12-2026 13:14"
+    },
     {
       "id": "2088",
       "type": "PLACEMENT",
