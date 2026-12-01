@@ -1,18 +1,36 @@
 {
   "erp_status": "Connected",
-  "last_check": "02 Dec 2026, 12:32:39 AM",
-  "next_check": "02 Dec 2026, 01:02:39 AM",
-  "notice_count": 1909,
+  "last_check": "02 Dec 2026, 01:02:31 AM",
+  "next_check": "02 Dec 2026, 01:32:31 AM",
+  "notice_count": 1911,
   "placement_count": 345,
   "notices": [
     {
-      "id": "2121",
+      "id": "2126",
       "type": "PLACEMENT",
       "subject": "Shortlist",
       "company": "Multiple Companies",
-      "notice": "PFA the shortlist for multiple companies.NoBrokerAIRA MatrixMathWorksIQVIAnergy AspectsESRIInfineonNexus OneICICI BankCDC",
+      "notice": "PFA the shortlist for multiple companies.Cars24IDFC First Bank ICICI Securities Fischer Jordan ExxonMobil IBMCDC, IIT Kharagpur",
       "notice_by": "17164",
-      "notice_time": "02-12-2026 00:27"
+      "notice_time": "02-12-2026 00:58"
+    },
+    {
+      "id": "2125",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Multiple Companies",
+      "notice": "PFA the shortlist for multiple companies.NoBrokerAIRA MatrixMathWorksIQVIAEnergy AspectsESRIInfineon TechnologiesNexusOneICICI BankCDC, IIT Kharagpur",
+      "notice_by": "17164",
+      "notice_time": "02-12-2026 00:55"
+    },
+    {
+      "id": "2123",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Multiple Companies",
+      "notice": "PFA the shortlist for multiple companies.LyskraftFlipkartTekionRoute MobileKalam Labs CDC, IIT Kharagpur",
+      "notice_by": "17164",
+      "notice_time": "02-12-2026 00:49"
     },
     {
       "id": "2120",
