@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "01 Dec 2026, 05:32:33 PM",
-  "next_check": "01 Dec 2026, 06:02:33 PM",
-  "notice_count": 1891,
+  "last_check": "01 Dec 2026, 06:02:26 PM",
+  "next_check": "01 Dec 2026, 06:32:26 PM",
+  "notice_count": 1892,
   "placement_count": 345,
   "notices": [
+    {
+      "id": "2103",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Cerebras systems",
+      "notice": "PFB the extended interview shortlist for CEREBRAS SYSTEMS for AI Silicon Design Verification Engineer:25AT63R0225EC62R2525EC64R1522EC37026CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "01-12-2026 17:52"
+    },
     {
       "id": "2102",
       "type": "PLACEMENT",
