@@ -1,10 +1,64 @@
 {
   "erp_status": "Connected",
-  "last_check": "01 Dec 2026, 08:02:17 PM",
-  "next_check": "01 Dec 2026, 08:32:17 PM",
-  "notice_count": 1894,
+  "last_check": "01 Dec 2026, 08:32:49 PM",
+  "next_check": "01 Dec 2026, 09:02:49 PM",
+  "notice_count": 1900,
   "placement_count": 345,
   "notices": [
+    {
+      "id": "2111",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "ICICI Securities",
+      "notice": "PFB shortlist for ICICI Securities -23MF1000423EC1001623ME1001422AR1000223IE1002023ME1005423CH1004423NA1003023AE1002823ME1007223IE1000623ME1001623EE1001423CS1002023CS1004623CS1004823BT1002323ME1007823ME10015CDC",
+      "notice_by": "17164",
+      "notice_time": "01-12-2026 20:21"
+    },
+    {
+      "id": "2110",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Kalam Labs (legal name: Elixar Systems Pvt Ltd)",
+      "notice": "PFB shortlist for Kalam Labs -22AE3001622AE3AI0423AE1001523ME1012022AE3001923EE1001923EE1002025EE61R1122ME31053CDC",
+      "notice_by": "17164",
+      "notice_time": "01-12-2026 20:20"
+    },
+    {
+      "id": "2109",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "ICICI Bank",
+      "notice": "PFB shortlist for ICICI Bank -23IM1002423CE1002223AE1002823CH1008423MT1004023AG1003923CH1001523ME1007823IE1000523MT1000523AE1004523CH1008923AG1002123NA1001923ME1010223BT1002323EC1001623AG1004523CH1007423CE1003223MT1005823IM1004623MF1004123NA1003023MF1000723BT1000223ME1006623EE1006123MI1002523IM1002823IE1000723IM1003223AG1001823AE1003823CH1003423NA1003523AG1004423MI1004723CE1002423ME1005323CE1004523MI1000223NA1000723CH1000923NA1003123NA1001123CH1006423AG10011CDC",
+      "notice_by": "17164",
+      "notice_time": "01-12-2026 20:18"
+    },
+    {
+      "id": "2108",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Alstom",
+      "notice": "PFB shortlist for Alstom -22CS72P0422CS3002922CS3007024CS71P0125CS60R0425CS60R0725CS60R0825CS60R1225CS60R1925CS60R7525CS60R2225CS60R49CDC",
+      "notice_by": "17164",
+      "notice_time": "01-12-2026 20:17"
+    },
+    {
+      "id": "2107",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Nobroker",
+      "notice": "PFB shortlist for Nobroker -Applied Scientist22CS3001124CS71P0125AI60R24ADS23CH1003022HS2302222MA2500622CH3FP3022ME3100322BT3001222CS3004922EE3800822ME31058CDC",
+      "notice_by": "17164",
+      "notice_time": "01-12-2026 20:16"
+    },
+    {
+      "id": "2106",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "ESRI",
+      "notice": "PFB shortlist for DS Role -22AE3001022AG3603022BT3001222BT3001522BT3AI1022CH3000522CH3004622CH3FP1523CH1009623CY1003923CE1000122CS3002923CS1003623CS1004923CS1008823EE1008723IE1000123IE1001022EC3903822EX2300322HS2302223HS1005022MA2500623MA1007322ME3100322ME3101022ME3105922ME3301122ME3EP2122ME3FP4123ME1001923ME10059CDC, IIT Kharagpur",
+      "notice_by": "17164",
+      "notice_time": "01-12-2026 20:14"
+    },
     {
       "id": "2105",
       "type": "PLACEMENT",
