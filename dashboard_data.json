@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "01 Dec 2026, 09:32:32 PM",
-  "next_check": "01 Dec 2026, 10:02:32 PM",
-  "notice_count": 1902,
+  "last_check": "01 Dec 2026, 10:02:30 PM",
+  "next_check": "01 Dec 2026, 10:32:30 PM",
+  "notice_count": 1904,
   "placement_count": 345,
   "notices": [
+    {
+      "id": "2116",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "IDFC First Bank",
+      "notice": "PFB shortlist for IDFC First Bank -22ME3105922ME3300922CH3FP1523BT1000722IM3001523GG1000123EE1008723EC1001023CS1003922EC3700822CH3FP5723ME1001923MF1000723NA10001CDC",
+      "notice_by": "17164",
+      "notice_time": "01-12-2026 22:00"
+    },
+    {
+      "id": "2115",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "NexusOne",
+      "notice": "PFB shortlist for NexusOne-25AI60R1823CS1008923MA1007523MA1000525CS60R7525MA60R0725MA60R3525MA60R3923MA1000325AI60R0923MA1007325CS60R6023MA1006623CS1000325MA60R2223CS1004623CS1000922CS3001125MA60R2125AI60R2725CS60R2825CS60R3123CS1004925AI60R0625CS60R6225MA4001025AI60R1623CS1006025MA60R0425MA60R2022MA2500225CS60R5425AI60R0725MA60R1425CS60R36CDC",
+      "notice_by": "17164",
+      "notice_time": "01-12-2026 21:52"
+    },
     {
       "id": "2114",
       "type": "PLACEMENT",
