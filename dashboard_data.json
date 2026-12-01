@@ -1,7 +1,7 @@
 {
-  "erp_status": "Error",
-  "last_check": "01 Dec 2026, 05:32:46 AM",
-  "next_check": null,
+  "erp_status": "Connected",
+  "last_check": "01 Dec 2026, 05:56:36 AM",
+  "next_check": "01 Dec 2026, 06:26:36 AM",
   "notice_count": 1873,
   "placement_count": 344,
   "notices": [
@@ -22369,5 +22369,5 @@
       "contract": ""
     }
   ],
-  "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "last_error": null
 }
