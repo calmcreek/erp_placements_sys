@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "01 Dec 2026, 04:32:47 PM",
-  "next_check": "01 Dec 2026, 05:02:47 PM",
-  "notice_count": 1889,
+  "last_check": "01 Dec 2026, 05:02:15 PM",
+  "next_check": "01 Dec 2026, 05:32:15 PM",
+  "notice_count": 1890,
   "placement_count": 345,
   "notices": [
+    {
+      "id": "2101",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Ola",
+      "notice": "PFB the extended interview shortlist for OLA for Graduate Engineer Trainee (GET) - Product & Advanced Manufacturing role:22ME3104923ME10106PFB the extended interview shortlist for OLA for Graduate Engineer Trainee (GET) - Software & Applied AI role:23EE10087CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "01-12-2026 16:58"
+    },
     {
       "id": "2100",
       "type": "PLACEMENT",
