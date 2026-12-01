@@ -1,10 +1,28 @@
 {
-  "erp_status": "Error",
-  "last_check": "01 Dec 2026, 06:32:51 PM",
-  "next_check": null,
-  "notice_count": 1892,
+  "erp_status": "Connected",
+  "last_check": "01 Dec 2026, 07:33:12 PM",
+  "next_check": "01 Dec 2026, 08:03:12 PM",
+  "notice_count": 1894,
   "placement_count": 345,
   "notices": [
+    {
+      "id": "2105",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "IDFC First Bank",
+      "notice": "PFB the shortlist for IDFC FIRST Bank.23MA1003623ME1004322NA3FP0523CY1001522ME3105922ME3300922CH3FP1523BT1000722IM3001522ME3301623GG1000123IE1001023EE1008723CS1000322CS3001123EC1001023CS1004923CS1003923EC1007223CS1004022EC3903222EC3700823EC10030CDC, IIT Kharagpur",
+      "notice_by": "23039",
+      "notice_time": "01-12-2026 19:09"
+    },
+    {
+      "id": "2104",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Flipkart",
+      "notice": "PFB the shortlist for Flipkart.23CY1001522AE3AI0422MT3002122AG3FP3822EE3800823MI1000523MA1008022EX2300223EX1002723MA1006623MI1001425AI60R1022IM3000623HS1003722MI31045CDC, IIT Kharagpur",
+      "notice_by": "23039",
+      "notice_time": "01-12-2026 19:07"
+    },
     {
       "id": "2103",
       "type": "PLACEMENT",
@@ -22556,5 +22574,5 @@
       "contract": ""
     }
   ],
-  "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "last_error": null
 }
