@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "01 Dec 2026, 05:02:15 PM",
-  "next_check": "01 Dec 2026, 05:32:15 PM",
-  "notice_count": 1890,
+  "last_check": "01 Dec 2026, 05:32:33 PM",
+  "next_check": "01 Dec 2026, 06:02:33 PM",
+  "notice_count": 1891,
   "placement_count": 345,
   "notices": [
+    {
+      "id": "2102",
+      "type": "PLACEMENT",
+      "subject": "CV Submission",
+      "company": "Walter P Moore Engineering India Pvt Ltd",
+      "notice": "The CV submission of Walter P Moore for all roles has been opened till 11.59 hrs 3rd Dec 2026Interested and eligible students are advised to apply within the given deadline. No further extensions will be given.CDC, IIT Kharagpur",
+      "notice_by": "17164",
+      "notice_time": "01-12-2026 17:15"
+    },
     {
       "id": "2101",
       "type": "PLACEMENT",
