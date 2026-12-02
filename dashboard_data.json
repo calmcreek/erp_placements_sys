@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "02 Dec 2026, 12:32:32 PM",
-  "next_check": "02 Dec 2026, 01:02:32 PM",
-  "notice_count": 1933,
+  "last_check": "02 Dec 2026, 01:02:25 PM",
+  "next_check": "02 Dec 2026, 01:32:25 PM",
+  "notice_count": 1934,
   "placement_count": 345,
   "notices": [
+    {
+      "id": "2151",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Multiple Companies",
+      "notice": "PFA shortlist for multiple companies.1. PINE LAB2. FUJITSU3. CATERPILLAR4. REKISE MARINE5. ETERNAL6. SIEMENSCDC, IIT Kharagpur",
+      "notice_by": "23039",
+      "notice_time": "02-12-2026 12:41"
+    },
     {
       "id": "2150",
       "type": "PLACEMENT",
