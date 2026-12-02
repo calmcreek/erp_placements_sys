@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "02 Dec 2026, 08:32:38 PM",
-  "next_check": "02 Dec 2026, 09:02:38 PM",
-  "notice_count": 1950,
+  "last_check": "02 Dec 2026, 09:02:26 PM",
+  "next_check": "02 Dec 2026, 09:32:26 PM",
+  "notice_count": 1952,
   "placement_count": 346,
   "notices": [
+    {
+      "id": "2170",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "LTM",
+      "notice": "All eligible students appearing for the LTM Assessment are hereby instructed to fill out the eligibility form while proceeding with the assessment.Students are advised to complete the form at the earliest and upload the same during the assessment.CDC, IIT Kharagpur",
+      "notice_by": "23MF3FP60",
+      "notice_time": "02-12-2026 20:53"
+    },
+    {
+      "id": "2169",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "LTM",
+      "notice": "All eligible students are hereby informed that the LTM Assessment is scheduled for 2nd December 2026, from 8:00 PM onwards.Please note that this is a window-based assessment, and all eligible students must complete the test by 2:00 AM on 3rd December 2026.The assessment links have already been shared with the eligible candidates.CDC, IIT Kharagpur",
+      "notice_by": "23MF3FP60",
+      "notice_time": "02-12-2026 20:37"
+    },
     {
       "id": "2168",
       "type": "PLACEMENT",
