@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "02 Dec 2026, 09:02:26 PM",
-  "next_check": "02 Dec 2026, 09:32:26 PM",
-  "notice_count": 1952,
+  "last_check": "02 Dec 2026, 09:32:28 PM",
+  "next_check": "02 Dec 2026, 10:02:28 PM",
+  "notice_count": 1953,
   "placement_count": 346,
   "notices": [
+    {
+      "id": "2171",
+      "type": "PLACEMENT",
+      "subject": "General",
+      "company": "Multiple Companies",
+      "notice": "All students are hereby informed that, upon receiving an offer from an organization or company, they will be blocked on the ERP system against that specific company.Please note that, comprehensive profile-based blocking may not always be feasible.In this regard, students are advised not to worry regarding the same and company will share the offer letter as per their selected roles.CDC, IIT Kharagpur",
+      "notice_by": "23039",
+      "notice_time": "02-12-2026 21:14"
+    },
     {
       "id": "2170",
       "type": "PLACEMENT",
