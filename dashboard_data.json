@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "02 Dec 2026, 02:02:14 PM",
-  "next_check": "02 Dec 2026, 02:32:14 PM",
-  "notice_count": 1934,
+  "last_check": "02 Dec 2026, 02:32:49 PM",
+  "next_check": "02 Dec 2026, 03:02:49 PM",
+  "notice_count": 1936,
   "placement_count": 345,
   "notices": [
+    {
+      "id": "2153",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Auronova Consulting",
+      "notice": "PFB the extended interview shortlist for AURONOVA CONSULTING for Analyst role:22CH3000223HS1002323MI1002422MA2501222MI3104522MI3301523AG10046CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "02-12-2026 14:23"
+    },
+    {
+      "id": "2152",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Eternal",
+      "notice": "PFB the extended interview shortlist for ETERNAL for Assistant Program Manager role:22ME3101323MI1004123GG1003022NA3000622GG2300922NA3002922EX2301723MF1000122CE3602022MF3IM2122AG3600323MI1003422AG3602323MI1002523AG10024CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "02-12-2026 14:21"
+    },
     {
       "id": "2151",
       "type": "PLACEMENT",
