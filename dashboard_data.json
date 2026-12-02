@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "02 Dec 2026, 02:56:52 PM",
-  "next_check": "02 Dec 2026, 03:26:52 PM",
-  "notice_count": 1938,
+  "last_check": "02 Dec 2026, 03:02:20 PM",
+  "next_check": "02 Dec 2026, 03:32:20 PM",
+  "notice_count": 1939,
   "placement_count": 345,
   "notices": [
+    {
+      "id": "2156",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Exxonmobil",
+      "notice": "PFB the interview shortlist for EXXON MOBIL for multiple roles:22CE3100122CE3600922CH3001122CH3FP2022MI3PE0122MT3001122MT3002022MT3002622NA3002122NA3002922NA3003523EE1006123ME1004123ME1010823ME1011925CE65R1225CE65R1425CE65R1725CH60R5425ME62R0825MT61R0525MT61R0625MT61R1825MT61R2225NA60R07CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "02-12-2026 14:56"
+    },
     {
       "id": "2155",
       "type": "PLACEMENT",
