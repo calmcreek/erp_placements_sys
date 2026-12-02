@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "02 Dec 2026, 07:32:23 AM",
-  "next_check": "02 Dec 2026, 08:02:23 AM",
-  "notice_count": 1919,
+  "last_check": "02 Dec 2026, 08:02:15 AM",
+  "next_check": "02 Dec 2026, 08:32:15 AM",
+  "notice_count": 1920,
   "placement_count": 345,
   "notices": [
+    {
+      "id": "2137",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "ICICI Bank",
+      "notice": "PFB the extended shortlist for ICICI Bank for Manager-1 Role:23NA1004523MT1001823MI1005223ME1010623ME1009423IM1001122AR1000223IE1002323IE1000623CH1008323CH1005923CH1000823CE1003323AG1002823CE10011CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "02-12-2026 07:30"
+    },
     {
       "id": "2134",
       "type": "PLACEMENT",
