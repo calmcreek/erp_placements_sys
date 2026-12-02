@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "02 Dec 2026, 02:32:49 PM",
-  "next_check": "02 Dec 2026, 03:02:49 PM",
-  "notice_count": 1936,
+  "last_check": "02 Dec 2026, 02:56:52 PM",
+  "next_check": "02 Dec 2026, 03:26:52 PM",
+  "notice_count": 1938,
   "placement_count": 345,
   "notices": [
+    {
+      "id": "2155",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "MeltPlan Inc",
+      "notice": "PFB the extended interview shortlist for MELTPLAN INC for Software Engineer role:22HS2301122MA2500123CE1006422EC3904423EC10011CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "02-12-2026 14:55"
+    },
+    {
+      "id": "2154",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Pine Labs",
+      "notice": "PFB the extended interview shortlist for PINE LABS for Software Development Engineer role:23EC1003323BT1001422CH3005422AG3602322CS3004822CS3003723EX1001122CS3002922AG3200323IE1000623EX1004223CH1009222CE3601622GG2301222MI3101422IM3001523EE1008723ME1007225CS60R2523AE1004122ME3105922EE3801522CH3FP5722ME3EP2123MA1004425AI60R1822CH3FP20CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "02-12-2026 14:41"
+    },
     {
       "id": "2153",
       "type": "PLACEMENT",
