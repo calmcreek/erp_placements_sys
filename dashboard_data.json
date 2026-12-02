@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "02 Dec 2026, 06:02:15 AM",
-  "next_check": "02 Dec 2026, 06:32:15 AM",
-  "notice_count": 1918,
+  "last_check": "02 Dec 2026, 06:32:38 AM",
+  "next_check": "02 Dec 2026, 07:02:38 AM",
+  "notice_count": 1920,
   "placement_count": 345,
   "notices": [
+    {
+      "id": "2136",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "ICICI Bank",
+      "notice": "PFB the extended shortlist for ICICI Bank for Manager 1 role:22AR1000223AG1002823CE1003323CH1000823CH1005923CH1008323IE1000623IE1002323IM1001123ME1009423ME1010623MI1004923MI1005223MT1001823NA10045CDC, IIT Kharagpur",
+      "notice_by": "23MI33009",
+      "notice_time": "02-12-2026 06:28"
+    },
+    {
+      "id": "2134",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "ESRI",
+      "notice": "PFB the extended interview shortlist for ESRI for the Data Scientist I Role.22AG3AI0522MA2500222ME3105222ME3FP4023CE1006423CY1001823GG1001123GG1001923MA1002123MI10002CDC, IIT Kharagpur",
+      "notice_by": "23EE38007",
+      "notice_time": "02-12-2026 06:12"
+    },
     {
       "id": "2133",
       "type": "PLACEMENT",
