@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "04 Dec 2026, 01:02:09 AM",
-  "next_check": "04 Dec 2026, 01:32:09 AM",
-  "notice_count": 2008,
+  "last_check": "04 Dec 2026, 01:32:41 AM",
+  "next_check": "04 Dec 2026, 02:02:41 AM",
+  "notice_count": 2010,
   "placement_count": 354,
   "notices": [
+    {
+      "id": "2234",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "BIRLA PIVOT",
+      "notice": "All the students are hereby informed that the interviews for BIRLA PIVOT for the shortlisted students for the role of Associate Software Engineer will be conducted from 9:00 AM onwards on 4th December, 2026.Venue : NALANDA COMPLEXThe shortlist for the interviews will be released soon. Shortlisted students are advised to report at the venue on time.CDC, IIT Kharagpur",
+      "notice_by": "23BT30016",
+      "notice_time": "04-12-2026 01:18"
+    },
+    {
+      "id": "2233",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Tolaram Group",
+      "notice": "All the applicants of Tolaram Group are requested to fill the form given below for additional details by 2:00 PM, 4th December 2026.Form Link: https://forms.gle/iozhnHSubhJSA38E9Note: It is mandatory for all the applicants to fill the form within the given deadline, else you won't be considered for the further process.All the eligible students are advised to fill the form within the given deadline.No further extensions will be given.CDC, IIT Kharagpur",
+      "notice_by": "23AG36009",
+      "notice_time": "04-12-2026 01:04"
+    },
     {
       "id": "2231",
       "type": "PLACEMENT",
