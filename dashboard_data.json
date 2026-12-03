@@ -1,10 +1,37 @@
 {
   "erp_status": "Connected",
-  "last_check": "03 Dec 2026, 08:02:33 PM",
-  "next_check": "03 Dec 2026, 08:32:33 PM",
-  "notice_count": 1993,
+  "last_check": "03 Dec 2026, 08:33:03 PM",
+  "next_check": "03 Dec 2026, 09:03:03 PM",
+  "notice_count": 1996,
   "placement_count": 354,
   "notices": [
+    {
+      "id": "2218",
+      "type": "PLACEMENT",
+      "subject": "Schedule",
+      "company": "CDC Placement Schedule for 3rd December 2026",
+      "notice": "All students eligible for placement are advised to take note of the tentative placement schedule for Thursday, 3rd December 2026.1. [TEST] AXTRIA (9:00 PM  10:00 PM)2. [TEST] BIRLA PIVOT (10:00 PM  11:00 PM)3. [TEST] AUXO AI (11:00 PM  12:30 AM)4. [TEST] XION MULTIVENTURES (7:30 AM - 9:00 AM) (4th December 2026)Note: Links for the tests and other relevant details will be shared separately. Room allocations and other necessary instructions for the assessments will be communicated prior to the respective tests.CDC, IIT Kharagpur",
+      "notice_by": "23MF3FP60",
+      "notice_time": "03-12-2026 20:30"
+    },
+    {
+      "id": "2216",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "C-DOT",
+      "notice": "pfb shortlist for C-DOT-25EC63R0825EC62R1125EC63R2325EC62R3825EC62R2225EC62R0225EC64R0425EC62R3625EC65R1025EC65R1225EC63R0225EC63R1825EC62R2325EC63R2025EC65R0625EC62R2925EC64R2025EC65R1925EC62R01-CDC",
+      "notice_by": "17164",
+      "notice_time": "03-12-2026 20:27"
+    },
+    {
+      "id": "2215",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Royal Tier Maison Co",
+      "notice": "pfb shortlist of RTM-22AR1000122AR1000922AR1002022AR1002122AR1000322CE3100423CE1004825AR07R0225AR60R0325AR60R3825AR61R0125AR61R0225AR61R1225AR61R2025ID60R1625ID60R1925AR61R2125AR60R1822AR1002425AR60R31-CDC",
+      "notice_by": "17164",
+      "notice_time": "03-12-2026 20:25"
+    },
     {
       "id": "2214",
       "type": "PLACEMENT",
