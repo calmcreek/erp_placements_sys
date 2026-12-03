@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "03 Dec 2026, 05:32:38 PM",
-  "next_check": "03 Dec 2026, 06:02:38 PM",
-  "notice_count": 1986,
+  "last_check": "03 Dec 2026, 06:02:34 PM",
+  "next_check": "03 Dec 2026, 06:32:34 PM",
+  "notice_count": 1987,
   "placement_count": 352,
   "notices": [
+    {
+      "id": "2208",
+      "type": "PLACEMENT",
+      "subject": "CV Submission",
+      "company": "TATA STEEL",
+      "notice": "The CV submission of Tata Steel for the all the roles has been extended till 11:59 PM, 3rd December, 2026 due to revised eligibility.Interested and eligible students are advised to apply within the given deadline. No further extensions will be given.CDC, IIT Kharagpur",
+      "notice_by": "17009",
+      "notice_time": "03-12-2026 17:33"
+    },
     {
       "id": "2207",
       "type": "PLACEMENT",
