@@ -1,10 +1,37 @@
 {
   "erp_status": "Connected",
-  "last_check": "03 Dec 2026, 12:32:40 PM",
-  "next_check": "03 Dec 2026, 01:02:40 PM",
-  "notice_count": 1975,
+  "last_check": "03 Dec 2026, 01:02:15 PM",
+  "next_check": "03 Dec 2026, 01:32:15 PM",
+  "notice_count": 1978,
   "placement_count": 352,
   "notices": [
+    {
+      "id": "2199",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "SUN VALLEY INVESTMENT GROUP",
+      "notice": "PFB the extended interview shortlist for SUN VALLEY INVESTMENT GROUP for Research Analyst role:22EX2300122EX2300322EX2300822EX2301122EX2301222EX2301522MI3100122MI3101522MI3101622MI3101722MI3102822MI3103222MI3103622MI3104122MI3104222MT3002422MT3003322MT3003422MT3003623EX1002723EX1003723GG1003323MI1002723MI1005723MT1000525EX4000725EX4001225EX4001325EX4002425EX4002625EX4002925EX4003125GG61R0625GG61R1025GG61R1125IM60R0425IM60R1325MI61R0325MI61R0425MI61R0625MI61R0725MI61R0925MI61R1025MT61R2425MT61R2525MT61R2625MT61R28CDC, IIT Kharagpur",
+      "notice_by": "23MF3FP60",
+      "notice_time": "03-12-2026 12:56"
+    },
+    {
+      "id": "2198",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Kuku",
+      "notice": "PFB the extended interview shortlist for KUKU for AI Generalist role:22AG3603022CH3FP5722EC3904322NA3AI3923AG1004623EX1001323GG1003723HS1001023MT1005623NA10002CDC, IIT Kharagpur",
+      "notice_by": "23MF3FP60",
+      "notice_time": "03-12-2026 12:55"
+    },
+    {
+      "id": "2197",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Axis Bank",
+      "notice": "Please note that the interview process for Axis Bank has been postponed until further notice.CDC, IIT Kharagpur",
+      "notice_by": "23EE38007",
+      "notice_time": "03-12-2026 12:51"
+    },
     {
       "id": "2196",
       "type": "PLACEMENT",
@@ -19392,7 +19419,7 @@
       "ctc": "1840000",
       "currency": "INR",
       "additional_details_2": "Download",
-      "application_status": "",
+      "application_status": "Y",
       "resume_upload_start": "2026-12-03 11:34",
       "resume_upload_end": "2026-12-03 23:59",
       "interview_selection": "",
