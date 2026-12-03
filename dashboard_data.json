@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "03 Dec 2026, 10:02:23 AM",
-  "next_check": "03 Dec 2026, 10:32:23 AM",
-  "notice_count": 1967,
+  "last_check": "03 Dec 2026, 10:32:45 AM",
+  "next_check": "03 Dec 2026, 11:02:45 AM",
+  "notice_count": 1969,
   "placement_count": 351,
   "notices": [
+    {
+      "id": "2190",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Jio Platforms Limited - 2",
+      "notice": "Please note that there is no interview shortlist for Jio Platforms Limited - 2.Every single student who is able to apply on ERP for both the roles is eligible to give the interview.Venue: TC 412Timings: 1 PM, 3rd DecemberCDC, IIT Kharagpur",
+      "notice_by": "23NA3FP32",
+      "notice_time": "03-12-2026 10:26"
+    },
+    {
+      "id": "2189",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Jio Platforms Limited - 1",
+      "notice": "Please note that there is no interview shortlist for Jio Platforms Limited -1.Every single student who is able to apply on ERP for both the roles is eligible to give the interview.Venue: TR 413Timings: 11 AM, 3rd DecemberCDC, IIT Kharagpur",
+      "notice_by": "23NA3FP32",
+      "notice_time": "03-12-2026 10:24"
+    },
     {
       "id": "2188",
       "type": "PLACEMENT",
