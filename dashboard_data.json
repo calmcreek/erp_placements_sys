@@ -1,17 +1,35 @@
 {
-  "erp_status": "Error",
-  "last_check": "03 Dec 2026, 11:02:45 PM",
-  "next_check": null,
-  "notice_count": 2006,
+  "erp_status": "Connected",
+  "last_check": "04 Dec 2026, 12:02:17 AM",
+  "next_check": "04 Dec 2026, 12:32:17 AM",
+  "notice_count": 2008,
   "placement_count": 354,
   "notices": [
     {
-      "id": "2228",
+      "id": "2231",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "XION MULTIVENTURES",
+      "notice": "PFA the test room allocation for the Assessment of Xion Multiventures, scheduled from 7:30 AM onwards on 4th December, 2026.Venue: Nalanda Classroom ComplexStudents are required to carry their original Institute ID card/Medical Book, failing which students will not be permitted to sit for test. Please carry your laptops, pens, and papers.Students are requested to report 15 minutes prior to the reporting time.POC: Dishil (+91 99254 92574)CDC, IIT Kharagpur",
+      "notice_by": "23MF3FP60",
+      "notice_time": "03-12-2026 23:51"
+    },
+    {
+      "id": "2230",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "MOBILEWALLA INFORMATION SOLUTIONS PVT. LTD.",
+      "notice": "The CV Submission for Mobilewalla for Software Role is open till 8:00 PM, 4th December, 2026.Interested and eligible students are advised to apply within the given deadline. No further extensions will be given.CDC, IIT Kharagpur",
+      "notice_by": "23AG3AI03",
+      "notice_time": "03-12-2026 23:24"
+    },
+    {
+      "id": "2229",
       "type": "PLACEMENT",
       "subject": "Urgent",
       "company": "AUXO AI",
-      "notice": "PFA the test Shortlist for the Assessment of AUXOAI, scheduled from 11:00 PM onwards on 3rd December, 2026.Venue: Nalanda Classroom ComplexStudents are required to carry their original Institute ID card/Medical Book, failing which students will not be permitted to sit for test. Please carry your laptops, pens, and papers.Students are requested to report 15 minutes prior to the reporting time.POC: Devansh (+91 79998 92181)CDC, IIT Kharagpur",
-      "notice_by": "23NA3AI44",
+      "notice": "PFA the test room allocation for the Assessment of Auxo AI for the Associate Role, scheduled from 11:00 PM onwards on 3rd December, 2026.Venue: Nalanda Classroom ComplexStudents are required to carry their original Institute ID card, failing which students will not be permitted to sit for the test. Note: The test  link has already been shared with candidates through their CDC-registered email IDs. The link will be activated at 11:00 PM.Please carry your laptops, pens, and papers.Students are requested to report 15 minutes prior to the reporting time.POC: Aditya Ghandge (+91 9325468252)CDC, IIT Kharagpur",
+      "notice_by": "23MF3FP60",
       "notice_time": "03-12-2026 23:02"
     },
     {
@@ -23726,5 +23744,5 @@
       "contract": ""
     }
   ],
-  "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "last_error": null
 }
