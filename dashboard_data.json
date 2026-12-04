@@ -1,10 +1,37 @@
 {
   "erp_status": "Connected",
-  "last_check": "04 Dec 2026, 09:32:26 AM",
-  "next_check": "04 Dec 2026, 10:02:26 AM",
-  "notice_count": 2012,
+  "last_check": "04 Dec 2026, 10:02:29 AM",
+  "next_check": "04 Dec 2026, 10:32:29 AM",
+  "notice_count": 2015,
   "placement_count": 364,
   "notices": [
+    {
+      "id": "2239",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Multiple Companies",
+      "notice": "PFA shortlist for various companies -AccordionDeloitte TOUCHE TOHMATSURoyal Tier MasonWindflowAsper AIAxis BankTelus DigitalLT MindtreeCognizantGDI Partners-CDC",
+      "notice_by": "17164",
+      "notice_time": "04-12-2026 09:50"
+    },
+    {
+      "id": "2238",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Cognizant",
+      "notice": "pfa shortlist for cognizant -23IE1004822EC3901523MT1003823CH1003025AI60R2722CH3FP3023CS1002022CS3006522EC3FP3722CE1003523BT1000223IE1003123ME1006623EE1000623CS1008922ME3106123IE1004922NA3002622AG3EP1525CS60R3422ME3AI3322CS3007323IM1002423MT1003622ME3601023EC1002223MT1004122CS3001922EC3903423IM1001023MI1000823EE1004423ME1005922IM3000725CS60R6223EC1006323CH1001122EC3902023CS1006822AG3EP1222EC3902722CH3004523AG1003523AE1004523MT1000522MT3EP0922IM3001525CS60R5722NA3002925CS60R6522ME3FP4922CS3004723EE1005123EC1006422CE3602422CH3005122CS3000223NA1003023EC1000323BT1000723IE1004722CE3600122CH3001522ME3104622CH3001422EC3902322ME3AI3422MI3FP5923MF1001023CS1006322IM3000623AG1002423EE1000823EE1002323MT1002523MT1002722NA3AI3923IM10051-CDC",
+      "notice_by": "17164",
+      "notice_time": "04-12-2026 09:37"
+    },
+    {
+      "id": "2237",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Reliance Industries Limited",
+      "notice": "pfb shortlist for reliance industries ltd -23CH1000923CH1001223IE1000523CH1001223ME1004623ME1009623ME10102- CDC",
+      "notice_by": "17164",
+      "notice_time": "04-12-2026 09:33"
+    },
     {
       "id": "2236",
       "type": "PLACEMENT",
