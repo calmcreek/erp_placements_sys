@@ -1,10 +1,28 @@
 {
-  "erp_status": "Error",
-  "last_check": "05 Dec 2026, 02:32:42 AM",
-  "next_check": null,
-  "notice_count": 2040,
+  "erp_status": "Connected",
+  "last_check": "05 Dec 2026, 03:32:52 AM",
+  "next_check": "05 Dec 2026, 04:02:52 AM",
+  "notice_count": 2042,
   "placement_count": 366,
   "notices": [
+    {
+      "id": "2268",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Multiple Companies",
+      "notice": "PFA shortlist for various companies -PRISM (OYO)-TATA AIG-AXTRIA-AUXO AI-GRIDASTRA-SEARCE-VIVRITI-LTI MINDTREE   CDC, IIT KHARAGPUR",
+      "notice_by": "23NA3AI44",
+      "notice_time": "05-12-2026 03:04"
+    },
+    {
+      "id": "2267",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "INTRADAY",
+      "notice": "All the eligible students for placements are advised to take note of the intraday in the attached document .CDC, IIT Kharagpur",
+      "notice_by": "23CH30043",
+      "notice_time": "05-12-2026 03:00"
+    },
     {
       "id": "2266",
       "type": "PLACEMENT",
@@ -24224,5 +24242,5 @@
       "contract": ""
     }
   ],
-  "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "last_error": null
 }
