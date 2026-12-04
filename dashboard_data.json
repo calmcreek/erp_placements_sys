@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "04 Dec 2026, 08:32:36 AM",
-  "next_check": "04 Dec 2026, 09:02:36 AM",
-  "notice_count": 2010,
+  "last_check": "04 Dec 2026, 09:02:20 AM",
+  "next_check": "04 Dec 2026, 09:32:20 AM",
+  "notice_count": 2012,
   "placement_count": 364,
   "notices": [
+    {
+      "id": "2236",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "BIRLA PIVOT",
+      "notice": "PFA the shortlist for the further processes of Birla Pivot CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "04-12-2026 08:51"
+    },
+    {
+      "id": "2235",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "INTRADAY",
+      "notice": "All the eligible students for placements are advised to take note of the intraday in the attached document.CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "04-12-2026 08:37"
+    },
     {
       "id": "2234",
       "type": "PLACEMENT",
