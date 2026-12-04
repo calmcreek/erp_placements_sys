@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "05 Dec 2026, 12:32:31 AM",
-  "next_check": "05 Dec 2026, 01:02:31 AM",
-  "notice_count": 2039,
+  "last_check": "05 Dec 2026, 01:02:16 AM",
+  "next_check": "05 Dec 2026, 01:32:16 AM",
+  "notice_count": 2040,
   "placement_count": 366,
   "notices": [
+    {
+      "id": "2266",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Career Development Centre",
+      "notice": "It has come to our attention that unverified information regarding the selection process of certain recruiting organisations at IIT Kharagpur is in circulation.In this regard, students are informed as follows:1. The evaluation of candidates, selection, and all decisions relating to final offers rest entirely with the respective recruiting organisation, in accordance with its own criteria and policies. The Institute has no role in these decisions, and the decision of the recruiting organisation is final.2. The Career Development Centre (CDC), IIT Kharagpur, acts solely as a facilitator between recruiting organisations and students.All members of the community are requested not to circulate or act upon unverified information. CDC remains available to assist students with any query.CDC appreciates the sincere efforts of all students participating in the process and congratulates those who have secured offers. We encourage all other students to remain confident and positive, as many opportunities await in the remaining days of Phase 1 placements, and thereafter in Phase 2.Dean, Career DevelopmentIIT Kharagpur",
+      "notice_by": "06011",
+      "notice_time": "05-12-2026 01:00"
+    },
     {
       "id": "2265",
       "type": "PLACEMENT",
