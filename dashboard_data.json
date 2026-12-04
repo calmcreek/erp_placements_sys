@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "04 Dec 2026, 08:32:46 PM",
-  "next_check": "04 Dec 2026, 09:02:46 PM",
-  "notice_count": 2035,
+  "last_check": "04 Dec 2026, 09:02:16 PM",
+  "next_check": "04 Dec 2026, 09:32:16 PM",
+  "notice_count": 2037,
   "placement_count": 366,
   "notices": [
+    {
+      "id": "2263",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "VEDANTA ALUMINIUM LIMITED",
+      "notice": "The CV submission of Vedanta Aluminium Limited has been opened till 08:00 PM, 5th December, 2026.Interested and eligible students are advised to apply within the given deadline.No further extensions will be given.CDC, IIT Kharagpur",
+      "notice_by": "23AG3AI03",
+      "notice_time": "04-12-2026 20:50"
+    },
+    {
+      "id": "2262",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "TATA STEEL",
+      "notice": "The CV submission of Tata Steel - Phd has been opened till 11:59 PM, 4th December, 2026.Interested and eligible students are advised to apply within the given deadline.No further extensions will be given.CDC, IIT Kharagpur",
+      "notice_by": "23AG3AI03",
+      "notice_time": "04-12-2026 20:49"
+    },
     {
       "id": "2261",
       "type": "PLACEMENT",
@@ -22238,7 +22256,7 @@
       "additional_details_2": "",
       "application_status": "Y",
       "resume_upload_start": "2026-12-03 07:34",
-      "resume_upload_end": "2026-12-03 20:00",
+      "resume_upload_end": "2026-12-04 20:00",
       "interview_selection": "",
       "contract": ""
     },
