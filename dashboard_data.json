@@ -1,10 +1,37 @@
 {
-  "erp_status": "Error",
-  "last_check": "04 Dec 2026, 12:33:08 PM",
-  "next_check": null,
-  "notice_count": 2023,
+  "erp_status": "Connected",
+  "last_check": "04 Dec 2026, 01:32:37 PM",
+  "next_check": "04 Dec 2026, 02:02:37 PM",
+  "notice_count": 2026,
   "placement_count": 365,
   "notices": [
+    {
+      "id": "2252",
+      "type": "PLACEMENT",
+      "subject": "CV Submission",
+      "company": "WIZERGOS SOFTWARE SOLUTIONS PRIVATE LIMITED",
+      "notice": "The CV submission of WIZERGOS has been updated till 6:00 PM, 5th December, 2026 with revised eligibility criteria.Interested and eligible students are advised to apply within the given deadline. No further extensions will be given.CDC, IIT Kharagpur",
+      "notice_by": "23CH30043",
+      "notice_time": "04-12-2026 13:18"
+    },
+    {
+      "id": "2251",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "PwC India",
+      "notice": "The CV Submission of PwC India has been opened till 8:00 PM, 4th December, 2026.All the applicants are also required to kindly fill the Registration Form as linked below. Link: https://app.joinsuperset.com/join/#/signup/student?jp=d7e40013-0aaf-4ef2-a16b-b9accc80d653Deadline: 4th December 2026, 8:00 PMKindly ensure you have filled the form before the deadline. No further extensions will be provided.CDC, IIT Kharagpur",
+      "notice_by": "23MF3FP60",
+      "notice_time": "04-12-2026 12:55"
+    },
+    {
+      "id": "2250",
+      "type": "PLACEMENT",
+      "subject": "Additional requirement",
+      "company": "ZS Associates",
+      "notice": "All the eligible students who have applied for ZS Associates are required to complete their registration on Superset using the respective links provided below.Registration Deadline: 8:00 PM, 4th December 20261. Business Technology Solutions Associate (BTSA): https://app.joinsuperset.com/join/#/signup/student?jp=0a216ee4-4519-4ebd-9de6-4b499b4ac0612. Decision Analytics Associate (DAA): https://app.joinsuperset.com/join/#/signup/student?jp=70d8847f-b724-4f12-81f5-f0aee47b98aaImportant Instructions:1. Students must apply for only ONE of the two roles on Superset.2. Students must carefully select their preferred role before registering.3. Duplicate applications across both roles will lead to disqualification.4. Only students who complete their Superset registration within the deadline will be considered for further processing.Note: Registration on Superset is mandatory for further consideration.CDC, IIT Kharagpur",
+      "notice_by": "23MF3FP60",
+      "notice_time": "04-12-2026 12:51"
+    },
     {
       "id": "2249",
       "type": "PLACEMENT",
@@ -19778,7 +19805,7 @@
       "additional_details_2": "Download",
       "application_status": "Y",
       "resume_upload_start": "2026-12-03 11:34",
-      "resume_upload_end": "2026-12-03 23:59",
+      "resume_upload_end": "2026-12-04 13:20",
       "interview_selection": "",
       "contract": ""
     },
@@ -22413,12 +22440,12 @@
       "ppt": "",
       "designation": "Software Developer",
       "description": "Apply",
-      "ctc": "1250000",
+      "ctc": "1500000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
       "resume_upload_start": "2026-12-04 07:59",
-      "resume_upload_end": "2026-12-05 23:59",
+      "resume_upload_end": "2026-12-05 17:59",
       "interview_selection": "",
       "contract": ""
     },
@@ -22429,12 +22456,12 @@
       "ppt": "",
       "designation": "Associate Forward Deployed Engineer",
       "description": "Apply",
-      "ctc": "1250000",
+      "ctc": "1500000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
       "resume_upload_start": "2026-12-04 07:58",
-      "resume_upload_end": "2026-12-05 23:59",
+      "resume_upload_end": "2026-12-05 17:59",
       "interview_selection": "",
       "contract": ""
     },
@@ -22445,12 +22472,12 @@
       "ppt": "",
       "designation": "DevOps Engineer",
       "description": "Apply",
-      "ctc": "1250000",
+      "ctc": "1500000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
       "resume_upload_start": "2026-12-04 07:58",
-      "resume_upload_end": "2026-12-05 23:59",
+      "resume_upload_end": "2026-12-05 17:59",
       "interview_selection": "",
       "contract": ""
     },
@@ -24055,5 +24082,5 @@
       "contract": ""
     }
   ],
-  "last_error": "HTTPSConnectionPool(host='erp.iitkgp.ac.in', port=443): Max retries exceeded with url: /IIT_ERP3/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='erp.iitkgp.ac.in', port=443) at 0x7e42629424b0>, 'Connection to erp.iitkgp.ac.in timed out. (connect timeout=30)'))"
+  "last_error": null
 }
