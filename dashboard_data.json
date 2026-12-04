@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "04 Dec 2026, 02:02:28 PM",
-  "next_check": "04 Dec 2026, 02:32:28 PM",
-  "notice_count": 2026,
+  "last_check": "04 Dec 2026, 02:32:35 PM",
+  "next_check": "04 Dec 2026, 03:02:35 PM",
+  "notice_count": 2028,
   "placement_count": 365,
   "notices": [
+    {
+      "id": "2254",
+      "type": "PLACEMENT",
+      "subject": "CV Submission",
+      "company": "MULTIPLE COMPANIES",
+      "notice": "The CV Submission of the following companies has been opened till 11:59 PM, 5th December, 2026. 1.⁠ AI+; ⁠⁠NxtQuantum Shift Technologies(Profile: All Profiles) 2.⁠ ⁠⁠Dreamztech(Profile: Software Engineer) 3.⁠ ⁠⁠KANINI Software(Profile: Forward Deployed Engineer) 4.⁠ ⁠⁠Wizergos(Profiles: Software Developer, DevOps Engineer, Associate Forward Deployed Engineer) 5.⁠ ⁠⁠Showtime Consulting (Profile: Associate)  6.⁠ ⁠⁠Volvo Group(Profile: All Profiles)7.⁠ ⁠⁠Aditya Birla Science & Technology(Profile: Scientist)8.⁠ ⁠⁠Burger Singh(Profile: Management Trainee)9.⁠ ⁠⁠Quest Global(Profile: Trainee)10.⁠ ⁠⁠NAV India(Profile: Trainee Associate - Technology)11.⁠ ⁠⁠Sigmoid Analytics(Profile: AI Scientist Trainee)CDC, IIT Kharagpur",
+      "notice_by": "23NA3AI44",
+      "notice_time": "04-12-2026 14:13"
+    },
+    {
+      "id": "2253",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "WINDFLOW",
+      "notice": "PFB the extended interview shortlist for WINDFLOW for AI Engineer role:22EC3903822CH3FP5723CE1001922CH3FP2023HS1003823GG1000123EC1000123AE10037CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "04-12-2026 14:02"
+    },
     {
       "id": "2252",
       "type": "PLACEMENT",
