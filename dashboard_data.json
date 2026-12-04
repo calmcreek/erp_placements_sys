@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "04 Dec 2026, 11:02:26 AM",
-  "next_check": "04 Dec 2026, 11:32:26 AM",
-  "notice_count": 2018,
+  "last_check": "04 Dec 2026, 11:33:09 AM",
+  "next_check": "04 Dec 2026, 12:03:09 PM",
+  "notice_count": 2020,
   "placement_count": 364,
   "notices": [
+    {
+      "id": "2246",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Centre for Development of Telematics (C-DOT)",
+      "notice": "PFB the extended shortlist for Centre for Development of Telematics (C-DOT) ECE role25EC63R0225EC62R2925EC64R20Time : 10:30 AM Venue: TC421 CDC",
+      "notice_by": "23GG23001",
+      "notice_time": "04-12-2026 11:03"
+    },
+    {
+      "id": "2245",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Centre for Development of Telematics (C-DOT)",
+      "notice": "PFB the extended shortlist for Centre for Development of Telematics (C-DOT) CSE role25CS60R2125CS60R72Time : 10:30 AM Venue: TC421 CDC",
+      "notice_by": "23GG23001",
+      "notice_time": "04-12-2026 10:59"
+    },
     {
       "id": "2244",
       "type": "PLACEMENT",
