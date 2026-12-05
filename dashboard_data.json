@@ -1,7 +1,7 @@
 {
-  "erp_status": "Connected",
+  "erp_status": "Error",
   "last_check": "05 Dec 2026, 08:32:23 AM",
-  "next_check": "05 Dec 2026, 09:02:23 AM",
+  "next_check": null,
   "notice_count": 2044,
   "placement_count": 368,
   "notices": [
@@ -24292,5 +24292,5 @@
       "contract": ""
     }
   ],
-  "last_error": null
+  "last_error": "Could not obtain ERP login session token."
 }
