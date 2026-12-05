@@ -1,10 +1,19 @@
 {
-  "erp_status": "Error",
-  "last_check": "05 Dec 2026, 08:32:23 AM",
-  "next_check": null,
-  "notice_count": 2044,
+  "erp_status": "Connected",
+  "last_check": "05 Dec 2026, 01:02:24 PM",
+  "next_check": "05 Dec 2026, 01:32:24 PM",
+  "notice_count": 2045,
   "placement_count": 368,
   "notices": [
+    {
+      "id": "2271",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "PRISM (OYO)",
+      "notice": "PFA the revised shortlist of PRISM (OYO).CDC, IIT KHARAGPUR",
+      "notice_by": "23NA3AI44",
+      "notice_time": "05-12-2026 08:48"
+    },
     {
       "id": "2270",
       "type": "PLACEMENT",
@@ -24292,5 +24301,5 @@
       "contract": ""
     }
   ],
-  "last_error": "Could not obtain ERP login session token."
+  "last_error": null
 }
