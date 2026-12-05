@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "05 Dec 2026, 07:02:12 AM",
-  "next_check": "05 Dec 2026, 07:32:12 AM",
-  "notice_count": 2042,
+  "last_check": "05 Dec 2026, 07:32:28 AM",
+  "next_check": "05 Dec 2026, 08:02:28 AM",
+  "notice_count": 2043,
   "placement_count": 366,
   "notices": [
+    {
+      "id": "2269",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Axtria",
+      "notice": "pfb shortlist for Axtria -25AI60R0625AI60R2225CS60R5025CS60R7325CS60R5822EE3800222EE3802022EE3802922EC3903922IM3001722IM3000122IM3003422EC3903822MF3IM2222MF3IM2522MF3IM0922MF3IM1822MF3IM3425MA60R0225MA60R3922ME3100422ME3104722ME3103322ME3105222ME3104822ME3601122ME31055-CDC",
+      "notice_by": "17164",
+      "notice_time": "05-12-2026 07:29"
+    },
     {
       "id": "2268",
       "type": "PLACEMENT",
