@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "05 Dec 2026, 07:32:24 PM",
-  "next_check": "05 Dec 2026, 08:02:24 PM",
-  "notice_count": 2064,
+  "last_check": "05 Dec 2026, 08:02:20 PM",
+  "next_check": "05 Dec 2026, 08:32:20 PM",
+  "notice_count": 2065,
   "placement_count": 374,
   "notices": [
+    {
+      "id": "2292",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Hyland Software Solutions India LLP",
+      "notice": "All eligible candidates are requested to take the test for Hyland Software Solutions is schedules from 8:00 PM on 5th December, 2026.Venue: Respective LocationCDC, IIT Kharagpur",
+      "notice_by": "23CH30006",
+      "notice_time": "05-12-2026 19:55"
+    },
     {
       "id": "2291",
       "type": "PLACEMENT",
