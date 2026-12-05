@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "05 Dec 2026, 10:33:00 PM",
-  "next_check": "05 Dec 2026, 11:03:00 PM",
-  "notice_count": 2070,
+  "last_check": "05 Dec 2026, 11:02:17 PM",
+  "next_check": "05 Dec 2026, 11:32:17 PM",
+  "notice_count": 2071,
   "placement_count": 375,
   "notices": [
+    {
+      "id": "2298",
+      "type": "PLACEMENT",
+      "subject": "CV Submission",
+      "company": "Agnikul Cosmos Private Limited",
+      "notice": "Type: PLACEMENTSubject: CV SubmissionCompany: AgnikulThe CV Submission of Agnikul has been opened till 9:00 PM, 6th December, 2026.CDC, IIT Kharagpur",
+      "notice_by": "25EC62R37",
+      "notice_time": "05-12-2026 22:58"
+    },
     {
       "id": "2297",
       "type": "PLACEMENT",
