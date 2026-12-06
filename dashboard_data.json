@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "06 Dec 2026, 12:32:43 PM",
-  "next_check": "06 Dec 2026, 01:02:43 PM",
-  "notice_count": 2082,
+  "last_check": "06 Dec 2026, 01:02:19 PM",
+  "next_check": "06 Dec 2026, 01:32:19 PM",
+  "notice_count": 2084,
   "placement_count": 380,
   "notices": [
+    {
+      "id": "2312",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "CDC Placement process 2026-27",
+      "notice": "Presently CDC is opening all the depts, specializations (in most cases) against any opportunity being offered by the company.As placement interviews, tests are being conducted / will be conducted simultaneously, reviewing of each job notification is not possible.Hence CDC is offering the whole bouquet of interested students before the company to choose the relevant dept/ specialization etc, as decided by them.Note that CDC has no role in the shortlisting process of any company.Chairman CDC",
+      "notice_by": "23EC39030",
+      "notice_time": "06-12-2026 12:59"
+    },
+    {
+      "id": "2311",
+      "type": "PLACEMENT",
+      "subject": "Date extension",
+      "company": "Larsen and Toubro Limited",
+      "notice": "The CV Submission of Larsen & Toubro has been extended till 11:59 PM, 6th December, 2026.All the applicants are also required to kindly fill the Registration Form as linked below. Link: https://campus.lntedutech.com/offline/l#/open/off-campus/landing?college_id=80c0e8c4457441901351e4abbcf8c75c&drive_id=e2c0be24560d78c5e599c2a9c9d0bbd2Deadline: 6th December 2026, 11:59 PMKindly ensure you have filled the form before the deadline. No further extensions will be provided.CDC, IIT Kharagpur",
+      "notice_by": "17009",
+      "notice_time": "06-12-2026 12:36"
+    },
     {
       "id": "2310",
       "type": "PLACEMENT",
