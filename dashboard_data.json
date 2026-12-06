@@ -1,10 +1,37 @@
 {
   "erp_status": "Connected",
-  "last_check": "06 Dec 2026, 06:02:20 PM",
-  "next_check": "06 Dec 2026, 06:32:20 PM",
-  "notice_count": 2091,
+  "last_check": "06 Dec 2026, 06:32:37 PM",
+  "next_check": "06 Dec 2026, 07:02:37 PM",
+  "notice_count": 2094,
   "placement_count": 389,
   "notices": [
+    {
+      "id": "2322",
+      "type": "PLACEMENT",
+      "subject": "CV Submission",
+      "company": "NMTronics India Pvt Ltd.",
+      "notice": "The CV submission for NMTRONICS for all profiles have been opened till 11:59 AM, 7th December, 2026.Interested and eligible students are advised to apply within the given deadline. No further extensions will be given.CDC, IIT Kharagpur",
+      "notice_by": "23CE36015",
+      "notice_time": "06-12-2026 18:22"
+    },
+    {
+      "id": "2321",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "SKYROOT AEROSPACE PVT LTD",
+      "notice": "The test for SKYROOT AEROSPACE PVT LTD will be conducted from 11:00 PM onwards on 6th December, 2026.The shortlist for the test will be released soon.Venue : NALANDA COMPLEXStudents are requested to report 15 minutes before the test time.CDC, IIT Kharagpur",
+      "notice_by": "25MT61R04",
+      "notice_time": "06-12-2026 18:06"
+    },
+    {
+      "id": "2320",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Tredence Analytics",
+      "notice": "pfb shortlist for Tredence Analytics -25CS60R3225MA60R4121CH3006822EC3904122IM3000925AI60R1022ME3300222EE3802122ME3600522ME3EP2125MA60R2422ME31014-CDC",
+      "notice_by": "17164",
+      "notice_time": "06-12-2026 18:02"
+    },
     {
       "id": "2319",
       "type": "PLACEMENT",
