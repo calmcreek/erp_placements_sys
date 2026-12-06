@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "06 Dec 2026, 10:02:15 PM",
-  "next_check": "06 Dec 2026, 10:32:15 PM",
-  "notice_count": 2094,
+  "last_check": "06 Dec 2026, 10:32:45 PM",
+  "next_check": "06 Dec 2026, 11:02:45 PM",
+  "notice_count": 2095,
   "placement_count": 389,
   "notices": [
+    {
+      "id": "2323",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "SKYROOT AEROSPACE",
+      "notice": "The test for SKYROOT AEROSPACE PVT LTD has been cancelled. There would be CV shortlisting.CDC, IIT Kharagpur",
+      "notice_by": "23MI3EP25",
+      "notice_time": "06-12-2026 22:19"
+    },
     {
       "id": "2322",
       "type": "PLACEMENT",
