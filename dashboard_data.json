@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "07 Dec 2026, 12:32:26 AM",
-  "next_check": "07 Dec 2026, 01:02:26 AM",
-  "notice_count": 2099,
+  "last_check": "07 Dec 2026, 01:01:11 AM",
+  "next_check": "07 Dec 2026, 01:31:11 AM",
+  "notice_count": 2100,
   "placement_count": 389,
   "notices": [
+    {
+      "id": "2329",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "SKILLBEE",
+      "notice": "The test for SKILLBEE is scheduled at 10:00 AM on 7th December, 2026.All the students who have applied on ERP are eligible to take the test. The test links will be sent to all eligible students at the time of the test.Venue : NALANDA COMPLEXPOCs: WASIM(+91 9064187631), Dhanush(+91 9072210705)CDC, IIT Kharagpur",
+      "notice_by": "23NA3FP32",
+      "notice_time": "07-12-2026 00:45"
+    },
     {
       "id": "2328",
       "type": "PLACEMENT",
