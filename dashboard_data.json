@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "06 Dec 2026, 09:02:17 AM",
-  "next_check": "06 Dec 2026, 09:32:17 AM",
-  "notice_count": 2076,
+  "last_check": "06 Dec 2026, 09:32:37 AM",
+  "next_check": "06 Dec 2026, 10:02:37 AM",
+  "notice_count": 2078,
   "placement_count": 380,
   "notices": [
+    {
+      "id": "2306",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "CBS TECHNO",
+      "notice": "PFB the interview shortlist for CBS Techno for:Mechanical Engineer role:23AE1000623AE1003723AE1004823IM1002822ME3601422ME3601623ME1001123ME1001523ME1001723ME1001823ME1005123ME1005323ME1006723ME1007023ME1007223ME1008223ME1012423MF1000223MF1001023MF10029Electronics Engineer Role:23EE1001323EE1001923EE1002923EE1003723EE1006423EC1004823EC1005123EC10076CDC, IIT Kharagpur",
+      "notice_by": "23AG3AI03",
+      "notice_time": "06-12-2026 09:08"
+    },
+    {
+      "id": "2305",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "ADDVERB",
+      "notice": "PFB the interview shortlist for ADDVERB for:Advance Robotics role:22AE3000925AG61R0325AI60R0225AT62R0825AT63R1122CE3600225EC65R0622ME3101022ME3301725ME63R1925SE60R1423AE1004823GG1000523GG1001923ME1001822EC39043CDC, IIT Kharagpur",
+      "notice_by": "23AG3AI03",
+      "notice_time": "06-12-2026 09:05"
+    },
     {
       "id": "2304",
       "type": "PLACEMENT",
