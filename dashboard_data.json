@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "07 Dec 2026, 09:02:14 AM",
-  "next_check": "07 Dec 2026, 09:32:14 AM",
-  "notice_count": 2100,
+  "last_check": "07 Dec 2026, 09:32:37 AM",
+  "next_check": "07 Dec 2026, 10:02:37 AM",
+  "notice_count": 2101,
   "placement_count": 389,
   "notices": [
+    {
+      "id": "2330",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "SKILLBEE",
+      "notice": "PFA the test room allocation for the Assessment of SKILLBEE for the Management Trainee role, scheduled from 10:00 AM onwards on 7th December, 2026.Venue: Nalanda Classroom ComplexStudents are required to carry their original Institute ID card/Medical Book, failing which students will not be permitted to sit for the test. Please carry your laptops, pens, and papers.Students are requested to report 15 minutes prior to the reporting time.POC:  WASIM(+91 9064187631), Dhanush(+91 9072210705)CDC, IIT Kharagpur",
+      "notice_by": "23NA3FP32",
+      "notice_time": "07-12-2026 01:00"
+    },
     {
       "id": "2329",
       "type": "PLACEMENT",
