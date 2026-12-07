@@ -1,10 +1,19 @@
 {
-  "erp_status": "Error",
-  "last_check": "07 Dec 2026, 03:32:32 PM",
-  "next_check": null,
-  "notice_count": 2115,
+  "erp_status": "Connected",
+  "last_check": "07 Dec 2026, 04:32:33 PM",
+  "next_check": "07 Dec 2026, 05:02:33 PM",
+  "notice_count": 2116,
   "placement_count": 400,
   "notices": [
+    {
+      "id": "2348",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "BHARAT ELECTRONICS LIMITED (BEL - JALAHALLI)",
+      "notice": "Please find below the provisionally shortlisted students for BEL - Jalahalli -23CS1002423CS1003423EC1007623ME1005123ME1005323ME10070Note : The provisionally shortlisted students are advised to check their e-mail for further details - CDC, IIT Kharagpur",
+      "notice_by": "17164",
+      "notice_time": "07-12-2026 16:14"
+    },
     {
       "id": "2347",
       "type": "PLACEMENT",
@@ -25443,5 +25452,5 @@
       "contract": ""
     }
   ],
-  "last_error": "ERP authentication failed."
+  "last_error": null
 }
