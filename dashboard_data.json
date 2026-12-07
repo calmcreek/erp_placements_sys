@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "07 Dec 2026, 10:32:46 AM",
-  "next_check": "07 Dec 2026, 11:02:46 AM",
-  "notice_count": 2103,
+  "last_check": "07 Dec 2026, 11:02:18 AM",
+  "next_check": "07 Dec 2026, 11:32:18 AM",
+  "notice_count": 2104,
   "placement_count": 389,
   "notices": [
+    {
+      "id": "2334",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Multiple Companies",
+      "notice": "PFA shortlist for various companies-TREDENCE ANALYTICS-WIZERGOS-SKYROOT AEROSPACE-C-DOT-EATON-CELEBALCDC, IIT KHARAGPUR",
+      "notice_by": "25CR60R04",
+      "notice_time": "07-12-2026 10:49"
+    },
     {
       "id": "2333",
       "type": "PLACEMENT",
