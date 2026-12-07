@@ -1,18 +1,27 @@
 {
   "erp_status": "Connected",
-  "last_check": "07 Dec 2026, 10:02:19 AM",
-  "next_check": "07 Dec 2026, 10:32:19 AM",
-  "notice_count": 2102,
+  "last_check": "07 Dec 2026, 10:32:46 AM",
+  "next_check": "07 Dec 2026, 11:02:46 AM",
+  "notice_count": 2103,
   "placement_count": 389,
   "notices": [
     {
-      "id": "2331",
+      "id": "2333",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Intraday",
+      "notice": "All the eligible students for placements are hereby advised to take note of the intraday in the attached document .CDC, IIT Kharagpur",
+      "notice_by": "25CR60R04",
+      "notice_time": "07-12-2026 10:25"
+    },
+    {
+      "id": "2332",
       "type": "PLACEMENT",
       "subject": "Urgent",
       "company": "ADROSONIC IT CONSULTANCY SERVICES PRIVATE LIMITED",
-      "notice": "All the eligible students are hereby informed that the online test window for ADROSONIC IT CONSULTANCY SERVICES PRIVATE LIMITED has opened at 10:00 AM on 7th December, 2026 and will close at 1:00 PM on 7th December, 2026.The test link has been sent to the students. Students are advised to complete the test within the given window.Venue: Respective LocationPassword: Adrokgp@1226POC: Hridya (+91 70152 06546)CDC, IIT Kharagpur",
+      "notice": "All the eligible students are hereby informed that the online test window for ADROSONIC IT CONSULTANCY SERVICES PRIVATE LIMITED has opened at 10:00 AM on 7th December, 2026 and will close at 1:00 PM on 7th December, 2026.The test link has been sent to the students. Students are advised to complete the test within the given window.Venue: Respective LocationPassword: AdroKgp@1226POC: Hridya (+91 70152 06546)CDC, IIT Kharagpur",
       "notice_by": "25CR60R04",
-      "notice_time": "07-12-2026 09:56"
+      "notice_time": "07-12-2026 10:15"
     },
     {
       "id": "2330",
