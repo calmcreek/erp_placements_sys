@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "08 Dec 2026, 04:02:27 PM",
-  "next_check": "08 Dec 2026, 04:32:27 PM",
-  "notice_count": 2148,
+  "last_check": "08 Dec 2026, 04:32:37 PM",
+  "next_check": "08 Dec 2026, 05:02:37 PM",
+  "notice_count": 2149,
   "placement_count": 431,
   "notices": [
+    {
+      "id": "2383",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "TATA STEEL LIMITED",
+      "notice": "PFB the test shortlist for TATA STEEL LIMITED:19MT91R0419MT91R0821CE91R0822CE3100325MT61R0125MT61R0225MT61R0425MT61R2225MT61R2525MT61R2525MT61R29The SHL Assessment link will be sent to the shortlisted students over mail. The test window is open till 11:59 PM today, 8th December, 2026. Students are advised to complete the test within the given window.CDC, IIT Kharagpur",
+      "notice_by": "23EC39030",
+      "notice_time": "08-12-2026 16:19"
+    },
     {
       "id": "2381",
       "type": "PLACEMENT",
