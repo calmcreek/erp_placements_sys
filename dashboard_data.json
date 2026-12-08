@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "09 Dec 2026, 12:32:27 AM",
-  "next_check": "09 Dec 2026, 01:02:27 AM",
-  "notice_count": 2158,
+  "last_check": "09 Dec 2026, 01:02:19 AM",
+  "next_check": "09 Dec 2026, 01:32:19 AM",
+  "notice_count": 2159,
   "placement_count": 431,
   "notices": [
+    {
+      "id": "2396",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Aurora Energy Research",
+      "notice": "All students who have applied on ERP are required to apply on the company portal linked below before 11:59 AM, 9th December 20261. EM Role: https://careers.auroraer.com/postings/99e3bbc6-4d34-4c68-b5bc-15a890dca334?token=s4xzqKNWia4TWpiCKfGfnWQs2. R&A Role: https://careers.auroraer.com/postings/81c11b7c-f27d-4090-b470-c92f8b9b7c95?token=wGiomzryXkVypeNNdFFtEuhsNote: Applying on the company portal is mandatory for all applicants to be considered for the further process. CDC, IIT Kharagpur",
+      "notice_by": "23EC39030",
+      "notice_time": "09-12-2026 00:49"
+    },
     {
       "id": "2395",
       "type": "PLACEMENT",
