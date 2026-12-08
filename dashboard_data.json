@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "08 Dec 2026, 12:02:14 PM",
-  "next_check": "08 Dec 2026, 12:32:14 PM",
-  "notice_count": 2137,
+  "last_check": "08 Dec 2026, 12:33:57 PM",
+  "next_check": "08 Dec 2026, 01:03:57 PM",
+  "notice_count": 2138,
   "placement_count": 428,
   "notices": [
+    {
+      "id": "2371",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Intraday",
+      "notice": "All the eligible students for placements are hereby advised to take note of the updated intraday in the attached document .CDC, IIT Kharagpur",
+      "notice_by": "23NA3FP32",
+      "notice_time": "08-12-2026 12:30"
+    },
     {
       "id": "2370",
       "type": "PLACEMENT",
@@ -23325,7 +23334,7 @@
       "company": "ZS ASSOCIATES",
       "additional_details": "",
       "ppt": "",
-      "designation": "Business Technology Solutions Associate",
+      "designation": "Decision Analytics Associate",
       "description": "Apply",
       "ctc": "1415600",
       "currency": "INR",
@@ -23341,7 +23350,7 @@
       "company": "ZS ASSOCIATES",
       "additional_details": "",
       "ppt": "",
-      "designation": "Decision Analytics Associate",
+      "designation": "Business Technology Solutions Associate",
       "description": "Apply",
       "ctc": "1415600",
       "currency": "INR",
@@ -23354,6 +23363,22 @@
     },
     {
       "id": "257",
+      "company": "Gravity Facility Management",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Business Development Executive",
+      "description": "Apply",
+      "ctc": "1800000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-28 16:39",
+      "resume_upload_end": "2026-11-30 16:00",
+      "interview_selection": "2026-12-08 00:00",
+      "contract": ""
+    },
+    {
+      "id": "258",
       "company": "Accenture India Private Limited",
       "additional_details": "",
       "ppt": "",
@@ -23365,22 +23390,6 @@
       "application_status": "Y",
       "resume_upload_start": "2026-10-17 13:00",
       "resume_upload_end": "2026-10-22 14:00",
-      "interview_selection": "2026-12-07 00:00",
-      "contract": ""
-    },
-    {
-      "id": "258",
-      "company": "Accordion India",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "AI_ML Engineer 2",
-      "description": "Apply",
-      "ctc": "1350000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-12 17:09",
-      "resume_upload_end": "2026-11-14 16:00",
       "interview_selection": "2026-12-07 00:00",
       "contract": ""
     },
@@ -23402,6 +23411,22 @@
     },
     {
       "id": "260",
+      "company": "Accordion India",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "AI_ML Engineer 2",
+      "description": "Apply",
+      "ctc": "1350000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-12 17:09",
+      "resume_upload_end": "2026-11-14 16:00",
+      "interview_selection": "2026-12-07 00:00",
+      "contract": ""
+    },
+    {
+      "id": "261",
       "company": "Asper.ai",
       "additional_details": "Download",
       "ppt": "Download",
@@ -23417,7 +23442,7 @@
       "contract": ""
     },
     {
-      "id": "261",
+      "id": "262",
       "company": "Asper.ai",
       "additional_details": "Download",
       "ppt": "Download",
@@ -23433,7 +23458,7 @@
       "contract": ""
     },
     {
-      "id": "262",
+      "id": "263",
       "company": "AuxoAI",
       "additional_details": "",
       "ppt": "",
@@ -23449,7 +23474,7 @@
       "contract": ""
     },
     {
-      "id": "263",
+      "id": "264",
       "company": "Axis Bank",
       "additional_details": "",
       "ppt": "",
@@ -23465,7 +23490,7 @@
       "contract": ""
     },
     {
-      "id": "264",
+      "id": "265",
       "company": "Axtria India Pvt Ltd",
       "additional_details": "",
       "ppt": "",
@@ -23481,7 +23506,7 @@
       "contract": ""
     },
     {
-      "id": "265",
+      "id": "266",
       "company": "Cognizant Technology Solutions",
       "additional_details": "",
       "ppt": "",
@@ -23497,7 +23522,7 @@
       "contract": ""
     },
     {
-      "id": "266",
+      "id": "267",
       "company": "Deloitte",
       "additional_details": "",
       "ppt": "",
@@ -23513,7 +23538,7 @@
       "contract": ""
     },
     {
-      "id": "267",
+      "id": "268",
       "company": "DELOITTE TOUCHE TOHMATSU INDIA LLP",
       "additional_details": "",
       "ppt": "",
@@ -23529,7 +23554,7 @@
       "contract": ""
     },
     {
-      "id": "268",
+      "id": "269",
       "company": "DELOITTE TOUCHE TOHMATSU INDIA LLP",
       "additional_details": "",
       "ppt": "",
@@ -23545,7 +23570,7 @@
       "contract": ""
     },
     {
-      "id": "269",
+      "id": "270",
       "company": "FedEx",
       "additional_details": "",
       "ppt": "",
@@ -23561,7 +23586,7 @@
       "contract": ""
     },
     {
-      "id": "270",
+      "id": "271",
       "company": "GDi Partners",
       "additional_details": "",
       "ppt": "",
@@ -23573,22 +23598,6 @@
       "application_status": "Y",
       "resume_upload_start": "2026-11-14 19:07",
       "resume_upload_end": "2026-11-17 16:00",
-      "interview_selection": "2026-12-07 00:00",
-      "contract": ""
-    },
-    {
-      "id": "271",
-      "company": "Gravity Facility Management",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Business Development Executive",
-      "description": "Apply",
-      "ctc": "1800000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-28 16:39",
-      "resume_upload_end": "2026-11-30 16:00",
       "interview_selection": "2026-12-07 00:00",
       "contract": ""
     },
