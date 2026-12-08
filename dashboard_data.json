@@ -1,10 +1,28 @@
 {
-  "erp_status": "Error",
-  "last_check": "08 Dec 2026, 01:32:33 PM",
-  "next_check": null,
-  "notice_count": 2139,
+  "erp_status": "Connected",
+  "last_check": "08 Dec 2026, 02:32:33 PM",
+  "next_check": "08 Dec 2026, 03:02:33 PM",
+  "notice_count": 2141,
   "placement_count": 428,
   "notices": [
+    {
+      "id": "2374",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Adrosonic IT Consultancy Services Private Limited",
+      "notice": "PFB the link for walk-in applications for ADROSONIC IT CONSULTANCY SERVICES PVT. LTD.:Link: https://forms.gle/mu9XmiMRErzYisqF7The shortlisted candidates will be informed through the notice board.Deadline: 2:25 PM, 8th December 2026.CDC, IIT Kharagpur",
+      "notice_by": "23EC39030",
+      "notice_time": "08-12-2026 14:13"
+    },
+    {
+      "id": "2373",
+      "type": "PLACEMENT",
+      "subject": "CV Submission",
+      "company": "Aurora Energy Research",
+      "notice": "The CV submission of Aurora Energy Research for all roles has been opened till 11:59 PM, 8th December, 2026.All students who have applied on ERP are required to apply on the company portal linked below before 11:59 PM, 8th December 20261. EM Role: https://careers.auroraer.com/postings/99e3bbc6-4d34-4c68-b5bc-15a890dca334?token=s4xzqKNWia4TWpiCKfGfnWQs2. R&A Role: https://careers.auroraer.com/postings/81c11b7c-f27d-4090-b470-c92f8b9b7c95?token=wGiomzryXkVypeNNdFFtEuhsInterested and eligible students are advised to apply within the given deadline. No further extensions will be given.CDC, IIT Kharagpur",
+      "notice_by": "23EC39030",
+      "notice_time": "08-12-2026 13:38"
+    },
     {
       "id": "2372",
       "type": "PLACEMENT",
@@ -26107,5 +26125,5 @@
       "contract": ""
     }
   ],
-  "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "last_error": null
 }
