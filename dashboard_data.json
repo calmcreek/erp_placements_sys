@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "08 Dec 2026, 10:32:31 AM",
-  "next_check": "08 Dec 2026, 11:02:31 AM",
-  "notice_count": 2132,
+  "last_check": "08 Dec 2026, 11:02:37 AM",
+  "next_check": "08 Dec 2026, 11:32:37 AM",
+  "notice_count": 2134,
   "placement_count": 428,
   "notices": [
+    {
+      "id": "2367",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Multiple Companies",
+      "notice": "PFA shortlist for various companies-HYLAND-SIGMOID ANALYTICS-ZS ASSOCIATES-ADROSONIC-ENTNT-AI+ -BANDHAN BANKCDC, IIT KHARAGPUR",
+      "notice_by": "23CH30006",
+      "notice_time": "08-12-2026 10:55"
+    },
+    {
+      "id": "2366",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "OMNIPRESENT ROBOT TECH",
+      "notice": "The interviews for OMNIPRESENT ROBOT TECH that was earlier scheduled at 11:00 AM has now been postponed to 3 PM . The shortlist for the interviews will be shared soon.CDC, IIT Kharagpur",
+      "notice_by": "23CH30006",
+      "notice_time": "08-12-2026 10:38"
+    },
     {
       "id": "2365",
       "type": "PLACEMENT",
@@ -23205,7 +23223,7 @@
       "ctc": "1200000",
       "currency": "INR",
       "additional_details_2": "",
-      "application_status": "",
+      "application_status": "Y",
       "resume_upload_start": "2026-12-08 10:06",
       "resume_upload_end": "2026-12-09 10:00",
       "interview_selection": "",
