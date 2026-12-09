@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "10 Dec 2026, 12:02:17 AM",
-  "next_check": "10 Dec 2026, 12:32:17 AM",
-  "notice_count": 2190,
+  "last_check": "10 Dec 2026, 12:32:33 AM",
+  "next_check": "10 Dec 2026, 01:02:33 AM",
+  "notice_count": 2192,
   "placement_count": 439,
   "notices": [
+    {
+      "id": "2431",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Multiple Companies",
+      "notice": "PFA the shortlist for various companiesMorabuNEULAND LABSPWC INDIAAurora EnergyPROOFSLATEEY GDSTATA STEELFUTURES FIRST BELCDC, IIT KHARAGPUR",
+      "notice_by": "23EC39030",
+      "notice_time": "10-12-2026 00:14"
+    },
+    {
+      "id": "2430",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "INTRADAY",
+      "notice": "All the eligible students for placements are advised to take note of the following Intraday in the attached document.CDC, IIT Kharagpur",
+      "notice_by": "23EC39030",
+      "notice_time": "10-12-2026 00:11"
+    },
     {
       "id": "2429",
       "type": "PLACEMENT",
@@ -23695,7 +23713,7 @@
       "ctc": "1100000",
       "currency": "INR",
       "additional_details_2": "",
-      "application_status": "",
+      "application_status": "Y",
       "resume_upload_start": "2026-12-09 23:30",
       "resume_upload_end": "2026-12-10 23:59",
       "interview_selection": "",
