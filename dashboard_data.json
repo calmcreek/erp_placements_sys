@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "09 Dec 2026, 03:32:35 PM",
-  "next_check": "09 Dec 2026, 04:02:35 PM",
-  "notice_count": 2177,
+  "last_check": "09 Dec 2026, 04:02:18 PM",
+  "next_check": "09 Dec 2026, 04:32:18 PM",
+  "notice_count": 2179,
   "placement_count": 433,
   "notices": [
+    {
+      "id": "2417",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "ORMAE",
+      "notice": "The Assessment of ORMAE for the role of Operation Research Scientist I, has been scheduled for 4:30 PM onwards on 9th December 2026.Kindly note that all the students who have applied on ERP are eligible for the test.Venue: Respective LocationsThe test link will be shared on their registered email IDs shortly.CDC, IIT Kharagpur",
+      "notice_by": "23MF3FP60",
+      "notice_time": "09-12-2026 15:55"
+    },
+    {
+      "id": "2416",
+      "type": "PLACEMENT",
+      "subject": "Date extension",
+      "company": "Woxsen University",
+      "notice": "The CV submission of Woxsen University for the role of Assistant Professor has been extended till 12:00 PM, 10th December, 2026.Interested and eligible students are advised to apply within the given deadline. No further extensions will be given.Also, the students are advised to fill up the following google form -https://docs.google.com/forms/d/e/1FAIpQLSdZWIZMUoakRDR-sNysVe_0tBqdO2p5HAMtxprlfzq9gQquGA/viewform?usp=dialogCDC, IIT Kharagpur",
+      "notice_by": "23039",
+      "notice_time": "09-12-2026 15:44"
+    },
     {
       "id": "2415",
       "type": "PLACEMENT",
@@ -19653,13 +19671,13 @@
       "company": "ADDVERB",
       "additional_details": "",
       "ppt": "",
-      "designation": "Software (Digital Jedi) - PGET",
+      "designation": "Mobile Robotics - Software(Navigators) - PGET",
       "description": "Apply",
       "ctc": "1968220",
       "currency": "INR",
       "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-28 16:20",
+      "application_status": "",
+      "resume_upload_start": "2026-11-28 16:31",
       "resume_upload_end": "2026-11-30 16:00",
       "interview_selection": "",
       "contract": ""
@@ -19669,13 +19687,13 @@
       "company": "ADDVERB",
       "additional_details": "",
       "ppt": "",
-      "designation": "Mobile Robotics - Software(Navigators) - PGET",
+      "designation": "Software (Digital Jedi) - PGET",
       "description": "Apply",
       "ctc": "1968220",
       "currency": "INR",
       "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-28 16:31",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-28 16:20",
       "resume_upload_end": "2026-11-30 16:00",
       "interview_selection": "",
       "contract": ""
@@ -19698,44 +19716,12 @@
     },
     {
       "id": "6",
-      "company": "Adrosonic IT Consultancy Services Private Limited",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Research & Innovation Engineers",
-      "description": "Apply",
-      "ctc": "100000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-28 16:45",
-      "resume_upload_end": "2026-11-30 16:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "7",
       "company": "Ai+, Parent Company: NxtQuantum Shift Technologies India Private Limited",
       "additional_details": "",
       "ppt": "",
-      "designation": "Embedded Software Engineer BSP & Device Bring-Up",
+      "designation": "Software Engineer - Android Platform (NxtQuantum OS)",
       "description": "Apply",
-      "ctc": "1500000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-28 16:36",
-      "resume_upload_end": "2026-12-06 23:59",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "8",
-      "company": "Ai+, Parent Company: NxtQuantum Shift Technologies India Private Limited",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Software Engineer - Device Platform",
-      "description": "Apply",
-      "ctc": "1600000",
+      "ctc": "1800000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
@@ -19745,7 +19731,7 @@
       "contract": ""
     },
     {
-      "id": "9",
+      "id": "7",
       "company": "Ai+, Parent Company: NxtQuantum Shift Technologies India Private Limited",
       "additional_details": "",
       "ppt": "",
@@ -19761,7 +19747,7 @@
       "contract": ""
     },
     {
-      "id": "10",
+      "id": "8",
       "company": "Ai+, Parent Company: NxtQuantum Shift Technologies India Private Limited",
       "additional_details": "",
       "ppt": "",
@@ -19777,18 +19763,50 @@
       "contract": ""
     },
     {
-      "id": "11",
+      "id": "9",
       "company": "Ai+, Parent Company: NxtQuantum Shift Technologies India Private Limited",
       "additional_details": "",
       "ppt": "",
-      "designation": "Software Engineer - Android Platform (NxtQuantum OS)",
+      "designation": "Embedded Software Engineer BSP & Device Bring-Up",
       "description": "Apply",
-      "ctc": "1800000",
+      "ctc": "1500000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-28 16:36",
+      "resume_upload_end": "2026-12-06 23:59",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "10",
+      "company": "Ai+, Parent Company: NxtQuantum Shift Technologies India Private Limited",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Software Engineer - Device Platform",
+      "description": "Apply",
+      "ctc": "1600000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
       "resume_upload_start": "2026-11-28 16:35",
       "resume_upload_end": "2026-12-06 23:59",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "11",
+      "company": "AiPrise",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Software Engineer II, Full Stack (Frontend Focused)",
+      "description": "Apply",
+      "ctc": "3000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-20 22:46",
+      "resume_upload_end": "2026-11-26 22:20",
       "interview_selection": "",
       "contract": ""
     },
@@ -19813,22 +19831,6 @@
       "company": "AiPrise",
       "additional_details": "",
       "ppt": "",
-      "designation": "Software Engineer I",
-      "description": "Apply",
-      "ctc": "1500000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-20 22:46",
-      "resume_upload_end": "2026-11-26 22:20",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "14",
-      "company": "AiPrise",
-      "additional_details": "",
-      "ppt": "",
       "designation": "Software Engineer II",
       "description": "Apply",
       "ctc": "3000000",
@@ -19841,13 +19843,13 @@
       "contract": ""
     },
     {
-      "id": "15",
+      "id": "14",
       "company": "AiPrise",
       "additional_details": "",
       "ppt": "",
-      "designation": "Software Engineer II, Full Stack (Frontend Focused)",
+      "designation": "Software Engineer I",
       "description": "Apply",
-      "ctc": "3000000",
+      "ctc": "1500000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "Y",
@@ -19857,7 +19859,7 @@
       "contract": ""
     },
     {
-      "id": "16",
+      "id": "15",
       "company": "AIRAMATRIX PRIVATE LIMITED",
       "additional_details": "",
       "ppt": "",
@@ -19873,7 +19875,7 @@
       "contract": ""
     },
     {
-      "id": "17",
+      "id": "16",
       "company": "Airbus India Private Limited",
       "additional_details": "",
       "ppt": "",
@@ -19885,6 +19887,22 @@
       "application_status": "",
       "resume_upload_start": "2026-10-28 16:30",
       "resume_upload_end": "2026-10-31 16:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "17",
+      "company": "AiSensy Communications Pvt Ltd",
+      "additional_details": "Download",
+      "ppt": "",
+      "designation": "Software Development Engineer (SDE-1)",
+      "description": "Apply",
+      "ctc": "1500000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-27 22:40",
+      "resume_upload_end": "2026-11-29 15:59",
       "interview_selection": "",
       "contract": ""
     },
@@ -19906,22 +19924,6 @@
     },
     {
       "id": "19",
-      "company": "AiSensy Communications Pvt Ltd",
-      "additional_details": "Download",
-      "ppt": "",
-      "designation": "Software Development Engineer (SDE-1)",
-      "description": "Apply",
-      "ctc": "1500000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-27 22:40",
-      "resume_upload_end": "2026-11-29 15:59",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "20",
       "company": "Allegro Capital Advisors",
       "additional_details": "",
       "ppt": "",
@@ -19937,7 +19939,7 @@
       "contract": ""
     },
     {
-      "id": "21",
+      "id": "20",
       "company": "Alstom",
       "additional_details": "",
       "ppt": "",
@@ -19953,7 +19955,7 @@
       "contract": ""
     },
     {
-      "id": "22",
+      "id": "21",
       "company": "Arcfront",
       "additional_details": "",
       "ppt": "",
@@ -19969,103 +19971,7 @@
       "contract": ""
     },
     {
-      "id": "23",
-      "company": "Arihant Capital Markets Limited",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Customer Data Analytics & Engagement Specialist (CleverTap)",
-      "description": "Apply",
-      "ctc": "2000000",
-      "currency": "INR",
-      "additional_details_2": "Download",
-      "application_status": "",
-      "resume_upload_start": "2026-11-11 18:10",
-      "resume_upload_end": "2026-11-14 14:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "24",
-      "company": "Arihant Capital Markets Limited",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Quantitative Research / Algorithmic Trading",
-      "description": "Apply",
-      "ctc": "2000000",
-      "currency": "INR",
-      "additional_details_2": "Download",
-      "application_status": "",
-      "resume_upload_start": "2026-11-11 18:10",
-      "resume_upload_end": "2026-11-14 14:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "25",
-      "company": "Arihant Capital Markets Limited",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Backend Engineer",
-      "description": "Apply",
-      "ctc": "2000000",
-      "currency": "INR",
-      "additional_details_2": "Download",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-11 18:10",
-      "resume_upload_end": "2026-11-14 14:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "26",
-      "company": "Arihant Capital Markets Limited",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "PRODUCT MANAGER",
-      "description": "Apply",
-      "ctc": "2000000",
-      "currency": "INR",
-      "additional_details_2": "Download",
-      "application_status": "",
-      "resume_upload_start": "2026-11-11 18:11",
-      "resume_upload_end": "2026-11-14 14:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "27",
-      "company": "Arihant Capital Markets Limited",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Trading & WealthTech",
-      "description": "Apply",
-      "ctc": "2000000",
-      "currency": "INR",
-      "additional_details_2": "Download",
-      "application_status": "",
-      "resume_upload_start": "2026-11-11 18:11",
-      "resume_upload_end": "2026-11-14 14:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "28",
-      "company": "Arihant Capital Markets Limited",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Data Scientist / ML Engineer",
-      "description": "Apply",
-      "ctc": "2000000",
-      "currency": "INR",
-      "additional_details_2": "Download",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-11 18:11",
-      "resume_upload_end": "2026-11-14 14:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "29",
+      "id": "22",
       "company": "Arihant Capital Markets Limited",
       "additional_details": "",
       "ppt": "",
@@ -20081,7 +19987,103 @@
       "contract": ""
     },
     {
-      "id": "30",
+      "id": "23",
+      "company": "Arihant Capital Markets Limited",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Backend Engineer",
+      "description": "Apply",
+      "ctc": "2000000",
+      "currency": "INR",
+      "additional_details_2": "Download",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-11 18:10",
+      "resume_upload_end": "2026-11-14 14:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "24",
+      "company": "Arihant Capital Markets Limited",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Customer Data Analytics & Engagement Specialist (CleverTap)",
+      "description": "Apply",
+      "ctc": "2000000",
+      "currency": "INR",
+      "additional_details_2": "Download",
+      "application_status": "",
+      "resume_upload_start": "2026-11-11 18:10",
+      "resume_upload_end": "2026-11-14 14:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "25",
+      "company": "Arihant Capital Markets Limited",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Trading & WealthTech",
+      "description": "Apply",
+      "ctc": "2000000",
+      "currency": "INR",
+      "additional_details_2": "Download",
+      "application_status": "",
+      "resume_upload_start": "2026-11-11 18:11",
+      "resume_upload_end": "2026-11-14 14:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "26",
+      "company": "Arihant Capital Markets Limited",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Data Scientist / ML Engineer",
+      "description": "Apply",
+      "ctc": "2000000",
+      "currency": "INR",
+      "additional_details_2": "Download",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-11 18:11",
+      "resume_upload_end": "2026-11-14 14:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "27",
+      "company": "Arihant Capital Markets Limited",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Quantitative Research / Algorithmic Trading",
+      "description": "Apply",
+      "ctc": "2000000",
+      "currency": "INR",
+      "additional_details_2": "Download",
+      "application_status": "",
+      "resume_upload_start": "2026-11-11 18:10",
+      "resume_upload_end": "2026-11-14 14:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "28",
+      "company": "Arihant Capital Markets Limited",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "PRODUCT MANAGER",
+      "description": "Apply",
+      "ctc": "2000000",
+      "currency": "INR",
+      "additional_details_2": "Download",
+      "application_status": "",
+      "resume_upload_start": "2026-11-11 18:11",
+      "resume_upload_end": "2026-11-14 14:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "29",
       "company": "Astera Labs",
       "additional_details": "",
       "ppt": "",
@@ -20097,7 +20099,7 @@
       "contract": ""
     },
     {
-      "id": "31",
+      "id": "30",
       "company": "Astrayan Pvt Ltd",
       "additional_details": "Download",
       "ppt": "",
@@ -20109,6 +20111,22 @@
       "application_status": "",
       "resume_upload_start": "2026-12-09 15:28",
       "resume_upload_end": "",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "31",
+      "company": "Ather Energy",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Chief Engineer",
+      "description": "Apply",
+      "ctc": "1800000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-14 17:55",
+      "resume_upload_end": "2026-11-24 16:00",
       "interview_selection": "",
       "contract": ""
     },
@@ -20133,22 +20151,6 @@
       "company": "Ather Energy",
       "additional_details": "",
       "ppt": "",
-      "designation": "Chief Engineer",
-      "description": "Apply",
-      "ctc": "1800000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-14 17:55",
-      "resume_upload_end": "2026-11-24 16:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "34",
-      "company": "Ather Energy",
-      "additional_details": "",
-      "ppt": "",
       "designation": "Data Office",
       "description": "Apply",
       "ctc": "2000000",
@@ -20161,39 +20163,7 @@
       "contract": ""
     },
     {
-      "id": "35",
-      "company": "Auro Group(www.AuroIM.com)",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Full Stack Developer",
-      "description": "Apply",
-      "ctc": "2500000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-19 17:23",
-      "resume_upload_end": "2026-11-22 20:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "36",
-      "company": "Auro Group(www.AuroIM.com)",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Product Manager",
-      "description": "Apply",
-      "ctc": "2500000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-19 17:23",
-      "resume_upload_end": "2026-11-22 20:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "37",
+      "id": "34",
       "company": "Auro Group(www.AuroIM.com)",
       "additional_details": "",
       "ppt": "",
@@ -20209,7 +20179,7 @@
       "contract": ""
     },
     {
-      "id": "38",
+      "id": "35",
       "company": "Auro Group(www.AuroIM.com)",
       "additional_details": "",
       "ppt": "",
@@ -20225,7 +20195,7 @@
       "contract": ""
     },
     {
-      "id": "39",
+      "id": "36",
       "company": "Auro Group(www.AuroIM.com)",
       "additional_details": "",
       "ppt": "",
@@ -20241,7 +20211,39 @@
       "contract": ""
     },
     {
-      "id": "40",
+      "id": "37",
+      "company": "Auro Group(www.AuroIM.com)",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Product Manager",
+      "description": "Apply",
+      "ctc": "2500000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-19 17:23",
+      "resume_upload_end": "2026-11-22 20:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "38",
+      "company": "Auro Group(www.AuroIM.com)",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Full Stack Developer",
+      "description": "Apply",
+      "ctc": "2500000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-19 17:23",
+      "resume_upload_end": "2026-11-22 20:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "39",
       "company": "Auro Group(www.AuroIM.com)",
       "additional_details": "",
       "ppt": "",
@@ -20257,7 +20259,7 @@
       "contract": ""
     },
     {
-      "id": "41",
+      "id": "40",
       "company": "Auro Group(www.AuroIM.com)",
       "additional_details": "",
       "ppt": "",
@@ -20269,6 +20271,22 @@
       "application_status": "Y",
       "resume_upload_start": "2026-11-19 17:22",
       "resume_upload_end": "2026-11-22 20:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "41",
+      "company": "Aurora Energy Research",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Research/ Advisory Analyst",
+      "description": "Apply",
+      "ctc": "1700000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-12-07 18:30",
+      "resume_upload_end": "2026-12-09 11:59",
       "interview_selection": "",
       "contract": ""
     },
@@ -20290,22 +20308,6 @@
     },
     {
       "id": "43",
-      "company": "Aurora Energy Research",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Research/ Advisory Analyst",
-      "description": "Apply",
-      "ctc": "1700000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-12-07 18:30",
-      "resume_upload_end": "2026-12-09 11:59",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "44",
       "company": "AXON DEVELOPERS",
       "additional_details": "",
       "ppt": "",
@@ -20321,7 +20323,7 @@
       "contract": ""
     },
     {
-      "id": "45",
+      "id": "44",
       "company": "AXON DEVELOPERS",
       "additional_details": "",
       "ppt": "",
@@ -20337,71 +20339,39 @@
       "contract": ""
     },
     {
-      "id": "46",
+      "id": "45",
       "company": "Ayaan Autonomous Systems Pvt Ltd",
       "additional_details": "",
       "ppt": "",
-      "designation": "GET-Patent Analyst",
+      "designation": "GET-Mechatronics",
       "description": "Apply",
       "ctc": "1000000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
-      "resume_upload_start": "2026-12-07 19:39",
+      "resume_upload_start": "2026-12-07 19:42",
+      "resume_upload_end": "2026-12-09 00:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "46",
+      "company": "Ayaan Autonomous Systems Pvt Ltd",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "GET-FULL STACK DEVELOPER",
+      "description": "Apply",
+      "ctc": "1000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-12-07 19:37",
       "resume_upload_end": "2026-12-09 00:00",
       "interview_selection": "",
       "contract": ""
     },
     {
       "id": "47",
-      "company": "Ayaan Autonomous Systems Pvt Ltd",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "GET-Advanced Propulsion Electric",
-      "description": "Apply",
-      "ctc": "1000000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-12-07 19:39",
-      "resume_upload_end": "2026-12-09 00:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "48",
-      "company": "Ayaan Autonomous Systems Pvt Ltd",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "GET-Aerodynamics",
-      "description": "Apply",
-      "ctc": "1000000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-12-07 19:40",
-      "resume_upload_end": "2026-12-09 00:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "49",
-      "company": "Ayaan Autonomous Systems Pvt Ltd",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "GET-Naval",
-      "description": "Apply",
-      "ctc": "1000000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-12-07 19:36",
-      "resume_upload_end": "2026-12-09 00:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "50",
       "company": "Ayaan Autonomous Systems Pvt Ltd",
       "additional_details": "",
       "ppt": "",
@@ -20417,7 +20387,23 @@
       "contract": ""
     },
     {
-      "id": "51",
+      "id": "48",
+      "company": "Ayaan Autonomous Systems Pvt Ltd",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "GET-Control Systems & Algorithms Engineer",
+      "description": "Apply",
+      "ctc": "1000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-12-07 19:40",
+      "resume_upload_end": "2026-12-09 00:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "49",
       "company": "Ayaan Autonomous Systems Pvt Ltd",
       "additional_details": "",
       "ppt": "",
@@ -20433,17 +20419,49 @@
       "contract": ""
     },
     {
-      "id": "52",
+      "id": "50",
       "company": "Ayaan Autonomous Systems Pvt Ltd",
       "additional_details": "",
       "ppt": "",
-      "designation": "GET- Manufacturing  NPI",
+      "designation": "GET-Aerospace",
       "description": "Apply",
       "ctc": "1000000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
-      "resume_upload_start": "2026-12-07 19:43",
+      "resume_upload_start": "2026-12-07 19:35",
+      "resume_upload_end": "2026-12-09 00:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "51",
+      "company": "Ayaan Autonomous Systems Pvt Ltd",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "GET-Mechanical Engineer",
+      "description": "Apply",
+      "ctc": "1000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-12-07 19:42",
+      "resume_upload_end": "2026-12-09 00:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "52",
+      "company": "Ayaan Autonomous Systems Pvt Ltd",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "GET-Advanced Propulsion Electric",
+      "description": "Apply",
+      "ctc": "1000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-12-07 19:39",
       "resume_upload_end": "2026-12-09 00:00",
       "interview_selection": "",
       "contract": ""
@@ -20453,13 +20471,13 @@
       "company": "Ayaan Autonomous Systems Pvt Ltd",
       "additional_details": "",
       "ppt": "",
-      "designation": "GET-Control Systems & Algorithms Engineer",
+      "designation": "GET-Patent Analyst",
       "description": "Apply",
       "ctc": "1000000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
-      "resume_upload_start": "2026-12-07 19:40",
+      "resume_upload_start": "2026-12-07 19:39",
       "resume_upload_end": "2026-12-09 00:00",
       "interview_selection": "",
       "contract": ""
@@ -20485,83 +20503,19 @@
       "company": "Ayaan Autonomous Systems Pvt Ltd",
       "additional_details": "",
       "ppt": "",
-      "designation": "GET-Motor Drives & ESC Engineer",
+      "designation": "GET-ROBOTICS & AI",
       "description": "Apply",
       "ctc": "1000000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
-      "resume_upload_start": "2026-12-07 19:35",
+      "resume_upload_start": "2026-12-07 19:39",
       "resume_upload_end": "2026-12-09 00:00",
       "interview_selection": "",
       "contract": ""
     },
     {
       "id": "56",
-      "company": "Ayaan Autonomous Systems Pvt Ltd",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "GET-Structural Analysis",
-      "description": "Apply",
-      "ctc": "1000000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-12-07 19:55",
-      "resume_upload_end": "2026-12-09 00:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "57",
-      "company": "Ayaan Autonomous Systems Pvt Ltd",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "GET-Mechanical Engineer",
-      "description": "Apply",
-      "ctc": "1000000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-12-07 19:42",
-      "resume_upload_end": "2026-12-09 00:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "58",
-      "company": "Ayaan Autonomous Systems Pvt Ltd",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "GET-Aerospace",
-      "description": "Apply",
-      "ctc": "1000000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-12-07 19:35",
-      "resume_upload_end": "2026-12-09 00:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "59",
-      "company": "Ayaan Autonomous Systems Pvt Ltd",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "GET-FULL STACK DEVELOPER",
-      "description": "Apply",
-      "ctc": "1000000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-12-07 19:37",
-      "resume_upload_end": "2026-12-09 00:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "60",
       "company": "Ayaan Autonomous Systems Pvt Ltd",
       "additional_details": "",
       "ppt": "",
@@ -20577,7 +20531,7 @@
       "contract": ""
     },
     {
-      "id": "61",
+      "id": "57",
       "company": "Ayaan Autonomous Systems Pvt Ltd",
       "additional_details": "",
       "ppt": "",
@@ -20588,6 +20542,70 @@
       "additional_details_2": "",
       "application_status": "",
       "resume_upload_start": "2026-12-07 19:43",
+      "resume_upload_end": "2026-12-09 00:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "58",
+      "company": "Ayaan Autonomous Systems Pvt Ltd",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "GET-Structural Analysis",
+      "description": "Apply",
+      "ctc": "1000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-12-07 19:55",
+      "resume_upload_end": "2026-12-09 00:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "59",
+      "company": "Ayaan Autonomous Systems Pvt Ltd",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "GET-Naval",
+      "description": "Apply",
+      "ctc": "1000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-12-07 19:36",
+      "resume_upload_end": "2026-12-09 00:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "60",
+      "company": "Ayaan Autonomous Systems Pvt Ltd",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "GET-Aerodynamics",
+      "description": "Apply",
+      "ctc": "1000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-12-07 19:40",
+      "resume_upload_end": "2026-12-09 00:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "61",
+      "company": "Ayaan Autonomous Systems Pvt Ltd",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "GET-Motor Drives & ESC Engineer",
+      "description": "Apply",
+      "ctc": "1000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-12-07 19:35",
       "resume_upload_end": "2026-12-09 00:00",
       "interview_selection": "",
       "contract": ""
@@ -20613,51 +20631,19 @@
       "company": "Ayaan Autonomous Systems Pvt Ltd",
       "additional_details": "",
       "ppt": "",
-      "designation": "GET-ROBOTICS & AI",
+      "designation": "GET- Manufacturing  NPI",
       "description": "Apply",
       "ctc": "1000000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
-      "resume_upload_start": "2026-12-07 19:39",
+      "resume_upload_start": "2026-12-07 19:43",
       "resume_upload_end": "2026-12-09 00:00",
       "interview_selection": "",
       "contract": ""
     },
     {
       "id": "64",
-      "company": "Ayaan Autonomous Systems Pvt Ltd",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "GET-Mechatronics",
-      "description": "Apply",
-      "ctc": "1000000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-12-07 19:42",
-      "resume_upload_end": "2026-12-09 00:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "65",
-      "company": "Bandhan Bank",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Data Scientist",
-      "description": "Apply",
-      "ctc": "1400000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-12-05 17:39",
-      "resume_upload_end": "2026-12-07 18:59",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "66",
       "company": "Bank of America",
       "additional_details": "",
       "ppt": "",
@@ -20673,7 +20659,7 @@
       "contract": ""
     },
     {
-      "id": "67",
+      "id": "65",
       "company": "Biddano Private Limited",
       "additional_details": "",
       "ppt": "",
@@ -20689,7 +20675,7 @@
       "contract": ""
     },
     {
-      "id": "68",
+      "id": "66",
       "company": "BlackRock",
       "additional_details": "",
       "ppt": "",
@@ -20705,7 +20691,7 @@
       "contract": ""
     },
     {
-      "id": "69",
+      "id": "67",
       "company": "BlUEPOND.AI",
       "additional_details": "",
       "ppt": "",
@@ -20721,7 +20707,7 @@
       "contract": ""
     },
     {
-      "id": "70",
+      "id": "68",
       "company": "Burger Singh",
       "additional_details": "",
       "ppt": "",
@@ -20737,7 +20723,7 @@
       "contract": ""
     },
     {
-      "id": "71",
+      "id": "69",
       "company": "Capillary Technologies India limited",
       "additional_details": "",
       "ppt": "",
@@ -20753,7 +20739,7 @@
       "contract": ""
     },
     {
-      "id": "72",
+      "id": "70",
       "company": "CarDr.com (engineering team). Employment through Red Fort Capital, India.",
       "additional_details": "",
       "ppt": "",
@@ -20769,7 +20755,7 @@
       "contract": ""
     },
     {
-      "id": "73",
+      "id": "71",
       "company": "Cars24",
       "additional_details": "",
       "ppt": "",
@@ -20785,7 +20771,7 @@
       "contract": ""
     },
     {
-      "id": "74",
+      "id": "72",
       "company": "Cars24",
       "additional_details": "",
       "ppt": "",
@@ -20801,7 +20787,7 @@
       "contract": ""
     },
     {
-      "id": "75",
+      "id": "73",
       "company": "Cognizant Technology Solutions",
       "additional_details": "",
       "ppt": "",
@@ -20817,71 +20803,7 @@
       "contract": ""
     },
     {
-      "id": "76",
-      "company": "Collins Aerospace",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "PGET - Advanced Methods",
-      "description": "Apply",
-      "ctc": "1300000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-10-28 16:29",
-      "resume_upload_end": "2026-11-01 16:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "77",
-      "company": "Collins Aerospace",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "PGET - AI/ML",
-      "description": "Apply",
-      "ctc": "1300000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-10-28 16:31",
-      "resume_upload_end": "2026-11-01 16:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "78",
-      "company": "Collins Aerospace",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "PGET - IP & Technology Research Analyst",
-      "description": "Apply",
-      "ctc": "1300000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-10-28 16:27",
-      "resume_upload_end": "2026-11-01 16:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "79",
-      "company": "Collins Aerospace",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "PGET - Autonomous & Intelligent Aerospace Systems",
-      "description": "Apply",
-      "ctc": "1300000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-10-28 16:32",
-      "resume_upload_end": "2026-11-01 16:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "80",
+      "id": "74",
       "company": "Collins Aerospace",
       "additional_details": "",
       "ppt": "",
@@ -20897,7 +20819,23 @@
       "contract": ""
     },
     {
-      "id": "81",
+      "id": "75",
+      "company": "Collins Aerospace",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "PGET - AI/ML",
+      "description": "Apply",
+      "ctc": "1300000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-10-28 16:31",
+      "resume_upload_end": "2026-11-01 16:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "76",
       "company": "Collins Aerospace",
       "additional_details": "",
       "ppt": "",
@@ -20913,7 +20851,23 @@
       "contract": ""
     },
     {
-      "id": "82",
+      "id": "77",
+      "company": "Collins Aerospace",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "PGET - Autonomous & Intelligent Aerospace Systems",
+      "description": "Apply",
+      "ctc": "1300000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-10-28 16:32",
+      "resume_upload_end": "2026-11-01 16:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "78",
       "company": "Collins Aerospace",
       "additional_details": "",
       "ppt": "",
@@ -20929,23 +20883,39 @@
       "contract": ""
     },
     {
-      "id": "83",
-      "company": "Coreops.AI",
-      "additional_details": "Download",
-      "ppt": "Download",
-      "designation": "Software Engineers",
+      "id": "79",
+      "company": "Collins Aerospace",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "PGET - IP & Technology Research Analyst",
       "description": "Apply",
-      "ctc": "1000000",
+      "ctc": "1300000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
-      "resume_upload_start": "2026-12-07 17:46",
-      "resume_upload_end": "2026-12-08 11:59",
+      "resume_upload_start": "2026-10-28 16:27",
+      "resume_upload_end": "2026-11-01 16:00",
       "interview_selection": "",
       "contract": ""
     },
     {
-      "id": "84",
+      "id": "80",
+      "company": "Collins Aerospace",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "PGET - Advanced Methods",
+      "description": "Apply",
+      "ctc": "1300000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-10-28 16:29",
+      "resume_upload_end": "2026-11-01 16:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "81",
       "company": "Coreops.AI",
       "additional_details": "Download",
       "ppt": "Download",
@@ -20961,7 +20931,23 @@
       "contract": ""
     },
     {
-      "id": "85",
+      "id": "82",
+      "company": "Coreops.AI",
+      "additional_details": "Download",
+      "ppt": "Download",
+      "designation": "Software Engineers",
+      "description": "Apply",
+      "ctc": "1000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-12-07 17:46",
+      "resume_upload_end": "2026-12-08 11:59",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "83",
       "company": "Cubastion Consulting",
       "additional_details": "Download",
       "ppt": "",
@@ -20977,7 +20963,7 @@
       "contract": ""
     },
     {
-      "id": "86",
+      "id": "84",
       "company": "Dassault Systemes",
       "additional_details": "",
       "ppt": "",
@@ -20993,7 +20979,7 @@
       "contract": ""
     },
     {
-      "id": "87",
+      "id": "85",
       "company": "Dassault Systemes",
       "additional_details": "",
       "ppt": "",
@@ -21009,7 +20995,7 @@
       "contract": ""
     },
     {
-      "id": "88",
+      "id": "86",
       "company": "Datoms",
       "additional_details": "",
       "ppt": "",
@@ -21025,23 +21011,7 @@
       "contract": ""
     },
     {
-      "id": "89",
-      "company": "DELOITTE TOUCHE TOHMATSU INDIA LLP",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Analyst | EAD OIDS ER&I",
-      "description": "Apply",
-      "ctc": "1200000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-16 17:43",
-      "resume_upload_end": "2026-11-18 16:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "90",
+      "id": "87",
       "company": "Diageo",
       "additional_details": "",
       "ppt": "",
@@ -21057,23 +21027,7 @@
       "contract": ""
     },
     {
-      "id": "91",
-      "company": "Disney Entertainment and ESPN Product & Technology",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Data Engineer",
-      "description": "Apply",
-      "ctc": "3806500",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-26 15:16",
-      "resume_upload_end": "2026-11-28 20:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "92",
+      "id": "88",
       "company": "Disney Entertainment and ESPN Product & Technology",
       "additional_details": "",
       "ppt": "",
@@ -21089,7 +21043,23 @@
       "contract": ""
     },
     {
-      "id": "93",
+      "id": "89",
+      "company": "Disney Entertainment and ESPN Product & Technology",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Data Engineer",
+      "description": "Apply",
+      "ctc": "3806500",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-26 15:16",
+      "resume_upload_end": "2026-11-28 20:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "90",
       "company": "DreamzTech Solutions Pvt. Ltd.",
       "additional_details": "",
       "ppt": "",
@@ -21105,7 +21075,7 @@
       "contract": ""
     },
     {
-      "id": "94",
+      "id": "91",
       "company": "Eaton",
       "additional_details": "",
       "ppt": "",
@@ -21121,7 +21091,7 @@
       "contract": ""
     },
     {
-      "id": "95",
+      "id": "92",
       "company": "ENTNT",
       "additional_details": "",
       "ppt": "",
@@ -21137,7 +21107,7 @@
       "contract": ""
     },
     {
-      "id": "96",
+      "id": "93",
       "company": "ESDS Software Solution Limited",
       "additional_details": "",
       "ppt": "",
@@ -21153,7 +21123,7 @@
       "contract": ""
     },
     {
-      "id": "97",
+      "id": "94",
       "company": "EY Global Delivery Services India LLP",
       "additional_details": "",
       "ppt": "",
@@ -21169,7 +21139,7 @@
       "contract": ""
     },
     {
-      "id": "98",
+      "id": "95",
       "company": "EY Global Delivery Services India LLP",
       "additional_details": "",
       "ppt": "",
@@ -21185,23 +21155,7 @@
       "contract": ""
     },
     {
-      "id": "99",
-      "company": "Fareportal",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Software Development Engineer",
-      "description": "Apply",
-      "ctc": "1600000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-27 22:34",
-      "resume_upload_end": "2026-11-29 15:59",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "100",
+      "id": "96",
       "company": "Fareportal",
       "additional_details": "",
       "ppt": "",
@@ -21217,7 +21171,7 @@
       "contract": ""
     },
     {
-      "id": "101",
+      "id": "97",
       "company": "Fareportal",
       "additional_details": "",
       "ppt": "",
@@ -21233,7 +21187,23 @@
       "contract": ""
     },
     {
-      "id": "102",
+      "id": "98",
+      "company": "Fareportal",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Software Development Engineer",
+      "description": "Apply",
+      "ctc": "1600000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-27 22:34",
+      "resume_upload_end": "2026-11-29 15:59",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "99",
       "company": "Finarb",
       "additional_details": "",
       "ppt": "",
@@ -21249,23 +21219,7 @@
       "contract": ""
     },
     {
-      "id": "103",
-      "company": "FischerJordan",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Software Engineer - Backend Web Developer",
-      "description": "Apply",
-      "ctc": "3280000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-09 16:24",
-      "resume_upload_end": "2026-11-11 16:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "104",
+      "id": "100",
       "company": "FischerJordan",
       "additional_details": "",
       "ppt": "",
@@ -21281,7 +21235,23 @@
       "contract": ""
     },
     {
-      "id": "105",
+      "id": "101",
+      "company": "FischerJordan",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Software Engineer - Backend Web Developer",
+      "description": "Apply",
+      "ctc": "3280000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-09 16:24",
+      "resume_upload_end": "2026-11-11 16:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "102",
       "company": "FischerJordan",
       "additional_details": "",
       "ppt": "",
@@ -21297,7 +21267,7 @@
       "contract": ""
     },
     {
-      "id": "106",
+      "id": "103",
       "company": "Flipkart",
       "additional_details": "",
       "ppt": "",
@@ -21313,7 +21283,7 @@
       "contract": ""
     },
     {
-      "id": "107",
+      "id": "104",
       "company": "Flipspaces Technology Labs Pvt. Ltd.",
       "additional_details": "",
       "ppt": "",
@@ -21329,7 +21299,7 @@
       "contract": ""
     },
     {
-      "id": "108",
+      "id": "105",
       "company": "FN MathLogic Consulting Services",
       "additional_details": "",
       "ppt": "",
@@ -21345,7 +21315,7 @@
       "contract": ""
     },
     {
-      "id": "109",
+      "id": "106",
       "company": "Futures First Info Services Pvt. Ltd",
       "additional_details": "",
       "ppt": "",
@@ -21361,23 +21331,7 @@
       "contract": ""
     },
     {
-      "id": "110",
-      "company": "Glean Search Technologies India Private Limited",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Software Engineer - India",
-      "description": "Apply",
-      "ctc": "7541653",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-10-27 17:20",
-      "resume_upload_end": "2026-10-29 16:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "111",
+      "id": "107",
       "company": "Glean Search Technologies India Private Limited",
       "additional_details": "",
       "ppt": "",
@@ -21393,7 +21347,23 @@
       "contract": ""
     },
     {
-      "id": "112",
+      "id": "108",
+      "company": "Glean Search Technologies India Private Limited",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Software Engineer - India",
+      "description": "Apply",
+      "ctc": "7541653",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-10-27 17:20",
+      "resume_upload_end": "2026-10-29 16:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "109",
       "company": "GNA Energy",
       "additional_details": "",
       "ppt": "",
@@ -21409,7 +21379,7 @@
       "contract": ""
     },
     {
-      "id": "113",
+      "id": "110",
       "company": "Gnani.ai",
       "additional_details": "",
       "ppt": "",
@@ -21425,7 +21395,7 @@
       "contract": ""
     },
     {
-      "id": "114",
+      "id": "111",
       "company": "Gravity Facility Management",
       "additional_details": "",
       "ppt": "",
@@ -21441,7 +21411,7 @@
       "contract": ""
     },
     {
-      "id": "115",
+      "id": "112",
       "company": "Gravity Facility Management",
       "additional_details": "",
       "ppt": "",
@@ -21457,7 +21427,7 @@
       "contract": ""
     },
     {
-      "id": "116",
+      "id": "113",
       "company": "Hakimo AI",
       "additional_details": "Download",
       "ppt": "",
@@ -21473,7 +21443,7 @@
       "contract": ""
     },
     {
-      "id": "117",
+      "id": "114",
       "company": "Hakimo AI",
       "additional_details": "Download",
       "ppt": "",
@@ -21489,7 +21459,7 @@
       "contract": ""
     },
     {
-      "id": "118",
+      "id": "115",
       "company": "Hakimo AI",
       "additional_details": "Download",
       "ppt": "",
@@ -21505,7 +21475,7 @@
       "contract": ""
     },
     {
-      "id": "119",
+      "id": "116",
       "company": "HP Inc",
       "additional_details": "",
       "ppt": "",
@@ -21521,7 +21491,7 @@
       "contract": ""
     },
     {
-      "id": "120",
+      "id": "117",
       "company": "HYLAND SOFTWARE SOLUTIONS INDIA LLP",
       "additional_details": "",
       "ppt": "",
@@ -21537,7 +21507,7 @@
       "contract": ""
     },
     {
-      "id": "121",
+      "id": "118",
       "company": "IBM",
       "additional_details": "",
       "ppt": "",
@@ -21553,23 +21523,7 @@
       "contract": ""
     },
     {
-      "id": "122",
-      "company": "IDFC FIRST Bank",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Associate Product Manager-AI",
-      "description": "Apply",
-      "ctc": "2760000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-07 18:31",
-      "resume_upload_end": "2026-11-10 16:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "123",
+      "id": "119",
       "company": "IDFC FIRST Bank",
       "additional_details": "",
       "ppt": "",
@@ -21585,7 +21539,23 @@
       "contract": ""
     },
     {
-      "id": "124",
+      "id": "120",
+      "company": "IDFC FIRST Bank",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Associate Product Manager-AI",
+      "description": "Apply",
+      "ctc": "2760000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-07 18:31",
+      "resume_upload_end": "2026-11-10 16:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "121",
       "company": "IIFL Capital Services",
       "additional_details": "",
       "ppt": "",
@@ -21601,7 +21571,7 @@
       "contract": ""
     },
     {
-      "id": "125",
+      "id": "122",
       "company": "INFO EDGE INDIA LIMITED",
       "additional_details": "",
       "ppt": "",
@@ -21617,7 +21587,7 @@
       "contract": ""
     },
     {
-      "id": "126",
+      "id": "123",
       "company": "Intellimation.ai Software Private Limited",
       "additional_details": "",
       "ppt": "",
@@ -21633,23 +21603,7 @@
       "contract": ""
     },
     {
-      "id": "127",
-      "company": "Intellimation.ai Software Private Limited",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "AIML Engineer",
-      "description": "Apply",
-      "ctc": "1620000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-21 20:38",
-      "resume_upload_end": "2026-11-24 22:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "128",
+      "id": "124",
       "company": "Intellimation.ai Software Private Limited",
       "additional_details": "",
       "ppt": "",
@@ -21665,7 +21619,23 @@
       "contract": ""
     },
     {
-      "id": "129",
+      "id": "125",
+      "company": "Intellimation.ai Software Private Limited",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "AIML Engineer",
+      "description": "Apply",
+      "ctc": "1620000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-21 20:38",
+      "resume_upload_end": "2026-11-24 22:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "126",
       "company": "IQVIA",
       "additional_details": "",
       "ppt": "",
@@ -21681,7 +21651,7 @@
       "contract": ""
     },
     {
-      "id": "130",
+      "id": "127",
       "company": "IvyCap Ventures",
       "additional_details": "",
       "ppt": "",
@@ -21697,23 +21667,7 @@
       "contract": ""
     },
     {
-      "id": "131",
-      "company": "Ixana",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Silicon Engineer",
-      "description": "Apply",
-      "ctc": "3960000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-10-21 15:30",
-      "resume_upload_end": "2026-10-26 12:45",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "132",
+      "id": "128",
       "company": "Ixana",
       "additional_details": "",
       "ppt": "",
@@ -21729,7 +21683,7 @@
       "contract": ""
     },
     {
-      "id": "133",
+      "id": "129",
       "company": "Ixana",
       "additional_details": "",
       "ppt": "",
@@ -21745,7 +21699,23 @@
       "contract": ""
     },
     {
-      "id": "134",
+      "id": "130",
+      "company": "Ixana",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Silicon Engineer",
+      "description": "Apply",
+      "ctc": "3960000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-10-21 15:30",
+      "resume_upload_end": "2026-10-26 12:45",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "131",
       "company": "Jade Global Software Pvt. Ltd.",
       "additional_details": "",
       "ppt": "",
@@ -21761,71 +21731,7 @@
       "contract": ""
     },
     {
-      "id": "135",
-      "company": "JAVIS",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Machine Learning Engineer (Vision AI)",
-      "description": "Apply",
-      "ctc": "5200000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-21 20:44",
-      "resume_upload_end": "2026-11-24 22:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "136",
-      "company": "JAVIS",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "AI Research Engineer",
-      "description": "Apply",
-      "ctc": "5200000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-21 20:42",
-      "resume_upload_end": "2026-11-24 22:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "137",
-      "company": "JAVIS",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Associate Product Manager (Front End)",
-      "description": "Apply",
-      "ctc": "3510000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-21 20:45",
-      "resume_upload_end": "2026-11-24 22:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "138",
-      "company": "JAVIS",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Customer Success Manager",
-      "description": "Apply",
-      "ctc": "3120000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-21 20:43",
-      "resume_upload_end": "2026-11-24 22:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "139",
+      "id": "132",
       "company": "JAVIS",
       "additional_details": "",
       "ppt": "",
@@ -21841,7 +21747,71 @@
       "contract": ""
     },
     {
-      "id": "140",
+      "id": "133",
+      "company": "JAVIS",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Associate Product Manager (Front End)",
+      "description": "Apply",
+      "ctc": "3510000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-21 20:45",
+      "resume_upload_end": "2026-11-24 22:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "134",
+      "company": "JAVIS",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "AI Research Engineer",
+      "description": "Apply",
+      "ctc": "5200000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-21 20:42",
+      "resume_upload_end": "2026-11-24 22:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "135",
+      "company": "JAVIS",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Customer Success Manager",
+      "description": "Apply",
+      "ctc": "3120000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-21 20:43",
+      "resume_upload_end": "2026-11-24 22:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "136",
+      "company": "JAVIS",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Machine Learning Engineer (Vision AI)",
+      "description": "Apply",
+      "ctc": "5200000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-21 20:44",
+      "resume_upload_end": "2026-11-24 22:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "137",
       "company": "Kalam Labs (legal name: Elixar Systems Pvt Ltd)",
       "additional_details": "",
       "ppt": "",
@@ -21857,7 +21827,7 @@
       "contract": ""
     },
     {
-      "id": "141",
+      "id": "138",
       "company": "KANINI Software Solutions",
       "additional_details": "",
       "ppt": "",
@@ -21873,7 +21843,7 @@
       "contract": ""
     },
     {
-      "id": "142",
+      "id": "139",
       "company": "LINDE",
       "additional_details": "",
       "ppt": "",
@@ -21889,7 +21859,7 @@
       "contract": ""
     },
     {
-      "id": "143",
+      "id": "140",
       "company": "L&T Finance",
       "additional_details": "",
       "ppt": "",
@@ -21905,7 +21875,7 @@
       "contract": ""
     },
     {
-      "id": "144",
+      "id": "141",
       "company": "L&T Finance",
       "additional_details": "",
       "ppt": "",
@@ -21921,7 +21891,7 @@
       "contract": ""
     },
     {
-      "id": "145",
+      "id": "142",
       "company": "LYSKRAFT Pvt Ltd",
       "additional_details": "",
       "ppt": "",
@@ -21937,7 +21907,7 @@
       "contract": ""
     },
     {
-      "id": "146",
+      "id": "143",
       "company": "MAGIC WORKSHOP.AI",
       "additional_details": "",
       "ppt": "",
@@ -21953,7 +21923,7 @@
       "contract": ""
     },
     {
-      "id": "147",
+      "id": "144",
       "company": "MASTERCARD",
       "additional_details": "",
       "ppt": "",
@@ -21969,7 +21939,7 @@
       "contract": ""
     },
     {
-      "id": "148",
+      "id": "145",
       "company": "MathWorks India Private Limited",
       "additional_details": "",
       "ppt": "",
@@ -21985,23 +21955,7 @@
       "contract": ""
     },
     {
-      "id": "149",
-      "company": "MavenMagnet",
-      "additional_details": "Download",
-      "ppt": "",
-      "designation": "Data Scientist",
-      "description": "Apply",
-      "ctc": "3500000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-12-05 23:29",
-      "resume_upload_end": "2026-12-07 12:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "150",
+      "id": "146",
       "company": "MavenMagnet",
       "additional_details": "Download",
       "ppt": "",
@@ -22017,7 +21971,23 @@
       "contract": ""
     },
     {
-      "id": "151",
+      "id": "147",
+      "company": "MavenMagnet",
+      "additional_details": "Download",
+      "ppt": "",
+      "designation": "Data Scientist",
+      "description": "Apply",
+      "ctc": "3500000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-12-05 23:29",
+      "resume_upload_end": "2026-12-07 12:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "148",
       "company": "Michelin",
       "additional_details": "",
       "ppt": "",
@@ -22033,7 +22003,7 @@
       "contract": ""
     },
     {
-      "id": "152",
+      "id": "149",
       "company": "Microsoft Corporation",
       "additional_details": "",
       "ppt": "",
@@ -22049,7 +22019,7 @@
       "contract": ""
     },
     {
-      "id": "153",
+      "id": "150",
       "company": "Mobilwalla Information Solution Pvt Ltd",
       "additional_details": "",
       "ppt": "",
@@ -22065,7 +22035,7 @@
       "contract": ""
     },
     {
-      "id": "154",
+      "id": "151",
       "company": "Morabu Hanshin Industry Co., Ltd.",
       "additional_details": "",
       "ppt": "",
@@ -22081,39 +22051,7 @@
       "contract": ""
     },
     {
-      "id": "155",
-      "company": "MPHASIS LTD",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Senior Data Scientist",
-      "description": "Apply",
-      "ctc": "1100000",
-      "currency": "INR",
-      "additional_details_2": "Download",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-28 17:55",
-      "resume_upload_end": "2026-12-07 23:59",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "156",
-      "company": "MPHASIS LTD",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Senior Software Engineer",
-      "description": "Apply",
-      "ctc": "1100000",
-      "currency": "INR",
-      "additional_details_2": "Download",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-28 17:56",
-      "resume_upload_end": "2026-12-07 23:59",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "157",
+      "id": "152",
       "company": "MPHASIS LTD",
       "additional_details": "",
       "ppt": "",
@@ -22129,7 +22067,39 @@
       "contract": ""
     },
     {
-      "id": "158",
+      "id": "153",
+      "company": "MPHASIS LTD",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Senior Data Scientist",
+      "description": "Apply",
+      "ctc": "1100000",
+      "currency": "INR",
+      "additional_details_2": "Download",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-28 17:55",
+      "resume_upload_end": "2026-12-07 23:59",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "154",
+      "company": "MPHASIS LTD",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Senior Software Engineer",
+      "description": "Apply",
+      "ctc": "1100000",
+      "currency": "INR",
+      "additional_details_2": "Download",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-28 17:56",
+      "resume_upload_end": "2026-12-07 23:59",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "155",
       "company": "Mygate",
       "additional_details": "",
       "ppt": "",
@@ -22145,7 +22115,7 @@
       "contract": ""
     },
     {
-      "id": "159",
+      "id": "156",
       "company": "Navabrava Technologies Private Limited",
       "additional_details": "Download",
       "ppt": "",
@@ -22161,7 +22131,7 @@
       "contract": ""
     },
     {
-      "id": "160",
+      "id": "157",
       "company": "Navi Limited",
       "additional_details": "",
       "ppt": "",
@@ -22177,7 +22147,7 @@
       "contract": ""
     },
     {
-      "id": "161",
+      "id": "158",
       "company": "NAV India",
       "additional_details": "",
       "ppt": "",
@@ -22193,7 +22163,7 @@
       "contract": ""
     },
     {
-      "id": "162",
+      "id": "159",
       "company": "Newton School of Technology",
       "additional_details": "",
       "ppt": "",
@@ -22209,23 +22179,7 @@
       "contract": ""
     },
     {
-      "id": "163",
-      "company": "NK Securities Research",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "AI/ML Researcher",
-      "description": "Apply",
-      "ctc": "8500000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-10-24 14:43",
-      "resume_upload_end": "2026-10-27 15:59",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "164",
+      "id": "160",
       "company": "NK Securities Research",
       "additional_details": "",
       "ppt": "",
@@ -22241,7 +22195,23 @@
       "contract": ""
     },
     {
-      "id": "165",
+      "id": "161",
+      "company": "NK Securities Research",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "AI/ML Researcher",
+      "description": "Apply",
+      "ctc": "8500000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-10-24 14:43",
+      "resume_upload_end": "2026-10-27 15:59",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "162",
       "company": "NK Securities Research",
       "additional_details": "",
       "ppt": "",
@@ -22257,7 +22227,7 @@
       "contract": ""
     },
     {
-      "id": "166",
+      "id": "163",
       "company": "NMTronics India Pvt Ltd.",
       "additional_details": "Download",
       "ppt": "",
@@ -22273,23 +22243,7 @@
       "contract": ""
     },
     {
-      "id": "167",
-      "company": "NMTronics India Pvt Ltd.",
-      "additional_details": "Download",
-      "ppt": "",
-      "designation": "Computer Science Engineer",
-      "description": "Apply",
-      "ctc": "1250000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-12-06 17:28",
-      "resume_upload_end": "2026-12-07 11:59",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "168",
+      "id": "164",
       "company": "NMTronics India Pvt Ltd.",
       "additional_details": "Download",
       "ppt": "",
@@ -22305,7 +22259,23 @@
       "contract": ""
     },
     {
-      "id": "169",
+      "id": "165",
+      "company": "NMTronics India Pvt Ltd.",
+      "additional_details": "Download",
+      "ppt": "",
+      "designation": "Computer Science Engineer",
+      "description": "Apply",
+      "ctc": "1250000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-12-06 17:28",
+      "resume_upload_end": "2026-12-07 11:59",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "166",
       "company": "NMTronics India Pvt Ltd.",
       "additional_details": "Download",
       "ppt": "",
@@ -22321,7 +22291,7 @@
       "contract": ""
     },
     {
-      "id": "170",
+      "id": "167",
       "company": "NMTronics India Pvt Ltd.",
       "additional_details": "Download",
       "ppt": "",
@@ -22337,39 +22307,7 @@
       "contract": ""
     },
     {
-      "id": "171",
-      "company": "NoBroker.com",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "AI Application Engineer",
-      "description": "Apply",
-      "ctc": "100000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-27 17:22",
-      "resume_upload_end": "2026-11-28 20:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "172",
-      "company": "NoBroker.com",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Applied Scientist",
-      "description": "Apply",
-      "ctc": "3149674",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-07 16:58",
-      "resume_upload_end": "2026-11-10 11:59",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "173",
+      "id": "168",
       "company": "NoBroker.com",
       "additional_details": "",
       "ppt": "",
@@ -22385,7 +22323,39 @@
       "contract": ""
     },
     {
-      "id": "174",
+      "id": "169",
+      "company": "NoBroker.com",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "AI Application Engineer",
+      "description": "Apply",
+      "ctc": "100000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-27 17:22",
+      "resume_upload_end": "2026-11-28 20:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "170",
+      "company": "NoBroker.com",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Applied Scientist",
+      "description": "Apply",
+      "ctc": "3149674",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-07 16:58",
+      "resume_upload_end": "2026-11-10 11:59",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "171",
       "company": "Nutanix Technologies India Pvt Ltd",
       "additional_details": "Download",
       "ppt": "",
@@ -22401,7 +22371,7 @@
       "contract": ""
     },
     {
-      "id": "175",
+      "id": "172",
       "company": "Nuvama Wealth Management",
       "additional_details": "",
       "ppt": "",
@@ -22417,23 +22387,7 @@
       "contract": ""
     },
     {
-      "id": "176",
-      "company": "Omnipresent Robot Tech",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Design Engineer- Product Designer",
-      "description": "Apply",
-      "ctc": "1600000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-12-06 07:49",
-      "resume_upload_end": "2026-12-06 21:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "177",
+      "id": "173",
       "company": "Omnipresent Robot Tech",
       "additional_details": "",
       "ppt": "",
@@ -22449,7 +22403,23 @@
       "contract": ""
     },
     {
-      "id": "178",
+      "id": "174",
+      "company": "Omnipresent Robot Tech",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Design Engineer- Product Designer",
+      "description": "Apply",
+      "ctc": "1600000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-12-06 07:49",
+      "resume_upload_end": "2026-12-06 21:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "175",
       "company": "Open Network for Digital Commerce",
       "additional_details": "",
       "ppt": "",
@@ -22465,7 +22435,7 @@
       "contract": ""
     },
     {
-      "id": "179",
+      "id": "176",
       "company": "ORMAE",
       "additional_details": "",
       "ppt": "",
@@ -22481,23 +22451,7 @@
       "contract": ""
     },
     {
-      "id": "180",
-      "company": "PCL One",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Product Manager",
-      "description": "Apply",
-      "ctc": "750000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-12-07 21:01",
-      "resume_upload_end": "2026-12-09 00:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "181",
+      "id": "177",
       "company": "PCL One",
       "additional_details": "",
       "ppt": "",
@@ -22513,7 +22467,23 @@
       "contract": ""
     },
     {
-      "id": "182",
+      "id": "178",
+      "company": "PCL One",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Product Manager",
+      "description": "Apply",
+      "ctc": "750000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-12-07 21:01",
+      "resume_upload_end": "2026-12-09 00:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "179",
       "company": "People Interactive Pvt Ltd",
       "additional_details": "",
       "ppt": "",
@@ -22529,7 +22499,7 @@
       "contract": ""
     },
     {
-      "id": "183",
+      "id": "180",
       "company": "PharmaAce",
       "additional_details": "",
       "ppt": "",
@@ -22545,7 +22515,7 @@
       "contract": ""
     },
     {
-      "id": "184",
+      "id": "181",
       "company": "Phenom",
       "additional_details": "",
       "ppt": "",
@@ -22561,7 +22531,7 @@
       "contract": ""
     },
     {
-      "id": "185",
+      "id": "182",
       "company": "PHNX RESEARCH LLP",
       "additional_details": "",
       "ppt": "",
@@ -22577,23 +22547,7 @@
       "contract": ""
     },
     {
-      "id": "186",
-      "company": "Phyagents, Inc.",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Software Engineer, Gen AI & Robotics",
-      "description": "Apply",
-      "ctc": "3500000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-08 19:52",
-      "resume_upload_end": "2026-11-10 16:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "187",
+      "id": "183",
       "company": "Phyagents, Inc.",
       "additional_details": "",
       "ppt": "",
@@ -22609,7 +22563,23 @@
       "contract": ""
     },
     {
-      "id": "188",
+      "id": "184",
+      "company": "Phyagents, Inc.",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Software Engineer, Gen AI & Robotics",
+      "description": "Apply",
+      "ctc": "3500000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-08 19:52",
+      "resume_upload_end": "2026-11-10 16:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "185",
       "company": "PhysicsWallah Limited",
       "additional_details": "",
       "ppt": "",
@@ -22625,7 +22595,7 @@
       "contract": ""
     },
     {
-      "id": "189",
+      "id": "186",
       "company": "Prodigal Technologies Inc.",
       "additional_details": "",
       "ppt": "",
@@ -22641,55 +22611,7 @@
       "contract": ""
     },
     {
-      "id": "190",
-      "company": "Pronto",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Associate Product Manager",
-      "description": "Apply",
-      "ctc": "1200000",
-      "currency": "INR",
-      "additional_details_2": "Download",
-      "application_status": "",
-      "resume_upload_start": "2026-12-07 12:14",
-      "resume_upload_end": "2026-12-08 14:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "191",
-      "company": "Pronto",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Associate Program Manager",
-      "description": "Apply",
-      "ctc": "1200000",
-      "currency": "INR",
-      "additional_details_2": "Download",
-      "application_status": "",
-      "resume_upload_start": "2026-12-07 12:14",
-      "resume_upload_end": "2026-12-08 14:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "192",
-      "company": "Pronto",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Cluster Operations Manager",
-      "description": "Apply",
-      "ctc": "1200000",
-      "currency": "INR",
-      "additional_details_2": "Download",
-      "application_status": "",
-      "resume_upload_start": "2026-12-07 12:13",
-      "resume_upload_end": "2026-12-08 14:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "193",
+      "id": "187",
       "company": "Pronto",
       "additional_details": "",
       "ppt": "",
@@ -22705,23 +22627,55 @@
       "contract": ""
     },
     {
-      "id": "194",
-      "company": "Provision Labs",
+      "id": "188",
+      "company": "Pronto",
       "additional_details": "",
       "ppt": "",
-      "designation": "Robotics Research Engineer",
+      "designation": "Associate Product Manager",
       "description": "Apply",
-      "ctc": "1300000",
+      "ctc": "1200000",
       "currency": "INR",
       "additional_details_2": "Download",
       "application_status": "",
-      "resume_upload_start": "2026-12-07 12:16",
+      "resume_upload_start": "2026-12-07 12:14",
       "resume_upload_end": "2026-12-08 14:00",
       "interview_selection": "",
       "contract": ""
     },
     {
-      "id": "195",
+      "id": "189",
+      "company": "Pronto",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Associate Program Manager",
+      "description": "Apply",
+      "ctc": "1200000",
+      "currency": "INR",
+      "additional_details_2": "Download",
+      "application_status": "",
+      "resume_upload_start": "2026-12-07 12:14",
+      "resume_upload_end": "2026-12-08 14:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "190",
+      "company": "Pronto",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Cluster Operations Manager",
+      "description": "Apply",
+      "ctc": "1200000",
+      "currency": "INR",
+      "additional_details_2": "Download",
+      "application_status": "",
+      "resume_upload_start": "2026-12-07 12:13",
+      "resume_upload_end": "2026-12-08 14:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "191",
       "company": "Provision Labs",
       "additional_details": "",
       "ppt": "",
@@ -22737,7 +22691,23 @@
       "contract": ""
     },
     {
-      "id": "196",
+      "id": "192",
+      "company": "Provision Labs",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Robotics Research Engineer",
+      "description": "Apply",
+      "ctc": "1300000",
+      "currency": "INR",
+      "additional_details_2": "Download",
+      "application_status": "",
+      "resume_upload_start": "2026-12-07 12:16",
+      "resume_upload_end": "2026-12-08 14:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "193",
       "company": "Purplle",
       "additional_details": "Download",
       "ppt": "",
@@ -22753,7 +22723,7 @@
       "contract": ""
     },
     {
-      "id": "197",
+      "id": "194",
       "company": "PwC India",
       "additional_details": "",
       "ppt": "",
@@ -22769,7 +22739,7 @@
       "contract": ""
     },
     {
-      "id": "198",
+      "id": "195",
       "company": "QI-CAP INVESTMENTS PRIVATE LIMITED",
       "additional_details": "",
       "ppt": "",
@@ -22785,7 +22755,7 @@
       "contract": ""
     },
     {
-      "id": "199",
+      "id": "196",
       "company": "Quadeye",
       "additional_details": "",
       "ppt": "",
@@ -22801,7 +22771,7 @@
       "contract": ""
     },
     {
-      "id": "200",
+      "id": "197",
       "company": "Qualcomm",
       "additional_details": "",
       "ppt": "",
@@ -22817,23 +22787,7 @@
       "contract": ""
     },
     {
-      "id": "201",
-      "company": "Qualcomm",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Engineer | Job Area: Graphic System",
-      "description": "Apply",
-      "ctc": "5575000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-10-19 19:00",
-      "resume_upload_end": "2026-10-22 14:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "202",
+      "id": "198",
       "company": "Qualcomm",
       "additional_details": "",
       "ppt": "",
@@ -22849,7 +22803,23 @@
       "contract": ""
     },
     {
-      "id": "203",
+      "id": "199",
+      "company": "Qualcomm",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Engineer | Job Area: Graphic System",
+      "description": "Apply",
+      "ctc": "5575000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-10-19 19:00",
+      "resume_upload_end": "2026-10-22 14:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "200",
       "company": "Qualcomm",
       "additional_details": "",
       "ppt": "",
@@ -22865,7 +22835,7 @@
       "contract": ""
     },
     {
-      "id": "204",
+      "id": "201",
       "company": "Quantiphi Analytics",
       "additional_details": "",
       "ppt": "",
@@ -22881,7 +22851,7 @@
       "contract": ""
     },
     {
-      "id": "205",
+      "id": "202",
       "company": "Quest Global",
       "additional_details": "",
       "ppt": "",
@@ -22897,7 +22867,7 @@
       "contract": ""
     },
     {
-      "id": "206",
+      "id": "203",
       "company": "Rekise Marine Private Limited",
       "additional_details": "",
       "ppt": "",
@@ -22913,71 +22883,7 @@
       "contract": ""
     },
     {
-      "id": "207",
-      "company": "RISA Labs",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Associate Product Manager - Growth",
-      "description": "Apply",
-      "ctc": "3936000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-22 22:27",
-      "resume_upload_end": "2026-11-24 22:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "208",
-      "company": "RISA Labs",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "System Engineer",
-      "description": "Apply",
-      "ctc": "5436000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-22 22:30",
-      "resume_upload_end": "2026-11-24 22:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "209",
-      "company": "RISA Labs",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Member of Technical Staff",
-      "description": "Apply",
-      "ctc": "5436000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-22 22:28",
-      "resume_upload_end": "2026-11-24 22:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "210",
-      "company": "RISA Labs",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Associate Technical Product Manager",
-      "description": "Apply",
-      "ctc": "3936000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-22 22:30",
-      "resume_upload_end": "2026-11-24 22:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "211",
+      "id": "204",
       "company": "RISA Labs",
       "additional_details": "",
       "ppt": "",
@@ -22993,23 +22899,39 @@
       "contract": ""
     },
     {
-      "id": "212",
+      "id": "205",
       "company": "RISA Labs",
       "additional_details": "",
       "ppt": "",
-      "designation": "Associate Product Manager - Product Operations",
+      "designation": "System Engineer",
       "description": "Apply",
-      "ctc": "3936000",
+      "ctc": "5436000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "Y",
-      "resume_upload_start": "2026-11-22 22:29",
+      "resume_upload_start": "2026-11-22 22:30",
       "resume_upload_end": "2026-11-24 22:00",
       "interview_selection": "",
       "contract": ""
     },
     {
-      "id": "213",
+      "id": "206",
+      "company": "RISA Labs",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Associate Technical Product Manager",
+      "description": "Apply",
+      "ctc": "3936000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-22 22:30",
+      "resume_upload_end": "2026-11-24 22:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "207",
       "company": "RISA Labs",
       "additional_details": "",
       "ppt": "",
@@ -23025,7 +22947,55 @@
       "contract": ""
     },
     {
-      "id": "214",
+      "id": "208",
+      "company": "RISA Labs",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Associate Product Manager - Product Operations",
+      "description": "Apply",
+      "ctc": "3936000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-22 22:29",
+      "resume_upload_end": "2026-11-24 22:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "209",
+      "company": "RISA Labs",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Associate Product Manager - Growth",
+      "description": "Apply",
+      "ctc": "3936000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-22 22:27",
+      "resume_upload_end": "2026-11-24 22:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "210",
+      "company": "RISA Labs",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Member of Technical Staff",
+      "description": "Apply",
+      "ctc": "5436000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-22 22:28",
+      "resume_upload_end": "2026-11-24 22:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "211",
       "company": "Saint Gobain India Pvt Ltd., Research and Development",
       "additional_details": "",
       "ppt": "",
@@ -23041,23 +23011,7 @@
       "contract": ""
     },
     {
-      "id": "215",
-      "company": "Searce Inc.",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Associate Solutions Consultant",
-      "description": "Apply",
-      "ctc": "2000000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-18 16:50",
-      "resume_upload_end": "2026-11-22 20:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "216",
+      "id": "212",
       "company": "Searce Inc.",
       "additional_details": "",
       "ppt": "",
@@ -23073,7 +23027,23 @@
       "contract": ""
     },
     {
-      "id": "217",
+      "id": "213",
+      "company": "Searce Inc.",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Associate Solutions Consultant",
+      "description": "Apply",
+      "ctc": "2000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-18 16:50",
+      "resume_upload_end": "2026-11-22 20:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "214",
       "company": "Searce Inc.",
       "additional_details": "",
       "ppt": "",
@@ -23089,7 +23059,7 @@
       "contract": ""
     },
     {
-      "id": "218",
+      "id": "215",
       "company": "SecPod Technologies Pvt Ltd",
       "additional_details": "",
       "ppt": "",
@@ -23105,7 +23075,7 @@
       "contract": ""
     },
     {
-      "id": "219",
+      "id": "216",
       "company": "Showtime Consulting",
       "additional_details": "",
       "ppt": "",
@@ -23121,7 +23091,7 @@
       "contract": ""
     },
     {
-      "id": "220",
+      "id": "217",
       "company": "ShyftLabs",
       "additional_details": "",
       "ppt": "",
@@ -23137,7 +23107,7 @@
       "contract": ""
     },
     {
-      "id": "221",
+      "id": "218",
       "company": "Sigmoid Analytics",
       "additional_details": "",
       "ppt": "",
@@ -23153,7 +23123,7 @@
       "contract": ""
     },
     {
-      "id": "222",
+      "id": "219",
       "company": "SingulrAI",
       "additional_details": "",
       "ppt": "",
@@ -23169,7 +23139,7 @@
       "contract": ""
     },
     {
-      "id": "223",
+      "id": "220",
       "company": "SingulrAI",
       "additional_details": "",
       "ppt": "",
@@ -23185,7 +23155,7 @@
       "contract": ""
     },
     {
-      "id": "224",
+      "id": "221",
       "company": "Skillbee",
       "additional_details": "",
       "ppt": "",
@@ -23201,7 +23171,7 @@
       "contract": ""
     },
     {
-      "id": "225",
+      "id": "222",
       "company": "Solar Industries india limited",
       "additional_details": "",
       "ppt": "",
@@ -23217,7 +23187,7 @@
       "contract": ""
     },
     {
-      "id": "226",
+      "id": "223",
       "company": "Sona Comstar",
       "additional_details": "",
       "ppt": "",
@@ -23233,23 +23203,7 @@
       "contract": ""
     },
     {
-      "id": "227",
-      "company": "SQUAREPOINT CAPITAL",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Graduate Software Developer",
-      "description": "Apply",
-      "ctc": "7436382",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-10-04 09:24",
-      "resume_upload_end": "2026-10-06 11:59",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "228",
+      "id": "224",
       "company": "SQUAREPOINT CAPITAL",
       "additional_details": "",
       "ppt": "",
@@ -23265,7 +23219,23 @@
       "contract": ""
     },
     {
-      "id": "229",
+      "id": "225",
+      "company": "SQUAREPOINT CAPITAL",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Graduate Software Developer",
+      "description": "Apply",
+      "ctc": "7436382",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-10-04 09:24",
+      "resume_upload_end": "2026-10-06 11:59",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "226",
       "company": "Stenoa Capital",
       "additional_details": "",
       "ppt": "",
@@ -23281,7 +23251,7 @@
       "contract": ""
     },
     {
-      "id": "230",
+      "id": "227",
       "company": "Swiggy Limited",
       "additional_details": "",
       "ppt": "",
@@ -23297,7 +23267,7 @@
       "contract": ""
     },
     {
-      "id": "231",
+      "id": "228",
       "company": "Takshashila Consulting",
       "additional_details": "",
       "ppt": "",
@@ -23313,7 +23283,7 @@
       "contract": ""
     },
     {
-      "id": "232",
+      "id": "229",
       "company": "Tata Steel",
       "additional_details": "",
       "ppt": "",
@@ -23329,7 +23299,7 @@
       "contract": ""
     },
     {
-      "id": "233",
+      "id": "230",
       "company": "Tavant Technologies",
       "additional_details": "Download",
       "ppt": "",
@@ -23345,7 +23315,7 @@
       "contract": ""
     },
     {
-      "id": "234",
+      "id": "231",
       "company": "Tolaram Group",
       "additional_details": "",
       "ppt": "",
@@ -23361,7 +23331,7 @@
       "contract": ""
     },
     {
-      "id": "235",
+      "id": "232",
       "company": "Trademo",
       "additional_details": "",
       "ppt": "",
@@ -23377,7 +23347,7 @@
       "contract": ""
     },
     {
-      "id": "236",
+      "id": "233",
       "company": "Trexquant (India) Business Consulting LLP",
       "additional_details": "",
       "ppt": "",
@@ -23393,7 +23363,7 @@
       "contract": ""
     },
     {
-      "id": "237",
+      "id": "234",
       "company": "Vantage Research",
       "additional_details": "",
       "ppt": "",
@@ -23409,7 +23379,7 @@
       "contract": ""
     },
     {
-      "id": "238",
+      "id": "235",
       "company": "Vantage Research",
       "additional_details": "",
       "ppt": "",
@@ -23425,7 +23395,7 @@
       "contract": ""
     },
     {
-      "id": "239",
+      "id": "236",
       "company": "Vedanta Aluminium Limited",
       "additional_details": "",
       "ppt": "",
@@ -23441,39 +23411,7 @@
       "contract": ""
     },
     {
-      "id": "240",
-      "company": "Volvo Group India PVT",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Multiple Engineering Roles CFD Aerodynamics",
-      "description": "Apply",
-      "ctc": "1000000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-27 22:43",
-      "resume_upload_end": "2026-12-05 23:59",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "241",
-      "company": "Volvo Group India PVT",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Associate vehicle geometrical architect.",
-      "description": "Apply",
-      "ctc": "1000000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-27 22:45",
-      "resume_upload_end": "2026-12-05 23:59",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "242",
+      "id": "237",
       "company": "Volvo Group India PVT",
       "additional_details": "",
       "ppt": "",
@@ -23489,7 +23427,39 @@
       "contract": ""
     },
     {
-      "id": "243",
+      "id": "238",
+      "company": "Volvo Group India PVT",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Multiple Engineering Roles CFD Aerodynamics",
+      "description": "Apply",
+      "ctc": "1000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-27 22:43",
+      "resume_upload_end": "2026-12-05 23:59",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "239",
+      "company": "Volvo Group India PVT",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Associate vehicle geometrical architect.",
+      "description": "Apply",
+      "ctc": "1000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-27 22:45",
+      "resume_upload_end": "2026-12-05 23:59",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "240",
       "company": "Volvo Group India PVT",
       "additional_details": "",
       "ppt": "",
@@ -23505,55 +23475,7 @@
       "contract": ""
     },
     {
-      "id": "244",
-      "company": "Waterfly Technologies",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Graduate Engineer 1",
-      "description": "Apply",
-      "ctc": "3500000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-16 17:48",
-      "resume_upload_end": "2026-11-22 20:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "245",
-      "company": "Waterfly Technologies",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Growth and Strategist",
-      "description": "Apply",
-      "ctc": "1000000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-16 17:49",
-      "resume_upload_end": "2026-11-22 20:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "246",
-      "company": "Waterfly Technologies",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Graduate Engineer 2",
-      "description": "Apply",
-      "ctc": "2000000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-16 17:48",
-      "resume_upload_end": "2026-11-22 20:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "247",
+      "id": "241",
       "company": "Waterfly Technologies",
       "additional_details": "",
       "ppt": "",
@@ -23569,7 +23491,55 @@
       "contract": ""
     },
     {
-      "id": "248",
+      "id": "242",
+      "company": "Waterfly Technologies",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Graduate Engineer 1",
+      "description": "Apply",
+      "ctc": "3500000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-16 17:48",
+      "resume_upload_end": "2026-11-22 20:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "243",
+      "company": "Waterfly Technologies",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Graduate Engineer 2",
+      "description": "Apply",
+      "ctc": "2000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-16 17:48",
+      "resume_upload_end": "2026-11-22 20:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "244",
+      "company": "Waterfly Technologies",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Growth and Strategist",
+      "description": "Apply",
+      "ctc": "1000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-16 17:49",
+      "resume_upload_end": "2026-11-22 20:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "245",
       "company": "WIZERGOS SOFTWARE SOLUTIONS PRIVATE LIMITED",
       "additional_details": "",
       "ppt": "",
@@ -23585,7 +23555,7 @@
       "contract": ""
     },
     {
-      "id": "249",
+      "id": "246",
       "company": "Woxsen University",
       "additional_details": "",
       "ppt": "",
@@ -23596,12 +23566,12 @@
       "additional_details_2": "",
       "application_status": "Y",
       "resume_upload_start": "2026-12-08 10:06",
-      "resume_upload_end": "2026-12-09 10:00",
+      "resume_upload_end": "2026-12-10 12:00",
       "interview_selection": "",
       "contract": ""
     },
     {
-      "id": "250",
+      "id": "247",
       "company": "Xion Multiventures Pvt Ltd",
       "additional_details": "",
       "ppt": "",
@@ -23617,7 +23587,7 @@
       "contract": ""
     },
     {
-      "id": "251",
+      "id": "248",
       "company": "YMS Financial Private Limited",
       "additional_details": "",
       "ppt": "",
@@ -23633,7 +23603,7 @@
       "contract": ""
     },
     {
-      "id": "252",
+      "id": "249",
       "company": "Zeta Global",
       "additional_details": "",
       "ppt": "",
@@ -23649,7 +23619,7 @@
       "contract": ""
     },
     {
-      "id": "253",
+      "id": "250",
       "company": "ZL Technologies India (P) Limited",
       "additional_details": "",
       "ppt": "",
@@ -23665,23 +23635,7 @@
       "contract": ""
     },
     {
-      "id": "254",
-      "company": "ZS ASSOCIATES",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Business Technology Solutions Associate",
-      "description": "Apply",
-      "ctc": "1415600",
-      "currency": "INR",
-      "additional_details_2": "Download",
-      "application_status": "",
-      "resume_upload_start": "2026-11-24 19:32",
-      "resume_upload_end": "2026-11-25 20:00",
-      "interview_selection": "",
-      "contract": ""
-    },
-    {
-      "id": "255",
+      "id": "251",
       "company": "ZS ASSOCIATES",
       "additional_details": "",
       "ppt": "",
@@ -23697,7 +23651,55 @@
       "contract": ""
     },
     {
-      "id": "256",
+      "id": "252",
+      "company": "ZS ASSOCIATES",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Business Technology Solutions Associate",
+      "description": "Apply",
+      "ctc": "1415600",
+      "currency": "INR",
+      "additional_details_2": "Download",
+      "application_status": "",
+      "resume_upload_start": "2026-11-24 19:32",
+      "resume_upload_end": "2026-11-25 20:00",
+      "interview_selection": "",
+      "contract": ""
+    },
+    {
+      "id": "253",
+      "company": "Adrosonic IT Consultancy Services Private Limited",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Research & Innovation Engineers",
+      "description": "Apply",
+      "ctc": "100000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-28 16:45",
+      "resume_upload_end": "2026-11-30 16:00",
+      "interview_selection": "2026-12-09 00:00",
+      "contract": ""
+    },
+    {
+      "id": "254",
+      "company": "Bandhan Bank",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Data Scientist",
+      "description": "Apply",
+      "ctc": "1400000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-12-05 17:39",
+      "resume_upload_end": "2026-12-07 18:59",
+      "interview_selection": "2026-12-09 00:00",
+      "contract": ""
+    },
+    {
+      "id": "255",
       "company": "Celebal Technologies",
       "additional_details": "",
       "ppt": "",
@@ -23713,7 +23715,39 @@
       "contract": ""
     },
     {
+      "id": "256",
+      "company": "DELOITTE TOUCHE TOHMATSU INDIA LLP",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Analyst | EAD OIDS ER&I",
+      "description": "Apply",
+      "ctc": "1200000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-16 17:43",
+      "resume_upload_end": "2026-11-18 16:00",
+      "interview_selection": "2026-12-09 00:00",
+      "contract": ""
+    },
+    {
       "id": "257",
+      "company": "DELOITTE TOUCHE TOHMATSU INDIA LLP",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Consultant | EAD OIDS ER&I",
+      "description": "Apply",
+      "ctc": "1320000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-16 17:42",
+      "resume_upload_end": "2026-11-18 16:00",
+      "interview_selection": "2026-12-09 00:00",
+      "contract": ""
+    },
+    {
+      "id": "258",
       "company": "Navabrava Technologies Private Limited",
       "additional_details": "Download",
       "ppt": "",
@@ -23729,7 +23763,7 @@
       "contract": ""
     },
     {
-      "id": "258",
+      "id": "259",
       "company": "Prism (Oyo)",
       "additional_details": "",
       "ppt": "",
@@ -23745,7 +23779,7 @@
       "contract": ""
     },
     {
-      "id": "259",
+      "id": "260",
       "company": "Tredence Analytics",
       "additional_details": "",
       "ppt": "",
@@ -23761,7 +23795,7 @@
       "contract": ""
     },
     {
-      "id": "260",
+      "id": "261",
       "company": "WIZERGOS SOFTWARE SOLUTIONS PRIVATE LIMITED",
       "additional_details": "",
       "ppt": "",
@@ -23777,7 +23811,7 @@
       "contract": ""
     },
     {
-      "id": "261",
+      "id": "262",
       "company": "WIZERGOS SOFTWARE SOLUTIONS PRIVATE LIMITED",
       "additional_details": "",
       "ppt": "",
@@ -23793,7 +23827,7 @@
       "contract": ""
     },
     {
-      "id": "262",
+      "id": "263",
       "company": "Accenture India Private Limited",
       "additional_details": "",
       "ppt": "",
@@ -23809,7 +23843,7 @@
       "contract": ""
     },
     {
-      "id": "263",
+      "id": "264",
       "company": "BIRLA PIVOT, Grasim, Aditya Birla Group",
       "additional_details": "",
       "ppt": "",
@@ -23825,7 +23859,7 @@
       "contract": ""
     },
     {
-      "id": "264",
+      "id": "265",
       "company": "Gravity Facility Management",
       "additional_details": "",
       "ppt": "",
@@ -23841,7 +23875,7 @@
       "contract": ""
     },
     {
-      "id": "265",
+      "id": "266",
       "company": "Accordion India",
       "additional_details": "",
       "ppt": "",
@@ -23857,7 +23891,7 @@
       "contract": ""
     },
     {
-      "id": "266",
+      "id": "267",
       "company": "Accordion India",
       "additional_details": "",
       "ppt": "",
@@ -23869,22 +23903,6 @@
       "application_status": "Y",
       "resume_upload_start": "2026-11-12 17:08",
       "resume_upload_end": "2026-11-14 16:00",
-      "interview_selection": "2026-12-07 00:00",
-      "contract": ""
-    },
-    {
-      "id": "267",
-      "company": "Asper.ai",
-      "additional_details": "Download",
-      "ppt": "Download",
-      "designation": "AI Engineer",
-      "description": "Apply",
-      "ctc": "1500000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-12-03 07:32",
-      "resume_upload_end": "2026-12-03 20:00",
       "interview_selection": "2026-12-07 00:00",
       "contract": ""
     },
@@ -23906,6 +23924,22 @@
     },
     {
       "id": "269",
+      "company": "Asper.ai",
+      "additional_details": "Download",
+      "ppt": "Download",
+      "designation": "AI Engineer",
+      "description": "Apply",
+      "ctc": "1500000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "Y",
+      "resume_upload_start": "2026-12-03 07:32",
+      "resume_upload_end": "2026-12-03 20:00",
+      "interview_selection": "2026-12-07 00:00",
+      "contract": ""
+    },
+    {
+      "id": "270",
       "company": "AuxoAI",
       "additional_details": "",
       "ppt": "",
@@ -23921,7 +23955,7 @@
       "contract": ""
     },
     {
-      "id": "270",
+      "id": "271",
       "company": "Axis Bank",
       "additional_details": "",
       "ppt": "",
@@ -23937,7 +23971,7 @@
       "contract": ""
     },
     {
-      "id": "271",
+      "id": "272",
       "company": "Axtria India Pvt Ltd",
       "additional_details": "",
       "ppt": "",
@@ -23953,7 +23987,7 @@
       "contract": ""
     },
     {
-      "id": "272",
+      "id": "273",
       "company": "Cognizant Technology Solutions",
       "additional_details": "",
       "ppt": "",
@@ -23969,7 +24003,7 @@
       "contract": ""
     },
     {
-      "id": "273",
+      "id": "274",
       "company": "Deloitte",
       "additional_details": "",
       "ppt": "",
@@ -23985,7 +24019,7 @@
       "contract": ""
     },
     {
-      "id": "274",
+      "id": "275",
       "company": "DELOITTE TOUCHE TOHMATSU INDIA LLP",
       "additional_details": "",
       "ppt": "",
@@ -23996,22 +24030,6 @@
       "additional_details_2": "",
       "application_status": "",
       "resume_upload_start": "2026-11-16 17:44",
-      "resume_upload_end": "2026-11-18 16:00",
-      "interview_selection": "2026-12-07 00:00",
-      "contract": ""
-    },
-    {
-      "id": "275",
-      "company": "DELOITTE TOUCHE TOHMATSU INDIA LLP",
-      "additional_details": "",
-      "ppt": "",
-      "designation": "Consultant | EAD OIDS ER&I",
-      "description": "Apply",
-      "ctc": "1320000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-16 17:42",
       "resume_upload_end": "2026-11-18 16:00",
       "interview_selection": "2026-12-07 00:00",
       "contract": ""
@@ -24197,11 +24215,11 @@
       "company": "Vivriti Next Limited",
       "additional_details": "",
       "ppt": "",
-      "designation": "Data Scientist I",
+      "designation": "Software Development Engineer I",
       "description": "Apply",
       "ctc": "2009509",
       "currency": "INR",
-      "additional_details_2": "",
+      "additional_details_2": "Download",
       "application_status": "Y",
       "resume_upload_start": "2026-11-26 19:34",
       "resume_upload_end": "2026-11-28 20:00",
@@ -24213,11 +24231,11 @@
       "company": "Vivriti Next Limited",
       "additional_details": "",
       "ppt": "",
-      "designation": "Software Development Engineer I",
+      "designation": "Data Scientist I",
       "description": "Apply",
       "ctc": "2009509",
       "currency": "INR",
-      "additional_details_2": "Download",
+      "additional_details_2": "",
       "application_status": "Y",
       "resume_upload_start": "2026-11-26 19:34",
       "resume_upload_end": "2026-11-28 20:00",
@@ -24485,22 +24503,6 @@
       "company": "Jio Platforms Limited",
       "additional_details": "",
       "ppt": "",
-      "designation": "Manager",
-      "description": "Apply",
-      "ctc": "1000000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-24 19:37",
-      "resume_upload_end": "2026-11-27 23:00",
-      "interview_selection": "2026-12-05 00:00",
-      "contract": ""
-    },
-    {
-      "id": "306",
-      "company": "Jio Platforms Limited",
-      "additional_details": "",
-      "ppt": "",
       "designation": "Software Development Engineer - 2",
       "description": "Apply",
       "ctc": "1850000",
@@ -24509,6 +24511,22 @@
       "application_status": "Y",
       "resume_upload_start": "2026-11-28 16:41",
       "resume_upload_end": "2026-12-03 18:00",
+      "interview_selection": "2026-12-05 00:00",
+      "contract": ""
+    },
+    {
+      "id": "306",
+      "company": "Jio Platforms Limited",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Manager",
+      "description": "Apply",
+      "ctc": "1000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-24 19:37",
+      "resume_upload_end": "2026-11-27 23:00",
       "interview_selection": "2026-12-05 00:00",
       "contract": ""
     },
@@ -24933,22 +24951,6 @@
       "company": "Piramal Finance",
       "additional_details": "",
       "ppt": "",
-      "designation": "SDE 1 (Technology)",
-      "description": "Apply",
-      "ctc": "2650000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-21 19:33",
-      "resume_upload_end": "2026-11-24 10:00",
-      "interview_selection": "2026-12-04 00:00",
-      "contract": ""
-    },
-    {
-      "id": "334",
-      "company": "Piramal Finance",
-      "additional_details": "",
-      "ppt": "",
       "designation": "Credit Risk & AI Analytics Data Scientist (BIU)",
       "description": "Apply",
       "ctc": "2650000",
@@ -24961,23 +24963,23 @@
       "contract": ""
     },
     {
-      "id": "335",
-      "company": "Porter",
+      "id": "334",
+      "company": "Piramal Finance",
       "additional_details": "",
       "ppt": "",
-      "designation": "Associate Product Manager (APM)",
+      "designation": "SDE 1 (Technology)",
       "description": "Apply",
-      "ctc": "2700308",
+      "ctc": "2650000",
       "currency": "INR",
       "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-10-31 20:19",
-      "resume_upload_end": "2026-11-02 16:21",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-21 19:33",
+      "resume_upload_end": "2026-11-24 10:00",
       "interview_selection": "2026-12-04 00:00",
       "contract": ""
     },
     {
-      "id": "336",
+      "id": "335",
       "company": "Porter",
       "additional_details": "",
       "ppt": "",
@@ -24989,6 +24991,22 @@
       "application_status": "",
       "resume_upload_start": "2026-10-31 20:18",
       "resume_upload_end": "2026-11-02 16:00",
+      "interview_selection": "2026-12-04 00:00",
+      "contract": ""
+    },
+    {
+      "id": "336",
+      "company": "Porter",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Associate Product Manager (APM)",
+      "description": "Apply",
+      "ctc": "2700308",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-10-31 20:19",
+      "resume_upload_end": "2026-11-02 16:21",
       "interview_selection": "2026-12-04 00:00",
       "contract": ""
     },
@@ -25317,13 +25335,13 @@
       "company": "Moneyview Ltd",
       "additional_details": "",
       "ppt": "",
-      "designation": "Business Analyst",
+      "designation": "Data Scientist",
       "description": "Apply",
       "ctc": "3400000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
-      "resume_upload_start": "2026-11-09 20:19",
+      "resume_upload_start": "2026-11-09 20:17",
       "resume_upload_end": "2026-11-12 18:00",
       "interview_selection": "2026-12-02 00:00",
       "contract": ""
@@ -25333,13 +25351,13 @@
       "company": "Moneyview Ltd",
       "additional_details": "",
       "ppt": "",
-      "designation": "Data Scientist",
+      "designation": "Business Analyst",
       "description": "Apply",
       "ctc": "3400000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
-      "resume_upload_start": "2026-11-09 20:17",
+      "resume_upload_start": "2026-11-09 20:19",
       "resume_upload_end": "2026-11-12 18:00",
       "interview_selection": "2026-12-02 00:00",
       "contract": ""
@@ -25477,22 +25495,6 @@
       "company": "American Express",
       "additional_details": "",
       "ppt": "",
-      "designation": "Management Trainee - AI Research",
-      "description": "Apply",
-      "ctc": "3360200",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-10-26 18:10",
-      "resume_upload_end": "2026-10-28 16:00",
-      "interview_selection": "2026-12-01 00:00",
-      "contract": ""
-    },
-    {
-      "id": "368",
-      "company": "American Express",
-      "additional_details": "",
-      "ppt": "",
       "designation": "Management Trainee - Data Science & Analytics",
       "description": "Apply",
       "ctc": "2713880",
@@ -25505,23 +25507,23 @@
       "contract": ""
     },
     {
-      "id": "369",
-      "company": "BLUESTONE",
+      "id": "368",
+      "company": "American Express",
       "additional_details": "",
       "ppt": "",
-      "designation": "Content Generalist",
+      "designation": "Management Trainee - AI Research",
       "description": "Apply",
-      "ctc": "2000000",
+      "ctc": "3360200",
       "currency": "INR",
-      "additional_details_2": "Download",
+      "additional_details_2": "",
       "application_status": "",
-      "resume_upload_start": "2026-11-22 10:47",
-      "resume_upload_end": "2026-11-24 10:00",
+      "resume_upload_start": "2026-10-26 18:10",
+      "resume_upload_end": "2026-10-28 16:00",
       "interview_selection": "2026-12-01 00:00",
       "contract": ""
     },
     {
-      "id": "370",
+      "id": "369",
       "company": "BLUESTONE",
       "additional_details": "",
       "ppt": "",
@@ -25537,7 +25539,7 @@
       "contract": ""
     },
     {
-      "id": "371",
+      "id": "370",
       "company": "BLUESTONE",
       "additional_details": "",
       "ppt": "",
@@ -25553,11 +25555,27 @@
       "contract": ""
     },
     {
-      "id": "372",
+      "id": "371",
       "company": "BLUESTONE",
       "additional_details": "",
       "ppt": "",
       "designation": "Management Trainee (Marketing)",
+      "description": "Apply",
+      "ctc": "2000000",
+      "currency": "INR",
+      "additional_details_2": "Download",
+      "application_status": "",
+      "resume_upload_start": "2026-11-22 10:47",
+      "resume_upload_end": "2026-11-24 10:00",
+      "interview_selection": "2026-12-01 00:00",
+      "contract": ""
+    },
+    {
+      "id": "372",
+      "company": "BLUESTONE",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Content Generalist",
       "description": "Apply",
       "ctc": "2000000",
       "currency": "INR",
@@ -25589,12 +25607,12 @@
       "company": "Capital One Services India Pvt. Ltd.",
       "additional_details": "",
       "ppt": "",
-      "designation": "Associate - BusinessAnalyst",
+      "designation": "Associate (Software Engineer)",
       "description": "Apply",
       "ctc": "3850000",
       "currency": "INR",
       "additional_details_2": "",
-      "application_status": "",
+      "application_status": "Y",
       "resume_upload_start": "2026-10-29 17:00",
       "resume_upload_end": "2026-10-31 23:59",
       "interview_selection": "2026-12-01 00:00",
@@ -25605,12 +25623,12 @@
       "company": "Capital One Services India Pvt. Ltd.",
       "additional_details": "",
       "ppt": "",
-      "designation": "Associate (Software Engineer)",
+      "designation": "Associate - BusinessAnalyst",
       "description": "Apply",
       "ctc": "3850000",
       "currency": "INR",
       "additional_details_2": "",
-      "application_status": "Y",
+      "application_status": "",
       "resume_upload_start": "2026-10-29 17:00",
       "resume_upload_end": "2026-10-31 23:59",
       "interview_selection": "2026-12-01 00:00",
@@ -25653,13 +25671,13 @@
       "company": "Eternal",
       "additional_details": "",
       "ppt": "",
-      "designation": "Product Analyst",
+      "designation": "Machine Learning Scientist",
       "description": "Apply",
-      "ctc": "4700000",
+      "ctc": "5900000",
       "currency": "INR",
       "additional_details_2": "Download",
-      "application_status": "",
-      "resume_upload_start": "2026-11-12 10:11",
+      "application_status": "Y",
+      "resume_upload_start": "2026-11-12 10:10",
       "resume_upload_end": "2026-11-14 16:00",
       "interview_selection": "2026-12-01 00:00",
       "contract": ""
@@ -25669,13 +25687,13 @@
       "company": "Eternal",
       "additional_details": "",
       "ppt": "",
-      "designation": "Machine Learning Scientist",
+      "designation": "Product Analyst",
       "description": "Apply",
-      "ctc": "5900000",
+      "ctc": "4700000",
       "currency": "INR",
       "additional_details_2": "Download",
-      "application_status": "Y",
-      "resume_upload_start": "2026-11-12 10:10",
+      "application_status": "",
+      "resume_upload_start": "2026-11-12 10:11",
       "resume_upload_end": "2026-11-14 16:00",
       "interview_selection": "2026-12-01 00:00",
       "contract": ""
@@ -25797,13 +25815,13 @@
       "company": "Intel",
       "additional_details": "",
       "ppt": "",
-      "designation": "Software Engineer",
+      "designation": "Yield Development Engineer",
       "description": "Apply",
       "ctc": "3000000",
       "currency": "INR",
       "additional_details_2": "Download",
       "application_status": "Y",
-      "resume_upload_start": "2026-11-15 17:46",
+      "resume_upload_start": "2026-11-15 17:47",
       "resume_upload_end": "2026-11-19 16:00",
       "interview_selection": "2026-12-01 00:00",
       "contract": ""
@@ -25813,13 +25831,13 @@
       "company": "Intel",
       "additional_details": "",
       "ppt": "",
-      "designation": "Yield Development Engineer",
+      "designation": "Software Engineer",
       "description": "Apply",
       "ctc": "3000000",
       "currency": "INR",
       "additional_details_2": "Download",
       "application_status": "Y",
-      "resume_upload_start": "2026-11-15 17:47",
+      "resume_upload_start": "2026-11-15 17:46",
       "resume_upload_end": "2026-11-19 16:00",
       "interview_selection": "2026-12-01 00:00",
       "contract": ""
@@ -25989,14 +26007,14 @@
       "company": "Navi Limited",
       "additional_details": "",
       "ppt": "",
-      "designation": "AI strategy Operations",
+      "designation": "Associate Product Manager I",
       "description": "Apply",
       "ctc": "3820000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
-      "resume_upload_start": "2026-11-03 00:36",
-      "resume_upload_end": "2026-11-04 09:00",
+      "resume_upload_start": "2026-10-29 11:00",
+      "resume_upload_end": "2026-11-01 16:00",
       "interview_selection": "2026-12-01 00:00",
       "contract": ""
     },
@@ -26021,14 +26039,14 @@
       "company": "Navi Limited",
       "additional_details": "",
       "ppt": "",
-      "designation": "Associate Product Manager I",
+      "designation": "AI strategy Operations",
       "description": "Apply",
       "ctc": "3820000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
-      "resume_upload_start": "2026-10-29 11:00",
-      "resume_upload_end": "2026-11-01 16:00",
+      "resume_upload_start": "2026-11-03 00:36",
+      "resume_upload_end": "2026-11-04 09:00",
       "interview_selection": "2026-12-01 00:00",
       "contract": ""
     },
@@ -26085,22 +26103,6 @@
       "company": "OLA",
       "additional_details": "",
       "ppt": "",
-      "designation": "Founder's Program - General Management",
-      "description": "Apply",
-      "ctc": "10000000",
-      "currency": "INR",
-      "additional_details_2": "",
-      "application_status": "",
-      "resume_upload_start": "2026-11-13 15:33",
-      "resume_upload_end": "2026-11-17 10:00",
-      "interview_selection": "2026-12-01 00:00",
-      "contract": ""
-    },
-    {
-      "id": "406",
-      "company": "OLA",
-      "additional_details": "",
-      "ppt": "",
       "designation": "Founder's Program  Technology",
       "description": "Apply",
       "ctc": "10000000",
@@ -26113,7 +26115,7 @@
       "contract": ""
     },
     {
-      "id": "407",
+      "id": "406",
       "company": "OLA",
       "additional_details": "",
       "ppt": "",
@@ -26124,6 +26126,22 @@
       "additional_details_2": "",
       "application_status": "Y",
       "resume_upload_start": "2026-11-13 15:36",
+      "resume_upload_end": "2026-11-17 10:00",
+      "interview_selection": "2026-12-01 00:00",
+      "contract": ""
+    },
+    {
+      "id": "407",
+      "company": "OLA",
+      "additional_details": "",
+      "ppt": "",
+      "designation": "Founder's Program - General Management",
+      "description": "Apply",
+      "ctc": "10000000",
+      "currency": "INR",
+      "additional_details_2": "",
+      "application_status": "",
+      "resume_upload_start": "2026-11-13 15:33",
       "resume_upload_end": "2026-11-17 10:00",
       "interview_selection": "2026-12-01 00:00",
       "contract": ""
@@ -26229,13 +26247,13 @@
       "company": "QI-CAP INVESTMENTS PRIVATE LIMITED",
       "additional_details": "",
       "ppt": "",
-      "designation": "Quantitative Researcher",
+      "designation": "Hardware Engineer",
       "description": "Apply",
-      "ctc": "14600000",
+      "ctc": "10100000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
-      "resume_upload_start": "2026-10-08 17:55",
+      "resume_upload_start": "2026-10-08 17:54",
       "resume_upload_end": "2026-10-12 00:00",
       "interview_selection": "2026-12-01 00:00",
       "contract": ""
@@ -26261,13 +26279,13 @@
       "company": "QI-CAP INVESTMENTS PRIVATE LIMITED",
       "additional_details": "",
       "ppt": "",
-      "designation": "Hardware Engineer",
+      "designation": "Quantitative Researcher",
       "description": "Apply",
-      "ctc": "10100000",
+      "ctc": "14600000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
-      "resume_upload_start": "2026-10-08 17:54",
+      "resume_upload_start": "2026-10-08 17:55",
       "resume_upload_end": "2026-10-12 00:00",
       "interview_selection": "2026-12-01 00:00",
       "contract": ""
@@ -26293,9 +26311,9 @@
       "company": "Qualcomm",
       "additional_details": "",
       "ppt": "",
-      "designation": "Engineer | Job Area: Modem FW | Location: Hyderabad",
+      "designation": "Engineer | Job Area: Hardware | Location : Bangalore / Hyderabad /Chennai / Noida",
       "description": "Apply",
-      "ctc": "5575000",
+      "ctc": "4343000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
@@ -26325,9 +26343,9 @@
       "company": "Qualcomm",
       "additional_details": "",
       "ppt": "",
-      "designation": "Engineer | Job Area: Hardware | Location : Bangalore / Hyderabad /Chennai / Noida",
+      "designation": "Engineer | Job Area: Modem FW | Location: Hyderabad",
       "description": "Apply",
-      "ctc": "4343000",
+      "ctc": "5575000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
@@ -26421,9 +26439,9 @@
       "company": "slice",
       "additional_details": "",
       "ppt": "",
-      "designation": "Analyst",
+      "designation": "Associate Product Manager",
       "description": "Apply",
-      "ctc": "2500000",
+      "ctc": "2800000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
@@ -26437,9 +26455,9 @@
       "company": "slice",
       "additional_details": "",
       "ppt": "",
-      "designation": "Associate Product Manager",
+      "designation": "Analyst",
       "description": "Apply",
-      "ctc": "2800000",
+      "ctc": "2500000",
       "currency": "INR",
       "additional_details_2": "",
       "application_status": "",
