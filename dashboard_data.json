@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "09 Dec 2026, 08:02:16 PM",
-  "next_check": "09 Dec 2026, 08:32:16 PM",
-  "notice_count": 2188,
+  "last_check": "09 Dec 2026, 08:32:48 PM",
+  "next_check": "09 Dec 2026, 09:02:48 PM",
+  "notice_count": 2190,
   "placement_count": 436,
   "notices": [
+    {
+      "id": "2429",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "LARSEN AND TOUBRO LTD (L&T)",
+      "notice": "PFA the test shortlist for the Assessment of LARSEN AND TOUBRO LTD(L&T), scheduled from 10:00 PM onwards on 9th December 2026.The test links have been shared with the shortlisted students on their registered email IDs.Venue: Respective LocationPOC: Vaishnavi (+91 62022 58082)CDC, IIT Kharagpur",
+      "notice_by": "23NA3AI44",
+      "notice_time": "09-12-2026 20:15"
+    },
+    {
+      "id": "2428",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Trademo",
+      "notice": "PFA the test room allocation for the Assessment of Trademo, scheduled from 8:45 PM onwards on 9th December, 2026.Venue: Nalanda Classroom ComplexStudents are required to carry their original Institute ID card/Medical Book, failing which students will not be permitted to sit for test.Please carry your laptops, pens, and papers.Students are requested to report 15 minutes prior to the reporting time.POC: Pavan (+91 79080 62067), Roshan (+91 94276 16104)CDC, IIT Kharagpur",
+      "notice_by": "23EC39030",
+      "notice_time": "09-12-2026 20:08"
+    },
     {
       "id": "2427",
       "type": "PLACEMENT",
