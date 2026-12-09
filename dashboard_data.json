@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "10 Dec 2026, 01:32:28 AM",
-  "next_check": "10 Dec 2026, 02:02:28 AM",
-  "notice_count": 2192,
+  "last_check": "10 Dec 2026, 02:02:15 AM",
+  "next_check": "10 Dec 2026, 02:32:15 AM",
+  "notice_count": 2193,
   "placement_count": 439,
   "notices": [
+    {
+      "id": "2432",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "TATA STEEL LIMITED",
+      "notice": "PFB the test shortlist for TATA STEEL LIMITED:25EE61R0825EE61R1225EE61R1425EE61R1725EE61R2025EE61R2225EE62R1125EE63R1525EE63R1825EE64R17The SHL Assessment link has been shared with the shortlisted students via email. The test window will remain open until 09:00 AM today, 10th December 2026. All shortlisted students are advised to complete the assessment within the stipulated time.Important Note: A RippleHire link has also been shared via email. Filling out the RippleHire form is mandatory for all shortlisted students to be considered for the further selection process.CDC, IIT Kharagpur",
+      "notice_by": "23EC39030",
+      "notice_time": "10-12-2026 01:59"
+    },
     {
       "id": "2431",
       "type": "PLACEMENT",
