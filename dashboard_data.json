@@ -1,10 +1,46 @@
 {
-  "erp_status": "Error",
-  "last_check": "09 Dec 2026, 06:32:33 PM",
-  "next_check": null,
-  "notice_count": 2184,
+  "erp_status": "Connected",
+  "last_check": "09 Dec 2026, 07:32:36 PM",
+  "next_check": "09 Dec 2026, 08:02:36 PM",
+  "notice_count": 2188,
   "placement_count": 436,
   "notices": [
+    {
+      "id": "2427",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "HIRECT LTD",
+      "notice": "The CV Submission of HIRECT LTD is open till 11:59 AM, 10th December, 2026.All the applicants are also required to kindly fill the Form as linked below. Link: https://forms.gle/Zg38DhGHT8fzySUW9Deadline: 10th December 2026, 11:59 AMKindly ensure you have filled the form before the deadline.CDC, IIT Kharagpur",
+      "notice_by": "23MI3EP25",
+      "notice_time": "09-12-2026 19:29"
+    },
+    {
+      "id": "2426",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "ASTRAYAN PVT LTD",
+      "notice": "The CV Submission for ASTRAYAN PVT LTD is open till 11:59 AM, 10th December, 2026.Interested and eligible students are advised to apply within the given deadline.CDC, IIT Kharagpur",
+      "notice_by": "23MI3EP25",
+      "notice_time": "09-12-2026 19:27"
+    },
+    {
+      "id": "2425",
+      "type": "PLACEMENT",
+      "subject": "Additional requirement",
+      "company": "Michelin",
+      "notice": "All the eligible students who have applied for Michelin for the role of Pricing Data Analyst are required to kindly fill the Additional Details Form given below. Link: https://forms.gle/qg3cWo33RX9ux2ndADeadline: 10th December 2026, 10:00 AMInterested and eligible students are required to fill the form within the given deadline.CDC, IIT Kharagpur",
+      "notice_by": "23EC39030",
+      "notice_time": "09-12-2026 18:45"
+    },
+    {
+      "id": "2424",
+      "type": "PLACEMENT",
+      "subject": "Date extension",
+      "company": "KANINI Software Solutions",
+      "notice": "The CV submission of KANINI Software has been extended till 11:59 AM, 10th December, 2026.Interested and eligible students are advised to apply within the given deadline. No further extensions will be given.CDC, IIT Kharagpur",
+      "notice_by": "17009",
+      "notice_time": "09-12-2026 18:41"
+    },
     {
       "id": "2423",
       "type": "PLACEMENT",
@@ -21899,7 +21935,7 @@
       "additional_details_2": "Download",
       "application_status": "",
       "resume_upload_start": "2026-12-04 08:00",
-      "resume_upload_end": "2026-12-06 23:59",
+      "resume_upload_end": "2026-12-10 11:59",
       "interview_selection": "",
       "contract": ""
     },
@@ -26640,5 +26676,5 @@
       "contract": ""
     }
   ],
-  "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "last_error": null
 }
