@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "09 Dec 2026, 08:32:26 AM",
-  "next_check": "09 Dec 2026, 09:02:26 AM",
-  "notice_count": 2160,
+  "last_check": "09 Dec 2026, 09:02:18 AM",
+  "next_check": "09 Dec 2026, 09:32:18 AM",
+  "notice_count": 2161,
   "placement_count": 431,
   "notices": [
+    {
+      "id": "2398",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Intraday",
+      "notice": "All the eligible students for placements are hereby advised to take note of the updated intraday in the attached document.CDC, IIT Kharagpur",
+      "notice_by": "23BT30016",
+      "notice_time": "09-12-2026 08:47"
+    },
     {
       "id": "2397",
       "type": "PLACEMENT",
