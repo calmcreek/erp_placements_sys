@@ -1,10 +1,28 @@
 {
   "erp_status": "Connected",
-  "last_check": "11 Dec 2026, 02:02:14 AM",
-  "next_check": "11 Dec 2026, 02:32:14 AM",
-  "notice_count": 2211,
+  "last_check": "11 Dec 2026, 02:32:34 AM",
+  "next_check": "11 Dec 2026, 03:02:34 AM",
+  "notice_count": 2213,
   "placement_count": 442,
   "notices": [
+    {
+      "id": "2452",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Multiple Companies",
+      "notice": "PFA the shortlist for various companiesGET MarineTATA ADVANCED SYSTEMS LTD.MPHASISCDC, IIT KHARAGPUR",
+      "notice_by": "23EC39030",
+      "notice_time": "11-12-2026 02:13"
+    },
+    {
+      "id": "2451",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "INTRADAY",
+      "notice": "All the eligible students for placements are advised to take note of the following Intraday in the attached document.       CDC, IIT Kharagpur",
+      "notice_by": "23EC39030",
+      "notice_time": "11-12-2026 02:11"
+    },
     {
       "id": "2450",
       "type": "PLACEMENT",
