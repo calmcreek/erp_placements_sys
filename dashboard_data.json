@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "11 Dec 2026, 10:32:45 PM",
-  "next_check": "11 Dec 2026, 11:02:45 PM",
-  "notice_count": 2236,
+  "last_check": "11 Dec 2026, 11:02:16 PM",
+  "next_check": "11 Dec 2026, 11:32:16 PM",
+  "notice_count": 2237,
   "placement_count": 448,
   "notices": [
+    {
+      "id": "2477",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Virtusa Corporation",
+      "notice": "PFA the test shortlist for the online test of Virtusa Corporation. The test is scheduled for tomorrow, 12th December, 2026 from 12 AM onwards.All shortlisted students have received the test links on their CDC registered email id. Students must complete both the tests within the given 24 hr window to be eligible for further process. Deadline: 11:59 PM, 12th December, 2026.Venue: Respective locationPOC: Rakesh (+91 74840 73950)CDC, IIT Kharagpur",
+      "notice_by": "23CE36015",
+      "notice_time": "11-12-2026 22:51"
+    },
     {
       "id": "2476",
       "type": "PLACEMENT",
