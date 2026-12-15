@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "15 Dec 2026, 11:32:30 AM",
-  "next_check": "15 Dec 2026, 12:02:30 PM",
-  "notice_count": 2269,
+  "last_check": "15 Dec 2026, 12:02:14 PM",
+  "next_check": "15 Dec 2026, 12:32:14 PM",
+  "notice_count": 2270,
   "placement_count": 454,
   "notices": [
+    {
+      "id": "2515",
+      "type": "INTERNSHIP",
+      "subject": "CV Submission",
+      "company": "Vodafone India Ltd.",
+      "notice": "The CV submission of VODAFONE IDEA has been opened till 11:59 AM, 16th December 2026.Interested and eligible students are advised to apply within the given deadline. No further extensions will be given.CDC, IIT Kharagpur",
+      "notice_by": "17164",
+      "notice_time": "15-12-2026 11:36"
+    },
     {
       "id": "2514",
       "type": "PLACEMENT",
