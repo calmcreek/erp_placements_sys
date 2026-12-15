@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "15 Dec 2026, 10:32:23 AM",
-  "next_check": "15 Dec 2026, 11:02:23 AM",
-  "notice_count": 2268,
+  "last_check": "15 Dec 2026, 11:02:19 AM",
+  "next_check": "15 Dec 2026, 11:32:19 AM",
+  "notice_count": 2269,
   "placement_count": 454,
   "notices": [
+    {
+      "id": "2514",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "NAV India",
+      "notice": "PFB the extended interview shortlist for NAV India -21EC3905622EC3900222IM3003422MF3IM1022MF3IM3122MI33015-CDC, IIT Kharagpur",
+      "notice_by": "17164",
+      "notice_time": "15-12-2026 10:51"
+    },
     {
       "id": "2513",
       "type": "PLACEMENT",
