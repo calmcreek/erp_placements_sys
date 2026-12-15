@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "16 Dec 2026, 12:32:31 AM",
-  "next_check": "16 Dec 2026, 01:02:31 AM",
-  "notice_count": 2273,
+  "last_check": "16 Dec 2026, 01:02:13 AM",
+  "next_check": "16 Dec 2026, 01:32:13 AM",
+  "notice_count": 2274,
   "placement_count": 454,
   "notices": [
+    {
+      "id": "2519",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "MULTIPLE COMPANIES",
+      "notice": "PFA the shortlist for multiple companies as follows:Note: Students who are out of the process are strictly instructed not to appear for any other interview processes, even if their roll number is listed in the sheet.1. GUARDINGER ADVANCED TECHNOLOGIES PRIVATE LIMITED2. VIRTUSA CORPORATION3. ORMAECDC, IIT Kharagpur",
+      "notice_by": "23ME3FP14",
+      "notice_time": "16-12-2026 00:50"
+    },
     {
       "id": "2518",
       "type": "PLACEMENT",
