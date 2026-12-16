@@ -1,10 +1,46 @@
 {
   "erp_status": "Connected",
-  "last_check": "16 Dec 2026, 12:02:13 PM",
-  "next_check": "16 Dec 2026, 12:32:13 PM",
-  "notice_count": 2275,
+  "last_check": "16 Dec 2026, 12:32:33 PM",
+  "next_check": "16 Dec 2026, 01:02:33 PM",
+  "notice_count": 2279,
   "placement_count": 454,
   "notices": [
+    {
+      "id": "2524",
+      "type": "INTERNSHIP",
+      "subject": "Date extension",
+      "company": "Vodafone Idea",
+      "notice": "The CV submission of VODAFONE IDEA has been extended till 19:59 PM, 16th December 2026.Interested and eligible students are advised to apply within the given deadline. No further extensions will be given.CDC, IIT Kharagpur",
+      "notice_by": "23039",
+      "notice_time": "16-12-2026 12:29"
+    },
+    {
+      "id": "2523",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "SMFG INDIA",
+      "notice": "PFB the interview shortlist of SMFG INDIA for the Management Trainee - Analytics role.22AG3200222AG3600122AG3602422EX2301422GG2300522IM3003422MA2500922MF3IM3022MF3IM3122MI3101522MT3003323MI1000223MI1001423MT10038CDC, IIT Kharagpur.",
+      "notice_by": "23EC39030",
+      "notice_time": "16-12-2026 12:28"
+    },
+    {
+      "id": "2522",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "AYAAN AUTONOMOUS",
+      "notice": "PFB the interview shortlist of AYAAN AUTONOMOUS for the Software role22CS3000925AT63R0625CS60R11CDC, IIT Kharagpur.",
+      "notice_by": "23EC39030",
+      "notice_time": "16-12-2026 12:25"
+    },
+    {
+      "id": "2521",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "AYAAN AUTONOMOUS",
+      "notice": "PFB the interview shortlist of AYAAN AUTONOMOUS23EE1001325EE61R0825EE61R1425EE61R1725EE61R2025EE62R1125EE63R0125EE63R0225EE63R0525EE63R1625EE65R22CDC, IIT Kharagpur.",
+      "notice_by": "23EC39030",
+      "notice_time": "16-12-2026 12:12"
+    },
     {
       "id": "2520",
       "type": "PLACEMENT",
