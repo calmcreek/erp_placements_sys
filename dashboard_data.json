@@ -1,7 +1,7 @@
 {
-  "erp_status": "Connected",
+  "erp_status": "Error",
   "last_check": "18 Dec 2026, 04:02:19 AM",
-  "next_check": "18 Dec 2026, 04:32:19 AM",
+  "next_check": null,
   "notice_count": 2285,
   "placement_count": 454,
   "notices": [
@@ -27837,5 +27837,5 @@
       "contract": ""
     }
   ],
-  "last_error": null
+  "last_error": "command: SELECT => socket error: EOF"
 }
