@@ -1,10 +1,19 @@
 {
-  "erp_status": "Error",
-  "last_check": "17 Dec 2026, 09:33:05 PM",
-  "next_check": null,
-  "notice_count": 2284,
+  "erp_status": "Connected",
+  "last_check": "17 Dec 2026, 10:50:57 PM",
+  "next_check": "17 Dec 2026, 11:20:57 PM",
+  "notice_count": 2285,
   "placement_count": 454,
   "notices": [
+    {
+      "id": "2532",
+      "type": "INTERNSHIP",
+      "subject": "Urgent",
+      "company": "Analog Devices",
+      "notice": "All the applicants of Analog Devices for any role are requested to fill the form given below for additional details by 11:59 PM, 18th December 2026.Form Link : https://forms.gle/ayXeDCLag4WA5Bp17Note: It is mandatory for all the applicants to fill the form within the given deadline.All the eligible students are advised to fill the form within the given deadline. No further extensions will be given.CDC, IIT Kharagpur",
+      "notice_by": "23AG36009",
+      "notice_time": "17-12-2026 22:40"
+    },
     {
       "id": "2531",
       "type": "INTERNSHIP",
@@ -27828,5 +27837,5 @@
       "contract": ""
     }
   ],
-  "last_error": "command: SELECT => socket error: EOF"
+  "last_error": null
 }
