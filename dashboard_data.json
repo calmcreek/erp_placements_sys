@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "18 Dec 2026, 10:32:46 AM",
-  "next_check": "18 Dec 2026, 11:02:46 AM",
-  "notice_count": 2285,
+  "last_check": "18 Dec 2026, 11:02:11 AM",
+  "next_check": "18 Dec 2026, 11:32:11 AM",
+  "notice_count": 2286,
   "placement_count": 454,
   "notices": [
+    {
+      "id": "2533",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "EATON TECHNOLOGIES PRIVATE LIMITED",
+      "notice": "PFB the interview shortlist of Eaton for the Reliability role.25RE61R0325RE61R06CDC, IIT Kharagpur.",
+      "notice_by": "23GG23001",
+      "notice_time": "18-12-2026 11:00"
+    },
     {
       "id": "2532",
       "type": "INTERNSHIP",
