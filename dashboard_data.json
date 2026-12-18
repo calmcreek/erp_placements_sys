@@ -1,10 +1,19 @@
 {
-  "erp_status": "Error",
-  "last_check": "18 Dec 2026, 08:32:33 PM",
-  "next_check": null,
-  "notice_count": 2287,
+  "erp_status": "Connected",
+  "last_check": "18 Dec 2026, 09:32:51 PM",
+  "next_check": "18 Dec 2026, 10:02:51 PM",
+  "notice_count": 2288,
   "placement_count": 454,
   "notices": [
+    {
+      "id": "2535",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "OCS DESIGNS PVT. LTD.",
+      "notice": "PFB the interview shortlist of OCS DESIGNS PVT. LTD.23NA1004025CE65R14CDC, IIT Kharagpur.",
+      "notice_by": "23EC39030",
+      "notice_time": "18-12-2026 21:30"
+    },
     {
       "id": "2534",
       "type": "INTERNSHIP",
@@ -27855,5 +27864,5 @@
       "contract": ""
     }
   ],
-  "last_error": "HTTPSConnectionPool(host='erp.iitkgp.ac.in', port=443): Max retries exceeded with url: /IIT_ERP3/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='erp.iitkgp.ac.in', port=443) at 0x7f518292dcd0>, 'Connection to erp.iitkgp.ac.in timed out. (connect timeout=30)'))"
+  "last_error": null
 }
