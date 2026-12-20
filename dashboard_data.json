@@ -1,10 +1,19 @@
 {
-  "erp_status": "Error",
-  "last_check": "20 Dec 2026, 11:02:13 AM",
-  "next_check": null,
-  "notice_count": 2289,
+  "erp_status": "Connected",
+  "last_check": "20 Dec 2026, 07:02:22 PM",
+  "next_check": "20 Dec 2026, 07:32:22 PM",
+  "notice_count": 2290,
   "placement_count": 456,
   "notices": [
+    {
+      "id": "2537",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "Larsen and Toubro Limited",
+      "notice": "PFA the test shortlist for the assessment of Larsen and Toubro Ltd(L&T) for PGET role.All the shortlisted students are hereby informed that the online test for Larsen and Toubro Ltd(L&T)has been scheduled from 6:00 PM onwards on 20th December, 2026.The test link has been sent to the shortlisted students. Students are advised to complete the test within the given window.Venue: Respective LocationPOC: Shrish (+91 87970 65549)CDC, IIT Kharagpur",
+      "notice_by": "23CE36015",
+      "notice_time": "20-12-2026 17:06"
+    },
     {
       "id": "2536",
       "type": "PLACEMENT",
@@ -27905,5 +27914,5 @@
       "contract": ""
     }
   ],
-  "last_error": "HTTPSConnectionPool(host='erp.iitkgp.ac.in', port=443): Read timed out. (read timeout=30)"
+  "last_error": null
 }
