@@ -1,7 +1,7 @@
 {
-  "erp_status": "Connected",
+  "erp_status": "Error",
   "last_check": "21 Dec 2026, 04:32:36 AM",
-  "next_check": "21 Dec 2026, 05:02:36 AM",
+  "next_check": null,
   "notice_count": 2290,
   "placement_count": 456,
   "notices": [
@@ -27914,5 +27914,5 @@
       "contract": ""
     }
   ],
-  "last_error": null
+  "last_error": "HTTPSConnectionPool(host='erp.iitkgp.ac.in', port=443): Read timed out. (read timeout=30)"
 }
