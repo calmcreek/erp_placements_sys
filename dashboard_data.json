@@ -1,7 +1,7 @@
 {
-  "erp_status": "Error",
-  "last_check": "22 Dec 2026, 01:32:43 AM",
-  "next_check": null,
+  "erp_status": "Connected",
+  "last_check": "22 Dec 2026, 01:59:31 AM",
+  "next_check": "22 Dec 2026, 02:29:31 AM",
   "notice_count": 2298,
   "placement_count": 460,
   "notices": [
@@ -28050,5 +28050,5 @@
       "contract": ""
     }
   ],
-  "last_error": "HTTPSConnectionPool(host='erp.iitkgp.ac.in', port=443): Max retries exceeded with url: /IIT_ERP3/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='erp.iitkgp.ac.in', port=443) at 0x7fd20f78d940>, 'Connection to erp.iitkgp.ac.in timed out. (connect timeout=30)'))"
+  "last_error": null
 }
