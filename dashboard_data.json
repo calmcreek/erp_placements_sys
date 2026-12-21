@@ -1,10 +1,19 @@
 {
-  "erp_status": "Error",
-  "last_check": "21 Dec 2026, 04:02:22 PM",
-  "next_check": null,
-  "notice_count": 2295,
+  "erp_status": "Connected",
+  "last_check": "21 Dec 2026, 05:02:27 PM",
+  "next_check": "21 Dec 2026, 05:32:27 PM",
+  "notice_count": 2296,
   "placement_count": 459,
   "notices": [
+    {
+      "id": "2543",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Silicon Labs",
+      "notice": "PFB the interview shortlist of Silicon Labs25EC62R2225EC63R0625EC63R1025EC63R1825EC63R2025EC63R2325EC63R2425EC64R0425EE64R1225EE64R1625EE64R20CDC, IIT Kharagpur.",
+      "notice_by": "23EC39030",
+      "notice_time": "21-12-2026 16:26"
+    },
     {
       "id": "2542",
       "type": "PLACEMENT",
@@ -28007,5 +28016,5 @@
       "contract": ""
     }
   ],
-  "last_error": "HTTPSConnectionPool(host='erp.iitkgp.ac.in', port=443): Max retries exceeded with url: /IIT_ERP3/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='erp.iitkgp.ac.in', port=443) at 0x7efceb396900>, 'Connection to erp.iitkgp.ac.in timed out. (connect timeout=30)'))"
+  "last_error": null
 }
