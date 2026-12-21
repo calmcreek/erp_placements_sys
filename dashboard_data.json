@@ -1,10 +1,28 @@
 {
-  "erp_status": "Error",
-  "last_check": "21 Dec 2026, 10:02:17 AM",
-  "next_check": null,
-  "notice_count": 2290,
+  "erp_status": "Connected",
+  "last_check": "21 Dec 2026, 11:32:44 AM",
+  "next_check": "21 Dec 2026, 12:02:44 PM",
+  "notice_count": 2292,
   "placement_count": 456,
   "notices": [
+    {
+      "id": "2539",
+      "type": "PLACEMENT",
+      "subject": "Shortlist",
+      "company": "Mobilewalla",
+      "notice": "PFB the interview shortlist of Mobilewalla22CH3FP4322CS3000922EC3900922EC3902422EC3904422EE3801122EE3802222ME3104623CE1003323CH1000823CH1009623CS1002423CS1002923EC1005023EC1005423EE1002423IE1000623IE10029CDC, IIT Kharagpur.",
+      "notice_by": "23EC39030",
+      "notice_time": "21-12-2026 10:35"
+    },
+    {
+      "id": "2538",
+      "type": "PLACEMENT",
+      "subject": "CV Submission",
+      "company": "NowPurchase",
+      "notice": "The CV Submission for NowPurchase for all the roles is opened till 01:59 PM, 21st December, 2026.Interested and eligible students are advised to apply within the given deadline.CDC, IIT Kharagpur",
+      "notice_by": "17009",
+      "notice_time": "21-12-2026 10:32"
+    },
     {
       "id": "2537",
       "type": "PLACEMENT",
@@ -23317,7 +23335,7 @@
       "additional_details_2": "",
       "application_status": "",
       "resume_upload_start": "2026-12-19 17:53",
-      "resume_upload_end": "2026-12-21 00:00",
+      "resume_upload_end": "2026-12-21 14:00",
       "interview_selection": "",
       "contract": ""
     },
@@ -23333,7 +23351,7 @@
       "additional_details_2": "",
       "application_status": "",
       "resume_upload_start": "2026-12-19 17:52",
-      "resume_upload_end": "2026-12-21 00:00",
+      "resume_upload_end": "2026-12-21 14:00",
       "interview_selection": "",
       "contract": ""
     },
@@ -27914,5 +27932,5 @@
       "contract": ""
     }
   ],
-  "last_error": "HTTPSConnectionPool(host='erp.iitkgp.ac.in', port=443): Read timed out. (read timeout=30)"
+  "last_error": null
 }
