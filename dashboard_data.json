@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "24 Dec 2026, 10:32:34 AM",
-  "next_check": "24 Dec 2026, 11:02:34 AM",
-  "notice_count": 2301,
+  "last_check": "24 Dec 2026, 11:02:26 AM",
+  "next_check": "24 Dec 2026, 11:32:26 AM",
+  "notice_count": 2302,
   "placement_count": 460,
   "notices": [
+    {
+      "id": "2550",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "CDC Placement Process_2026-27",
+      "notice": "CDC Placement process (Second Phase) -CV Portal in ERP for CV building / CV editing (for placement) is being started from today (24.12.2026) and will be open till 31st December, 2026, 11:59 PM.Unplaced students who are willing to participate are advised to enroll again in ERP for Second Phase Placement Process Registration.No further CV editing window will be provided.CDC, IIT Kharagpur",
+      "notice_by": "17009",
+      "notice_time": "24-12-2026 10:53"
+    },
     {
       "id": "2549",
       "type": "PLACEMENT",
