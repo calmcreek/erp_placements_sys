@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "24 Dec 2026, 11:32:39 AM",
-  "next_check": "24 Dec 2026, 12:02:39 PM",
-  "notice_count": 2302,
+  "last_check": "24 Dec 2026, 12:02:24 PM",
+  "next_check": "24 Dec 2026, 12:32:24 PM",
+  "notice_count": 2303,
   "placement_count": 460,
   "notices": [
+    {
+      "id": "2551",
+      "type": "PLACEMENT",
+      "subject": "PPO",
+      "company": "Tata Steel",
+      "notice": "TATA STEEL  has extended the offer to the following student(s):AMIT KUMAR MAHTHA - 25IM60R03The students are advised to give offer acceptance by 24.12.2026.(For more details, check your email ID.)CDC, IIT Kharagpur",
+      "notice_by": "17164",
+      "notice_time": "24-12-2026 11:35"
+    },
     {
       "id": "2550",
       "type": "PLACEMENT",
