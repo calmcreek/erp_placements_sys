@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "30 Dec 2026, 09:32:55 PM",
-  "next_check": "30 Dec 2026, 10:02:55 PM",
-  "notice_count": 2304,
+  "last_check": "30 Dec 2026, 10:02:34 PM",
+  "next_check": "30 Dec 2026, 10:32:34 PM",
+  "notice_count": 2305,
   "placement_count": 460,
   "notices": [
+    {
+      "id": "2553",
+      "type": "PLACEMENT",
+      "subject": "Urgent",
+      "company": "BECTON DICKINSON",
+      "notice": "PFA the test shortlist for BECTON DICKINSON for all the rolesThe test is scheduled from 6:00 PM to 8:00 PM on 4th January, 2027.NOTE: College Code - IITKGPVenue: Respective LocationsPOC: Shrish (+91 87970 65549)CDC, IIT Kharagpur",
+      "notice_by": "23CE36001",
+      "notice_time": "30-12-2026 21:49"
+    },
     {
       "id": "2552",
       "type": "INTERNSHIP",
