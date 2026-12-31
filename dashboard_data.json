@@ -1,10 +1,19 @@
 {
   "erp_status": "Connected",
-  "last_check": "31 Dec 2026, 09:32:45 PM",
-  "next_check": "31 Dec 2026, 10:02:45 PM",
-  "notice_count": 2309,
+  "last_check": "31 Dec 2026, 10:02:33 PM",
+  "next_check": "31 Dec 2026, 10:32:33 PM",
+  "notice_count": 2310,
   "placement_count": 460,
   "notices": [
+    {
+      "id": "2558",
+      "type": "PLACEMENT",
+      "subject": "CV Submission",
+      "company": "CYNLR",
+      "notice": "The CV Submission for CYNLR for the role of Fresher is open till 11:59 PM, 1st January, 2027.Interested and eligible students are advised to apply within the given deadline. No further extensions will be given.Note: Eligible students are also required to register on the company portal till 11:59 PM, 1st January, 2027.Registration Link: https://forms.gle/bGdcDe4mjmiBL4cV8CDC, IIT Kharagpur",
+      "notice_by": "25CR60R04",
+      "notice_time": "31-12-2026 21:52"
+    },
     {
       "id": "2557",
       "type": "PLACEMENT",
@@ -22192,7 +22201,7 @@
       "additional_details_2": "Download",
       "application_status": "",
       "resume_upload_start": "2026-12-12 08:35",
-      "resume_upload_end": "2026-12-13 10:00",
+      "resume_upload_end": "2026-12-02 00:00",
       "interview_selection": "",
       "contract": ""
     },
