@@ -1,7 +1,7 @@
 {
-  "erp_status": "Error",
-  "last_check": "02 Jan 2027, 11:02:23 AM",
-  "next_check": null,
+  "erp_status": "Connected",
+  "last_check": "02 Jan 2027, 12:32:36 PM",
+  "next_check": "02 Jan 2027, 01:02:36 PM",
   "notice_count": 2311,
   "placement_count": 460,
   "notices": [
@@ -28167,5 +28167,5 @@
       "contract": ""
     }
   ],
-  "last_error": "HTTPSConnectionPool(host='erp.iitkgp.ac.in', port=443): Max retries exceeded with url: /IIT_ERP3/ (Caused by NameResolutionError(\"HTTPSConnection(host='erp.iitkgp.ac.in', port=443): Failed to resolve 'erp.iitkgp.ac.in' ([Errno -5] No address associated with hostname)\"))"
+  "last_error": null
 }
